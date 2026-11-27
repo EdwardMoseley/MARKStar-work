@@ -1,0 +1,2 @@
+MARK* score validation failed:
+B6=PRO ligand: effective epsilon 0.99357 exceeds requested 0.683 or is non-finite

@@ -1,0 +1,20 @@
+Input: /home/users/etm33/src/OSPREY3/MARKStar-work/PKN2_SAV1_unforced_pilot_model_0.clean.pdb
+Mutation target: PRO B14; CA (8.028, -20.076, 4.935)
+Selected 2 of 5 requested neighbors within 4 Å:
+  SER B15: 3.787 Å
+  ALA B13: 3.806 Å
+WARNING: fewer neighbors than requested are within the radius; using all available.
+WARNING: Using incubator modules: jdk.incubator.foreign
+OSPREY 3.3-dev, Python 3.11.15, Java 17.0.18, Linux-7.0.0-43-generic-x86_64-with-glibc2.43
+Using up to 4096 MiB heap memory: 128 MiB for garbage, 3968 MiB for storage
+read PDB file from file: /home/users/etm33/src/OSPREY3/MARKStar-work/PKN2_SAV1_unforced_pilot_model_0.clean.pdb
+WARNING: 1 Strand residue(s) could not be matched to templates and were automatically deleted:
+HIS A 100
+Traceback (most recent call last):
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/markstar_scan.py", line 505, in <module>
+    main()
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/markstar_scan.py", line 495, in main
+    run_osprey(args, residues, target, neighbors, manifest)
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/markstar_scan.py", line 372, in run_osprey
+    raise ValueError(f"OSPREY could not match all chain {chain} residues to templates: "
+ValueError: OSPREY could not match all chain A residues to templates: [HIS A 100]

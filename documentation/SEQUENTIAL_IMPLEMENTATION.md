@@ -35,7 +35,8 @@ still defines the starting relative pose. Because these degrees of freedom
 change the ligand and complex partition functions, their inclusion changes
 the calculation and may substantially increase its cost. The single-position
 and workflow manifests record that translation/rotation is enabled and its
-bounds. Checkpoints generated before this setting was added are incompatible;
+bounds. These bounds are fixed constants in `markstar_scan.py`, not CLI
+options. Checkpoints generated before this setting was added are incompatible;
 start a new trajectory from B1 rather than reusing a no-translation/rotation
 manifest.
 
@@ -235,7 +236,7 @@ At the latest progress check, the job was `RUNNING` on
 `compsci-cluster-fitz-37`. Its all-identity B1 attempt failed with the known
 `Mutation from HID to PRO not supported yet` error; the automatic PRO-excluded
 retry returned 19 sequence scores and was exporting structures. HID and ALA
-exports were complete, and ARG export was at 100 of 306 conformations. B1 had
+exports were complete, and ARG export was at 200 of 306 conformations. B1 had
 not yet been selected; B2-B15 remained pending. This is a progress snapshot,
 not evidence that B1 or the full workflow has completed. Monitor it with:
 

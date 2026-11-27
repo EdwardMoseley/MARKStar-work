@@ -1,0 +1,32 @@
+Step 1/15: B1; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B1: Both attempts failed; input carried forward.
+Step 2/15: B2; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B2: Both attempts failed; input carried forward.
+Step 3/15: B3; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B3: Both attempts failed; input carried forward.
+Step 4/15: B4; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B4: Both attempts failed; input carried forward.
+Step 5/15: B5; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B5: Both attempts failed; input carried forward.
+Step 6/15: B6; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B6: Both attempts failed; input carried forward.
+Step 7/15: B7; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B7: Both attempts failed; input carried forward.
+Step 8/15: B8; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B8: Both attempts failed; input carried forward.
+Step 9/15: B9; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B9: Both attempts failed; input carried forward.
+Step 10/15: B10; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B10: Both attempts failed; input carried forward.
+Step 11/15: B11; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B11: Both attempts failed; input carried forward.
+Step 12/15: B12; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B12: Both attempts failed; input carried forward.
+Step 13/15: B13; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B13: Both attempts failed; input carried forward.
+Step 14/15: B14; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B14: Both attempts failed; input carried forward.
+Step 15/15: B15; input /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_forced_pilot_model_0.clean.pdb
+ERROR: B15: Both attempts failed; input carried forward.
+Workflow finished; manifest: /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-forced-flex5-tr10deg-2A-eps0683-20261123/workflow_manifest.csv
+WARNING: one or more steps were skipped or had warnings; inspect the manifest and logs.

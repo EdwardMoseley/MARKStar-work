@@ -1,0 +1,974 @@
+Input: /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_unforced_pilot_model_0.clean.pdb
+Mutation target: ASN B1; CA (-5.253, 17.298, -1.262)
+PRO excluded explicitly; this is not a complete 20-identity scan.
+Selected 1 of 5 requested neighbors within 4 Å:
+  VAL B2: 3.795 Å
+WARNING: fewer neighbors than requested are within the radius; using all available.
+WARNING: Using incubator modules: jdk.incubator.foreign
+OSPREY 3.3-dev, Python 3.11.15, Java 17.0.18, Linux-7.0.0-43-generic-x86_64-with-glibc2.43
+Using up to 4096 MiB heap memory: 128 MiB for garbage, 3968 MiB for storage
+read PDB file from file: /home/users/etm33/src/OSPREY3/MARKStar-work/MARK2_tau_unforced_pilot_model_0.clean.pdb
+Calculating reference energies for 0 residue confs...
+Calculating energy matrix with 0 entries
+Calculating energy matrix with 0 entries
+Calculating reference energies for 191 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 267.2 ms
+Calculating energy matrix with 939 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 948.6 ms
+Calculating energy matrix with 939 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 52.5 ms
+Calculating reference energies for 191 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 169.4 ms
+Calculating energy matrix with 939 entries
+Progress:   10.8%   ETA: 43.8 s
+Progress:   22.2%   ETA: 35.7 s
+Progress:   37.2%   ETA: 23.6 s
+Progress:   49.6%   ETA: 18.7 s
+Progress:   58.9%   ETA: 14.7 s
+Progress:   73.8%   ETA: 10.4 s
+Progress:   89.9%   ETA: 4.2 s
+Progress:  100.0%   ETA: 0 ns
+Finished in 40.7 s
+Calculating energy matrix with 939 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 244.5 ms
+computing K* scores for 19 sequences to epsilon = 0.683 ...
+Running until leaf is found...
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:         8, queued:         0, scored/sec:    0, partial minimizations:    0, time:12.56 ms, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 66.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:         8, queued:         0, scored/sec:13886, partial minimizations:    0, time:2.05 ms, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 66.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999965105, spread of [4.986819e+04, 1.429076e+10]
+Z Comparison: 1.191378e+06, 9.773810e+09
+Processing 1 leaf nodes...
+[186   1    ]conf:   1, score:  -13.641917, lower:  -13.641917, corrected:  -13.641917 energy:   -9.877259, bounds:[4.986819e+04, 1.429076e+10], delta:    0.999997, time: 369.22 ms
+Processed 1 leaves in 0.362468826 seconds.
+Loop complete. Bounds are now [1.715129e+07,4.534046e+09]
+Current overall error bound: 0.9962172227, spread of [1.715129e+07, 4.534046e+09]
+Z Comparison: 1.191378e+06, 4.515609e+09
+Processing 2 leaf nodes...
+[186   3    ]conf:   2, score:  -13.183788, lower:  -13.183788, corrected:  -13.183788 energy:   -9.581096, bounds:[1.715129e+07, 4.534046e+09], delta:    0.996217, time: 815.35 ms
+[186   2    ]conf:   3, score:   -8.444940, lower:   -8.444940, corrected:   -8.444940 energy:   -4.898050, bounds:[1.715129e+07, 4.534046e+09], delta:    0.996217, time: 995.63 ms
+Processed 2 leaves in 0.621562191 seconds.
+Loop complete. Bounds are now [2.749355e+07,2.878013e+07]
+sequence    1/  19   B1=asn   K*(log10): 7.074491  in [6.916455 , 7.094353] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [0.364739 , 0.522776] (log10)                   , numConfs:    0, delta: 0.305   complex: [7.439231 , 7.459093] (log10)                   , numConfs:    3, delta: 0.045
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec: 8000, partial minimizations:    0, time:703.13 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 68.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:12046, partial minimizations:    0, time:782.30 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 68.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999812310, spread of [4.141684e+05, 2.206659e+10]
+Z Comparison: 1.496392e+10, 7.102255e+09
+Processing 3 internal nodes...
+Loop complete. Bounds are now [4.141684e+05,2.206659e+10]
+Current overall error bound: 0.9999812310, spread of [4.141684e+05, 2.206659e+10]
+Z Comparison: 0.000000e+00, 1.496141e+10
+Processing 1 leaf nodes...
+[0     1    ]conf:   1, score:  -13.894420, lower:  -13.894420, corrected:  -13.894420 energy:  -11.714911, bounds:[4.141684e+05, 2.206659e+10], delta:    0.999981, time: 778.19 ms
+Processed 1 leaves in 0.772383274 seconds.
+Loop complete. Bounds are now [3.795989e+08,7.484364e+09]
+Current overall error bound: 0.9492810696, spread of [3.795989e+08, 7.484364e+09]
+Z Comparison: 0.000000e+00, 7.104624e+09
+Processing 2 leaf nodes...
+[0     2    ]conf:   2, score:   -8.704786, lower:   -8.704786, corrected:   -8.704786 energy:   -6.369134, bounds:[3.795989e+08, 7.484364e+09], delta:    0.949281, time:    1.10 s
+[0     3    ]conf:   3, score:  -13.452590, lower:  -13.452590, corrected:  -13.452590 energy:  -11.333956, bounds:[3.795989e+08, 7.484364e+09], delta:    0.949281, time:    1.57 s
+Processed 2 leaves in 0.791145687 seconds.
+Loop complete. Bounds are now [5.787724e+08,5.789131e+08]
+sequence    2/  19   B1=ALA   K*(log10): 7.061397  in [6.977422 , 7.061503] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [1.701111 , 1.785086] (log10)                   , numConfs:    0, delta: 0.176   complex: [8.762508 , 8.762613] (log10)                   , numConfs:    3, delta: 0.000
+Running until leaf is found...
+MARK* expanded:        34, queued:         0, scored/sec:164355, partial minimizations:    0, time:2.07 ms, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 68.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9993712318, spread of [5.383334e-01, 8.561714e+02]
+Z Comparison: 8.532059e+02, 1.285151e+00
+Processing 33 internal nodes...
+Loop complete. Bounds are now [1.307412e+02,4.082710e+02]
+Running until leaf is found...
+MARK* expanded:        34, queued:         0, scored/sec:257717, partial minimizations:    0, time:2.27 ms, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 66.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [2.056817e-12, 8.618184e+13]
+Z Comparison: 8.614934e+13, 2.202239e+10
+Processing 33 internal nodes...
+Loop complete. Bounds are now [5.328565e+06,3.184748e+13]
+Current overall error bound: 0.9999998327, spread of [5.328565e+06, 3.184748e+13]
+Z Comparison: 0.000000e+00, 1.292034e+13
+Processing 1 leaf nodes...
+[10    1    ]conf:   1, score:  -17.904080, lower:  -17.904080, corrected:  -17.904080 energy:   -9.600067, bounds:[5.328565e+06, 3.184748e+13], delta:    1.000000, time: 979.95 ms
+Processed 1 leaves in 0.967929831 seconds.
+Loop complete. Bounds are now [1.604849e+07,1.892714e+13]
+Current overall error bound: 0.9999991521, spread of [1.604849e+07, 1.892714e+13]
+Z Comparison: 0.000000e+00, 8.816151e+12
+Processing 2 leaf nodes...
+[10    3    ]conf:   2, score:  -17.467299, lower:  -17.467299, corrected:  -17.467299 energy:  -10.719270, bounds:[1.604849e+07, 1.892714e+13], delta:    0.999999, time:    2.48 s
+[31    1    ]conf:   3, score:  -16.960064, lower:  -16.960064, corrected:  -16.960064 energy:  -11.933184, bounds:[1.604849e+07, 1.892714e+13], delta:    0.999999, time:    3.23 s
+Processed 2 leaves in 2.252839821 seconds.
+Loop complete. Bounds are now [6.347683e+08,1.011161e+13]
+Current overall error bound: 0.9999372238, spread of [6.347683e+08, 1.011161e+13]
+Z Comparison: 0.000000e+00, 5.375138e+12
+Processing 3 leaf nodes...
+[11    1    ]conf:   4, score:  -16.750453, lower:  -16.750453, corrected:  -16.750453 energy:  -12.633249, bounds:[6.347683e+08, 1.011161e+13], delta:    0.999937, time:    6.13 s
+[33    1    ]conf:   5, score:  -16.875966, lower:  -16.875966, corrected:  -16.875966 energy:  -10.321535, bounds:[6.347683e+08, 1.011161e+13], delta:    0.999937, time:    6.14 s
+[31    3    ]conf:   6, score:  -16.516927, lower:  -16.516927, corrected:  -16.516927 energy:  -11.285205, bounds:[6.347683e+08, 1.011161e+13], delta:    0.999937, time:    6.15 s
+Processed 3 leaves in 2.9117227 seconds.
+Loop complete. Bounds are now [2.638768e+09,4.738478e+12]
+Current overall error bound: 0.9994431190, spread of [2.638768e+09, 4.738478e+12]
+Z Comparison: 0.000000e+00, 2.835278e+12
+Processing 4 leaf nodes...
+[11    3    ]conf:   7, score:  -16.308314, lower:  -16.308314, corrected:  -16.308314 energy:  -11.617083, bounds:[2.638768e+09, 4.738478e+12], delta:    0.999443, time:    7.01 s
+[25    1    ]conf:   8, score:  -15.844658, lower:  -15.844658, corrected:  -15.844658 energy:  -12.138892, bounds:[2.638768e+09, 4.738478e+12], delta:    0.999443, time:    8.87 s
+[26    1    ]conf:   9, score:  -15.942431, lower:  -15.942431, corrected:  -15.942431 energy:  -12.330852, bounds:[2.638768e+09, 4.738478e+12], delta:    0.999443, time:    9.12 s
+[33    3    ]conf:  10, score:  -16.434984, lower:  -16.434984, corrected:  -16.434984 energy:   -9.741476, bounds:[2.638768e+09, 4.738478e+12], delta:    0.999443, time:    9.14 s
+Processed 4 leaves in 2.993357732 seconds.
+Loop complete. Bounds are now [4.820268e+09,1.905381e+12]
+Current overall error bound: 0.9974701817, spread of [4.820268e+09, 1.905381e+12]
+Z Comparison: 0.000000e+00, 8.735646e+11
+Processing 4 leaf nodes...
+[25    3    ]conf:  11, score:  -15.400896, lower:  -15.400896, corrected:  -15.400896 energy:  -11.981069, bounds:[4.820268e+09, 1.905381e+12], delta:    0.997470, time:   12.59 s
+[24    1    ]conf:  12, score:  -15.582762, lower:  -15.582762, corrected:  -15.582762 energy:  -12.218673, bounds:[4.820268e+09, 1.905381e+12], delta:    0.997470, time:   12.72 s
+[26    3    ]conf:  13, score:  -15.499713, lower:  -15.499713, corrected:  -15.499713 energy:  -12.032523, bounds:[4.820268e+09, 1.905381e+12], delta:    0.997470, time:   12.84 s
+[30    1    ]conf:  14, score:  -15.437488, lower:  -15.437488, corrected:  -15.437488 energy:  -12.477054, bounds:[4.820268e+09, 1.905381e+12], delta:    0.997470, time:   12.93 s
+Processed 4 leaves in 3.788095229 seconds.
+Loop complete. Bounds are now [8.317819e+09,1.035314e+12]
+Current overall error bound: 0.9919658987, spread of [8.317819e+09, 1.035314e+12]
+Z Comparison: 0.000000e+00, 5.032522e+11
+Processing 4 leaf nodes...
+[30    3    ]conf:  15, score:  -14.994870, lower:  -14.994870, corrected:  -14.994870 energy:  -12.248036, bounds:[8.317819e+09, 1.035314e+12], delta:    0.991966, time:   16.50 s
+[24    3    ]conf:  16, score:  -15.139121, lower:  -15.139121, corrected:  -15.139121 energy:  -11.985955, bounds:[8.317819e+09, 1.035314e+12], delta:    0.991966, time:   16.51 s
+[32    1    ]conf:  17, score:  -15.126132, lower:  -15.126132, corrected:  -15.126132 energy:  -12.680369, bounds:[8.317819e+09, 1.035314e+12], delta:    0.991966, time:   16.58 s
+[9     1    ]conf:  18, score:  -15.322128, lower:  -15.322128, corrected:  -15.322128 energy:  -11.153557, bounds:[8.317819e+09, 1.035314e+12], delta:    0.991966, time:   16.67 s
+Processed 4 leaves in 3.732374626 seconds.
+Loop complete. Bounds are now [1.192593e+10,5.356701e+11]
+Current overall error bound: 0.9777364228, spread of [1.192593e+10, 5.356701e+11]
+Z Comparison: 0.000000e+00, 2.776484e+11
+Processing 4 leaf nodes...
+[29    1    ]conf:  19, score:  -14.828468, lower:  -14.828468, corrected:  -14.828468 energy:  -11.181921, bounds:[1.192593e+10, 5.356701e+11], delta:    0.977736, time:   17.65 s
+[28    1    ]conf:  20, score:  -14.813447, lower:  -14.813447, corrected:  -14.813447 energy:  -11.723456, bounds:[1.192593e+10, 5.356701e+11], delta:    0.977736, time:   19.53 s
+[32    3    ]conf:  21, score:  -14.682023, lower:  -14.682023, corrected:  -14.682023 energy:  -12.596311, bounds:[1.192593e+10, 5.356701e+11], delta:    0.977736, time:   19.84 s
+[9     3    ]conf:  22, score:  -14.877082, lower:  -14.877082, corrected:  -14.877082 energy:  -11.004185, bounds:[1.192593e+10, 5.356701e+11], delta:    0.977736, time:   19.90 s
+Processed 4 leaves in 3.229090823 seconds.
+Loop complete. Bounds are now [1.425524e+10,2.603510e+11]
+Current overall error bound: 0.9452460688, spread of [1.425524e+10, 2.603510e+11]
+Z Comparison: 0.000000e+00, 1.328524e+11
+Processing 4 leaf nodes...
+[28    3    ]conf:  23, score:  -14.369360, lower:  -14.369360, corrected:  -14.369360 energy:  -11.150523, bounds:[1.425524e+10, 2.603510e+11], delta:    0.945246, time:   21.00 s
+[29    3    ]conf:  24, score:  -14.384403, lower:  -14.384403, corrected:  -14.384403 energy:  -11.274501, bounds:[1.425524e+10, 2.603510e+11], delta:    0.945246, time:   22.15 s
+[22    1    ]conf:  25, score:  -14.524963, lower:  -14.524963, corrected:  -14.524963 energy:  -11.701153, bounds:[1.425524e+10, 2.603510e+11], delta:    0.945246, time:   22.64 s
+[34    1    ]conf:  26, score:  -14.123683, lower:  -14.123683, corrected:  -14.123683 energy:  -11.475557, bounds:[1.425524e+10, 2.603510e+11], delta:    0.945246, time:   22.76 s
+Processed 4 leaves in 2.860332893 seconds.
+Loop complete. Bounds are now [1.520541e+10,1.284488e+11]
+Current overall error bound: 0.8816228153, spread of [1.520541e+10, 1.284488e+11]
+Z Comparison: 0.000000e+00, 5.412854e+10
+Processing 4 leaf nodes...
+[15    1    ]conf:  27, score:  -13.575147, lower:  -13.575147, corrected:  -13.575147 energy:  -13.194906, bounds:[1.520541e+10, 1.284488e+11], delta:    0.881623, time:   26.22 s
+[34    3    ]conf:  28, score:  -13.683042, lower:  -13.683042, corrected:  -13.683042 energy:  -11.162821, bounds:[1.520541e+10, 1.284488e+11], delta:    0.881623, time:   26.27 s
+[22    3    ]conf:  29, score:  -14.082836, lower:  -14.082836, corrected:  -14.082836 energy:  -11.566456, bounds:[1.520541e+10, 1.284488e+11], delta:    0.881623, time:   26.30 s
+[27    1    ]conf:  30, score:  -13.870229, lower:  -13.870229, corrected:  -13.870229 energy:  -10.721637, bounds:[1.520541e+10, 1.284488e+11], delta:    0.881623, time:   26.38 s
+Processed 4 leaves in 3.616632236 seconds.
+Loop complete. Bounds are now [2.032046e+10,7.943531e+10]
+Current overall error bound: 0.7441886101, spread of [2.032046e+10, 7.943531e+10]
+Z Comparison: 0.000000e+00, 2.436145e+10
+Processing 4 leaf nodes...
+[27    3    ]conf:  31, score:  -13.427963, lower:  -13.427963, corrected:  -13.427963 energy:  -10.190525, bounds:[2.032046e+10, 7.943531e+10], delta:    0.744189, time:   28.35 s
+[21    1    ]conf:  32, score:  -13.209389, lower:  -13.209389, corrected:  -13.209389 energy:  -12.084472, bounds:[2.032046e+10, 7.943531e+10], delta:    0.744189, time:   28.87 s
+[20    1    ]conf:  33, score:  -13.379499, lower:  -13.379499, corrected:  -13.379499 energy:  -13.029761, bounds:[2.032046e+10, 7.943531e+10], delta:    0.744189, time:   28.89 s
+[16    1    ]conf:  34, score:  -13.405048, lower:  -13.405048, corrected:  -13.405048 energy:  -13.086747, bounds:[2.032046e+10, 7.943531e+10], delta:    0.744189, time:   29.45 s
+Processed 4 leaves in 3.075732849 seconds.
+Loop complete. Bounds are now [2.837096e+10,6.312436e+10]
+sequence    3/  19   B1=ARG   K*(log10): 8.336461  in [7.841925 , 8.683784] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.116413 , 2.610949] (log10)                   , numConfs:    0, delta: 0.680   complex: [10.452874,10.800197] (log10)                   , numConfs:   34, delta: 0.551
+Running until leaf is found...
+MARK* expanded:         5, queued:         0, scored/sec:28129, partial minimizations:    0, time:382.61 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9981040853, spread of [1.838029e+01, 9.694680e+03]
+Z Comparison: 9.655869e+03, 1.105560e+01
+Processing 4 internal nodes...
+Loop complete. Bounds are now [3.374648e+03,4.616734e+03]
+Running until leaf is found...
+MARK* expanded:         5, queued:         0, scored/sec:48193, partial minimizations:    0, time:436.22 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999983180, spread of [3.996103e+04, 2.375857e+10]
+Z Comparison: 1.906853e+10, 3.174804e+09
+Processing 4 internal nodes...
+Loop complete. Bounds are now [3.996103e+04,1.170762e+10]
+Current overall error bound: 0.9999965867, spread of [3.996103e+04, 1.170762e+10]
+Z Comparison: 0.000000e+00, 4.588232e+09
+Processing 1 leaf nodes...
+[45    1    ]conf:   1, score:  -13.193445, lower:  -13.193445, corrected:  -13.193445 energy:  -13.039317, bounds:[3.996103e+04, 1.170762e+10], delta:    0.999997, time: 937.03 ms
+Processed 1 leaves in 0.933655862 seconds.
+Loop complete. Bounds are now [3.538191e+09,1.065753e+10]
+sequence    4/  19   B1=ASP   K*(log10): 6.020553  in [5.884446 , 6.499428] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [3.528229 , 3.664335] (log10)                   , numConfs:    0, delta: 0.269   complex: [9.548781 ,10.027657] (log10)                   , numConfs:    1, delta: 0.668
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:19205, partial minimizations:    0, time:471.42 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.6881800794, spread of [9.940635e+01, 3.187941e+02]
+Z Comparison: 1.939041e+02, 1.392341e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.528699e+02,2.128013e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:58971, partial minimizations:    0, time:419.93 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999877586, spread of [8.762801e+05, 7.158307e+10]
+Z Comparison: 5.584904e+10, 8.842052e+09
+Processing 3 internal nodes...
+Loop complete. Bounds are now [9.322496e+05,4.885889e+10]
+Current overall error bound: 0.9999809195, spread of [9.322496e+05, 4.885889e+10]
+Z Comparison: 0.000000e+00, 1.861318e+10
+Processing 1 leaf nodes...
+[49    1    ]conf:   1, score:  -14.023939, lower:  -14.023939, corrected:  -14.023939 energy:  -11.770876, bounds:[9.322496e+05, 4.885889e+10], delta:    0.999981, time: 847.85 ms
+Processed 1 leaves in 0.845134505 seconds.
+Loop complete. Bounds are now [4.176456e+08,3.066242e+10]
+Current overall error bound: 0.9863792342, spread of [4.176456e+08, 3.066242e+10]
+Z Comparison: 0.000000e+00, 1.941790e+10
+Processing 2 leaf nodes...
+[49    3    ]conf:   2, score:  -13.582526, lower:  -13.582526, corrected:  -13.582526 energy:  -11.306961, bounds:[4.176456e+08, 3.066242e+10], delta:    0.986379, time:    1.69 s
+[47    1    ]conf:   3, score:  -13.688689, lower:  -13.688689, corrected:  -13.688689 energy:  -11.463162, bounds:[4.176456e+08, 3.066242e+10], delta:    0.986379, time:    2.12 s
+Processed 2 leaves in 1.267766169 seconds.
+Loop complete. Bounds are now [8.559246e+08,1.168280e+10]
+Current overall error bound: 0.9267363330, spread of [8.559246e+08, 1.168280e+10]
+Z Comparison: 0.000000e+00, 1.082128e+10
+Processing 3 leaf nodes...
+[48    3    ]conf:   4, score:  -12.657224, lower:  -12.657224, corrected:  -12.657224 energy:  -11.689685, bounds:[8.559246e+08, 1.168280e+10], delta:    0.926736, time:    2.62 s
+[48    1    ]conf:   5, score:  -13.101642, lower:  -13.101642, corrected:  -13.101642 energy:  -12.451752, bounds:[8.559246e+08, 1.168280e+10], delta:    0.926736, time:    3.72 s
+[47    3    ]conf:   6, score:  -13.248419, lower:  -13.248419, corrected:  -13.248419 energy:  -11.027009, bounds:[8.559246e+08, 1.168280e+10], delta:    0.926736, time:    3.73 s
+Processed 3 leaves in 1.609397069 seconds.
+Loop complete. Bounds are now [2.651473e+09,2.657062e+09]
+sequence    5/  19   B1=CYS   K*(log10): 7.239165  in [7.095513 , 7.240080] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.184322 , 2.327974] (log10)                   , numConfs:    0, delta: 0.282   complex: [9.423487 , 9.424402] (log10)                   , numConfs:    6, delta: 0.002
+Running until leaf is found...
+MARK* expanded:         9, queued:         0, scored/sec:93374, partial minimizations:    0, time:567.69 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9878428140, spread of [3.973527e+01, 3.268459e+03]
+Z Comparison: 3.184056e+03, 2.423374e+01
+Processing 8 internal nodes...
+Loop complete. Bounds are now [5.567712e+02,1.595012e+03]
+Running until leaf is found...
+MARK* expanded:         9, queued:         0, scored/sec:135747, partial minimizations:    0, time:532.97 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [5.819997e-13, 1.767062e+13]
+Z Comparison: 1.766534e+13, 3.581839e+09
+Processing 8 internal nodes...
+Loop complete. Bounds are now [1.516688e+06,6.510677e+12]
+Current overall error bound: 0.9999997670, spread of [1.516688e+06, 6.510677e+12]
+Z Comparison: 0.000000e+00, 2.953005e+12
+Processing 1 leaf nodes...
+[53    1    ]conf:   1, score:  -17.028750, lower:  -17.028750, corrected:  -17.028750 energy:  -12.626750, bounds:[1.516688e+06, 6.510677e+12], delta:    1.000000, time:    1.14 s
+Processed 1 leaves in 1.136948623 seconds.
+Loop complete. Bounds are now [1.766136e+09,3.559437e+12]
+Current overall error bound: 0.9995038159, spread of [1.766136e+09, 3.559437e+12]
+Z Comparison: 0.000000e+00, 2.675593e+12
+Processing 2 leaf nodes...
+[52    1    ]conf:   2, score:  -16.530549, lower:  -16.530549, corrected:  -16.530549 energy:  -11.226224, bounds:[1.766136e+09, 3.559437e+12], delta:    0.999504, time:    2.00 s
+[53    3    ]conf:   3, score:  -16.586480, lower:  -16.586480, corrected:  -16.586480 energy:  -11.556971, bounds:[1.766136e+09, 3.559437e+12], delta:    0.999504, time:    2.77 s
+Processed 2 leaves in 1.629726137 seconds.
+Loop complete. Bounds are now [2.223057e+09,8.843006e+11]
+Current overall error bound: 0.9974860846, spread of [2.223057e+09, 8.843006e+11]
+Z Comparison: 0.000000e+00, 8.458426e+11
+Processing 3 leaf nodes...
+[52    3    ]conf:   4, score:  -16.081312, lower:  -16.081312, corrected:  -16.081312 energy:  -10.703509, bounds:[2.223057e+09, 8.843006e+11], delta:    0.997486, time:    3.61 s
+[56    1    ]conf:   5, score:  -15.329645, lower:  -15.329645, corrected:  -15.329645 energy:  -12.398232, bounds:[2.223057e+09, 8.843006e+11], delta:    0.997486, time:    4.80 s
+[56    3    ]conf:   6, score:  -14.888139, lower:  -14.888139, corrected:  -14.888139 energy:  -12.190176, bounds:[2.223057e+09, 8.843006e+11], delta:    0.997486, time:    4.88 s
+Processed 3 leaves in 2.1117128 seconds.
+Loop complete. Bounds are now [4.335977e+09,4.057098e+10]
+Current overall error bound: 0.8931261642, spread of [4.335977e+09, 4.057098e+10]
+Z Comparison: 0.000000e+00, 2.539651e+10
+Processing 4 leaf nodes...
+[54    3    ]conf:   7, score:  -13.200064, lower:  -13.200064, corrected:  -13.200064 energy:  -12.606459, bounds:[4.335977e+09, 4.057098e+10], delta:    0.893126, time:    6.87 s
+[55    1    ]conf:   8, score:  -13.476147, lower:  -13.476147, corrected:  -13.476147 energy:  -10.658275, bounds:[4.335977e+09, 4.057098e+10], delta:    0.893126, time:    7.37 s
+[58    1    ]conf:   9, score:  -13.046595, lower:  -13.046595, corrected:  -13.046595 energy:  -12.844848, bounds:[4.335977e+09, 4.057098e+10], delta:    0.893126, time:    7.52 s
+[54    1    ]conf:  10, score:  -13.642565, lower:  -13.642565, corrected:  -13.642565 energy:  -13.213237, bounds:[4.335977e+09, 4.057098e+10], delta:    0.893126, time:    7.71 s
+Processed 4 leaves in 2.820880677 seconds.
+Loop complete. Bounds are now [1.339799e+10,2.423649e+10]
+sequence    6/  19   B1=GLN   K*(log10): 7.381363  in [6.924276 , 7.638793] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.745677 , 3.202764] (log10)                   , numConfs:    0, delta: 0.651   complex: [10.127040,10.384470] (log10)                   , numConfs:   10, delta: 0.447
+Running until leaf is found...
+MARK* expanded:         8, queued:         0, scored/sec:174507, partial minimizations:    0, time:364.07 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9833203295, spread of [1.702373e+02, 1.020628e+04]
+Z Comparison: 9.636328e+03, 2.133786e+02
+Processing 7 internal nodes...
+Loop complete. Bounds are now [2.199660e+03,5.154171e+03]
+Running until leaf is found...
+MARK* expanded:         8, queued:         0, scored/sec:203603, partial minimizations:    0, time:350.59 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [4.287307e-13, 3.571254e+11]
+Z Comparison: 3.551313e+11, 1.351950e+09
+Processing 7 internal nodes...
+Loop complete. Bounds are now [1.156561e+06,1.332189e+11]
+Current overall error bound: 0.9999913183, spread of [1.156561e+06, 1.332189e+11]
+Z Comparison: 0.000000e+00, 7.103035e+10
+Processing 1 leaf nodes...
+[65    1    ]conf:   1, score:  -14.818174, lower:  -14.818174, corrected:  -14.818174 energy:  -12.490925, bounds:[1.156561e+06, 1.332189e+11], delta:    0.999991, time:    1.10 s
+Processed 1 leaves in 1.094918547 seconds.
+Loop complete. Bounds are now [1.404436e+09,6.359184e+10]
+Current overall error bound: 0.9779148417, spread of [1.404436e+09, 6.359184e+10]
+Z Comparison: 0.000000e+00, 4.962931e+10
+Processing 2 leaf nodes...
+[62    1    ]conf:   2, score:  -13.920745, lower:  -13.920745, corrected:  -13.920745 energy:  -13.474387, bounds:[1.404436e+09, 6.359184e+10], delta:    0.977915, time:    2.19 s
+[65    3    ]conf:   3, score:  -14.381067, lower:  -14.381067, corrected:  -14.381067 energy:  -12.189890, bounds:[1.404436e+09, 6.359184e+10], delta:    0.977915, time:    2.73 s
+Processed 2 leaves in 1.635466672 seconds.
+Loop complete. Bounds are now [9.616706e+09,2.217480e+10]
+sequence    7/  19   B1=GLU   K*(log10): 6.640671  in [6.270868 , 7.003504] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [3.342356 , 3.712159] (log10)                   , numConfs:    0, delta: 0.573   complex: [9.983026 ,10.345860] (log10)                   , numConfs:    3, delta: 0.566
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:14624, partial minimizations:    0, time:458.82 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:76995, partial minimizations:    0, time:411.61 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999822908, spread of [1.930766e+05, 1.090259e+10]
+Z Comparison: 7.391286e+09, 3.511112e+09
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.930766e+05,1.090259e+10]
+Current overall error bound: 0.9999822908, spread of [1.930766e+05, 1.090259e+10]
+Z Comparison: 0.000000e+00, 7.390081e+09
+Processing 1 leaf nodes...
+[67    1    ]conf:   1, score:  -13.476121, lower:  -13.476121, corrected:  -13.476121 energy:  -11.572438, bounds:[1.930766e+05, 1.090259e+10], delta:    0.999982, time: 684.52 ms
+Processed 1 leaves in 0.681809687 seconds.
+Loop complete. Bounds are now [2.984146e+08,3.810731e+09]
+Current overall error bound: 0.9216909831, spread of [2.984146e+08, 3.810731e+09]
+Z Comparison: 0.000000e+00, 3.512248e+09
+Processing 2 leaf nodes...
+[67    2    ]conf:   2, score:   -8.269182, lower:   -8.269182, corrected:   -8.269182 energy:   -6.080900, bounds:[2.984146e+08, 3.810731e+09], delta:    0.921691, time: 840.16 ms
+[67    3    ]conf:   3, score:  -13.034796, lower:  -13.034796, corrected:  -13.034796 energy:  -11.044490, bounds:[2.984146e+08, 3.810731e+09], delta:    0.921691, time:    1.47 s
+Processed 2 leaves in 0.783749901 seconds.
+Loop complete. Bounds are now [4.207202e+08,4.207887e+08]
+sequence    8/  19   B1=GLY   K*(log10): 6.969144  in [6.886649 , 6.969215] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [1.654849 , 1.737344] (log10)                   , numConfs:    0, delta: 0.173   complex: [8.623993 , 8.624064] (log10)                   , numConfs:    3, delta: 0.000
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:33585, partial minimizations:    0, time:327.47 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.8883227842, spread of [2.177030e+01, 1.949395e+02]
+Z Comparison: 1.411993e+02, 1.594699e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [4.420357e+01,1.135309e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:71636, partial minimizations:    0, time:298.43 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999997853, spread of [2.421431e+06, 1.127957e+13]
+Z Comparison: 1.004857e+13, 5.939107e+11
+Processing 3 internal nodes...
+Loop complete. Bounds are now [2.738403e+06,3.832646e+12]
+Current overall error bound: 0.9999992855, spread of [2.738403e+06, 3.832646e+12]
+Z Comparison: 0.000000e+00, 1.255813e+12
+Processing 1 leaf nodes...
+[70    1    ]conf:   1, score:  -16.521668, lower:  -16.521668, corrected:  -16.521668 energy:  -12.892715, bounds:[2.738403e+06, 3.832646e+12], delta:    0.999999, time:    1.17 s
+Processed 1 leaves in 1.169616387 seconds.
+Loop complete. Bounds are now [2.765981e+09,2.579596e+12]
+Current overall error bound: 0.9989277466, spread of [2.765981e+09, 2.579596e+12]
+Z Comparison: 0.000000e+00, 1.063408e+12
+Processing 2 leaf nodes...
+[74    1    ]conf:   2, score:  -15.938180, lower:  -15.938180, corrected:  -15.938180 energy:  -11.933374, bounds:[2.765981e+09, 2.579596e+12], delta:    0.998928, time:    2.28 s
+[70    3    ]conf:   3, score:  -16.077587, lower:  -16.077587, corrected:  -16.077587 energy:  -12.297672, bounds:[2.765981e+09, 2.579596e+12], delta:    0.998928, time:    2.90 s
+Processed 2 leaves in 1.730779471 seconds.
+Loop complete. Bounds are now [4.327151e+09,1.517750e+12]
+Current overall error bound: 0.9971489688, spread of [4.327151e+09, 1.517750e+12]
+Z Comparison: 0.000000e+00, 9.107953e+11
+Processing 3 leaf nodes...
+[73    1    ]conf:   4, score:  -15.654072, lower:  -15.654072, corrected:  -15.654072 energy:  -12.036402, bounds:[4.327151e+09, 1.517750e+12], delta:    0.997149, time:    4.76 s
+[71    1    ]conf:   5, score:  -15.840602, lower:  -15.840602, corrected:  -15.840602 energy:  -14.335085, bounds:[4.327151e+09, 1.517750e+12], delta:    0.997149, time:    4.76 s
+[74    3    ]conf:   6, score:  -15.493296, lower:  -15.493296, corrected:  -15.493296 energy:  -12.032292, bounds:[4.327151e+09, 1.517750e+12], delta:    0.997149, time:    4.95 s
+Processed 3 leaves in 2.044718008 seconds.
+Loop complete. Bounds are now [3.708002e+10,6.397072e+11]
+Current overall error bound: 0.9420359477, spread of [3.708002e+10, 6.397072e+11]
+Z Comparison: 0.000000e+00, 4.763065e+11
+Processing 4 leaf nodes...
+[75    1    ]conf:   7, score:  -15.028962, lower:  -15.028962, corrected:  -15.028962 energy:  -12.236648, bounds:[3.708002e+10, 6.397072e+11], delta:    0.942036, time:    7.12 s
+[71    3    ]conf:   8, score:  -15.400517, lower:  -15.400517, corrected:  -15.400517 energy:  -13.948193, bounds:[3.708002e+10, 6.397072e+11], delta:    0.942036, time:    7.43 s
+[75    3    ]conf:   9, score:  -14.583607, lower:  -14.583607, corrected:  -14.583607 energy:  -12.026028, bounds:[3.708002e+10, 6.397072e+11], delta:    0.942036, time:    7.46 s
+[73    3    ]conf:  10, score:  -15.209934, lower:  -15.209934, corrected:  -15.209934 energy:  -11.849795, bounds:[3.708002e+10, 6.397072e+11], delta:    0.942036, time:    7.54 s
+Processed 4 leaves in 2.58636357 seconds.
+Loop complete. Bounds are now [5.549066e+10,1.818113e+11]
+Current overall error bound: 0.6947897792, spread of [5.549066e+10, 1.818113e+11]
+Z Comparison: 0.000000e+00, 1.081945e+11
+Processing 4 leaf nodes...
+[69    3    ]conf:  11, score:  -14.078763, lower:  -14.078763, corrected:  -14.078763 energy:  -10.520698, bounds:[5.549066e+10, 1.818113e+11], delta:    0.694790, time:   10.05 s
+[68    1    ]conf:  12, score:  -14.313671, lower:  -14.313671, corrected:  -14.313671 energy:  -11.304920, bounds:[5.549066e+10, 1.818113e+11], delta:    0.694790, time:   10.21 s
+[69    1    ]conf:  13, score:  -14.522419, lower:  -14.522419, corrected:  -14.522419 energy:  -11.492675, bounds:[5.549066e+10, 1.818113e+11], delta:    0.694790, time:   10.25 s
+[68    3    ]conf:  14, score:  -13.867682, lower:  -13.867682, corrected:  -13.867682 energy:  -10.449706, bounds:[5.549066e+10, 1.818113e+11], delta:    0.694790, time:   10.36 s
+Processed 4 leaves in 2.821152426 seconds.
+Loop complete. Bounds are now [5.603687e+10,7.416299e+10]
+sequence    9/  19   B1=HIS   K*(log10): 9.103016  in [8.693360 , 9.224730] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [1.645457 , 2.055114] (log10)                   , numConfs:    0, delta: 0.611   complex: [10.748474,10.870187] (log10)                   , numConfs:   14, delta: 0.244
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:31870, partial minimizations:    0, time:298.35 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9247218156, spread of [8.613656e+01, 1.144243e+03]
+Z Comparison: 9.269383e+02, 6.544996e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.750325e+02,4.591089e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:107966, partial minimizations:    0, time:326.55 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [1.310831e+00, 8.508466e+10]
+Z Comparison: 7.355606e+10, 4.976129e+09
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.482232e+00,3.587342e+10]
+Current overall error bound: 1.0000000000, spread of [1.482232e+00, 3.587342e+10]
+Z Comparison: 0.000000e+00, 1.050610e+10
+Processing 1 leaf nodes...
+[80    1    ]conf:   1, score:  -13.684764, lower:  -13.684764, corrected:  -13.684764 energy:  -13.206035, bounds:[1.482232e+00, 3.587342e+10], delta:    1.000000, time:    1.14 s
+Processed 1 leaves in 1.141306171 seconds.
+Loop complete. Bounds are now [4.686678e+09,3.005400e+10]
+Current overall error bound: 0.8440580992, spread of [4.686678e+09, 3.005400e+10]
+Z Comparison: 0.000000e+00, 1.494278e+10
+Processing 2 leaf nodes...
+[80    3    ]conf:   2, score:  -13.241576, lower:  -13.241576, corrected:  -13.241576 energy:  -12.749590, bounds:[4.686678e+09, 3.005400e+10], delta:    0.844058, time:    2.13 s
+[81    1    ]conf:   3, score:  -13.653504, lower:  -13.653504, corrected:  -13.653504 energy:  -12.956246, bounds:[4.686678e+09, 3.005400e+10], delta:    0.844058, time:    2.53 s
+Processed 2 leaves in 1.382266783 seconds.
+Loop complete. Bounds are now [9.933111e+09,2.035765e+10]
+sequence   10/  19   B1=ILE   K*(log10): 7.753967  in [7.335170 , 8.065609] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.243119 , 2.661916] (log10)                   , numConfs:    0, delta: 0.619   complex: [9.997085 ,10.308728] (log10)                   , numConfs:    3, delta: 0.512
+Running until leaf is found...
+MARK* expanded:         5, queued:         0, scored/sec:70999, partial minimizations:    0, time:336.92 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9985351117, spread of [9.231403e+00, 6.301780e+03]
+Z Comparison: 6.215126e+03, 4.088529e+01
+Processing 4 internal nodes...
+Loop complete. Bounds are now [1.932019e+02,3.032886e+03]
+Current overall error bound: 0.9362976862, spread of [1.932019e+02, 3.032886e+03]
+Z Comparison: 0.000000e+00, 1.167932e+03
+Processing 1 leaf nodes...
+[85    1    ]conf:   1, score:   -4.207096, lower:   -4.207096, corrected:   -4.207096 energy:   -4.180346, bounds:[1.932019e+02, 3.032886e+03], delta:    0.936298, time:  11.45 ms
+Processed 1 leaves in 0.00946606 seconds.
+Loop complete. Bounds are now [1.308000e+03,2.979753e+03]
+Running until leaf is found...
+MARK* expanded:         5, queued:         0, scored/sec:90826, partial minimizations:    0, time:311.65 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999999468, spread of [8.102394e+04, 1.523807e+12]
+Z Comparison: 1.272888e+12, 1.701288e+11
+Processing 4 internal nodes...
+Loop complete. Bounds are now [1.956885e+05,7.198624e+11]
+Current overall error bound: 0.9999997282, spread of [1.956885e+05, 7.198624e+11]
+Z Comparison: 0.000000e+00, 1.713042e+11
+Processing 1 leaf nodes...
+[86    1    ]conf:   1, score:  -15.340255, lower:  -15.340255, corrected:  -15.340255 energy:  -12.582636, bounds:[1.956885e+05, 7.198624e+11], delta:    1.000000, time:    1.15 s
+Processed 1 leaves in 1.148438537 seconds.
+Loop complete. Bounds are now [1.638304e+09,5.501963e+11]
+Current overall error bound: 0.9970223276, spread of [1.638304e+09, 5.501963e+11]
+Z Comparison: 0.000000e+00, 3.045412e+11
+Processing 2 leaf nodes...
+[87    1    ]conf:   2, score:  -15.336172, lower:  -15.336172, corrected:  -15.336172 energy:  -12.975246, bounds:[1.638304e+09, 5.501963e+11], delta:    0.997022, time:    3.35 s
+[85    1    ]conf:   3, score:  -15.196423, lower:  -15.196423, corrected:  -15.196423 energy:  -14.914641, bounds:[1.638304e+09, 5.501963e+11], delta:    0.997022, time:    3.36 s
+Processed 2 leaves in 2.205666898 seconds.
+Loop complete. Bounds are now [8.839146e+10,3.324083e+11]
+Current overall error bound: 0.7340877187, spread of [8.839146e+10, 3.324083e+11]
+Z Comparison: 0.000000e+00, 2.255184e+11
+Processing 3 leaf nodes...
+[85    3    ]conf:   4, score:  -14.750574, lower:  -14.750574, corrected:  -14.750574 energy:  -14.352042, bounds:[8.839146e+10, 3.324083e+11], delta:    0.734088, time:    5.21 s
+[87    3    ]conf:   5, score:  -14.894302, lower:  -14.894302, corrected:  -14.894302 energy:  -12.676916, bounds:[8.839146e+10, 3.324083e+11], delta:    0.734088, time:    5.56 s
+[86    3    ]conf:   6, score:  -14.898846, lower:  -14.898846, corrected:  -14.898846 energy:  -12.348838, bounds:[8.839146e+10, 3.324083e+11], delta:    0.734088, time:    5.58 s
+Processed 3 leaves in 2.222589403 seconds.
+Loop complete. Bounds are now [1.237824e+11,1.422809e+11]
+sequence   11/  19   B1=LEU   K*(log10): 7.976051  in [7.618479 , 8.036539] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [3.116608 , 3.474180] (log10)                   , numConfs:    1, delta: 0.561   complex: [11.092659,11.153147] (log10)                   , numConfs:    6, delta: 0.130
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:810064, partial minimizations:    0, time:490.25 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9998080112, spread of [1.254951e-01, 6.536584e+02]
+Z Comparison: 6.512703e+02, 1.191690e+00
+Processing 26 internal nodes...
+Loop complete. Bounds are now [6.789434e+01,3.119159e+02]
+Current overall error bound: 0.7823312287, spread of [6.789434e+01, 3.119159e+02]
+Z Comparison: 0.000000e+00, 2.045986e+01
+Processing 1 leaf nodes...
+[94    1    ]conf:   1, score:   -1.839864, lower:   -1.839864, corrected:   -1.839864 energy:   -1.140229, bounds:[6.789434e+01, 3.119159e+02], delta:    0.782331, time:  14.73 ms
+Processed 1 leaves in 0.011443264 seconds.
+Loop complete. Bounds are now [7.294254e+01,2.965042e+02]
+Current overall error bound: 0.7539915277, spread of [7.294254e+01, 2.965042e+02]
+Z Comparison: 0.000000e+00, 3.407628e+01
+Processing 2 leaf nodes...
+[94    3    ]conf:   2, score:   -1.778313, lower:   -1.778313, corrected:   -1.778313 energy:   -1.079711, bounds:[7.294254e+01, 2.965042e+02], delta:    0.753992, time:  31.90 ms
+[98    1    ]conf:   3, score:   -1.721582, lower:   -1.721582, corrected:   -1.721582 energy:   -1.366939, bounds:[7.294254e+01, 2.965042e+02], delta:    0.753992, time:  32.07 ms
+Processed 2 leaves in 0.016245313 seconds.
+Loop complete. Bounds are now [8.493326e+01,2.744186e+02]
+Current overall error bound: 0.6904974650, spread of [8.493326e+01, 2.744186e+02]
+Z Comparison: 0.000000e+00, 3.768976e+01
+Processing 3 leaf nodes...
+[98    3    ]conf:   4, score:   -1.661641, lower:   -1.661641, corrected:   -1.661641 energy:   -1.307895, bounds:[8.493326e+01, 2.744186e+02], delta:    0.690497, time:  49.20 ms
+[93    1    ]conf:   5, score:   -1.507120, lower:   -1.507120, corrected:   -1.507120 energy:   -0.748250, bounds:[8.493326e+01, 2.744186e+02], delta:    0.690497, time:  59.99 ms
+[93    3    ]conf:   6, score:   -1.452603, lower:   -1.452603, corrected:   -1.452603 energy:   -0.695115, bounds:[8.493326e+01, 2.744186e+02], delta:    0.690497, time:  62.34 ms
+Processed 3 leaves in 0.028858813 seconds.
+Loop complete. Bounds are now [9.770428e+01,2.494999e+02]
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:1164124, partial minimizations:    0, time:510.92 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [1.044778e-12, 8.248482e+13]
+Z Comparison: 8.166356e+13, 5.566904e+11
+Processing 26 internal nodes...
+Loop complete. Bounds are now [2.707316e+06,3.096032e+13]
+Current overall error bound: 0.9999999126, spread of [2.707316e+06, 3.096032e+13]
+Z Comparison: 0.000000e+00, 1.466227e+13
+Processing 1 leaf nodes...
+[94    1    ]conf:   1, score:  -17.979086, lower:  -17.979086, corrected:  -17.979086 energy:  -11.028199, bounds:[2.707316e+06, 3.096032e+13], delta:    1.000000, time: 629.18 ms
+Processed 1 leaves in 0.626028343 seconds.
+Loop complete. Bounds are now [1.218374e+08,1.629817e+13]
+Current overall error bound: 0.9999925245, spread of [1.218374e+08, 1.629817e+13]
+Z Comparison: 0.000000e+00, 1.169944e+13
+Processing 2 leaf nodes...
+[94    3    ]conf:   2, score:  -17.537325, lower:  -17.537325, corrected:  -17.537325 energy:  -10.697160, bounds:[1.218374e+08, 1.629817e+13], delta:    0.999993, time:    1.90 s
+[93    1    ]conf:   3, score:  -17.309143, lower:  -17.309143, corrected:  -17.309143 energy:  -11.958526, bounds:[1.218374e+08, 1.629817e+13], delta:    0.999993, time:    2.06 s
+Processed 2 leaves in 1.432740996 seconds.
+Loop complete. Bounds are now [7.618896e+08,4.599371e+12]
+Current overall error bound: 0.9998343492, spread of [7.618896e+08, 4.599371e+12]
+Z Comparison: 0.000000e+00, 3.097545e+12
+Processing 3 leaf nodes...
+[93    3    ]conf:   4, score:  -16.874416, lower:  -16.874416, corrected:  -16.874416 energy:  -11.304315, bounds:[7.618896e+08, 4.599371e+12], delta:    0.999834, time:    4.76 s
+[114   3    ]conf:   5, score:  -15.597828, lower:  -15.597828, corrected:  -15.597828 energy:  -10.086687, bounds:[7.618896e+08, 4.599371e+12], delta:    0.999834, time:    4.93 s
+[114   1    ]conf:   6, score:  -16.039205, lower:  -16.039205, corrected:  -16.039205 energy:  -10.608315, bounds:[7.618896e+08, 4.599371e+12], delta:    0.999834, time:    4.99 s
+Processed 3 leaves in 2.921601277 seconds.
+Loop complete. Bounds are now [1.034697e+09,1.502098e+12]
+Current overall error bound: 0.9993111658, spread of [1.034697e+09, 1.502098e+12]
+Z Comparison: 0.000000e+00, 6.911039e+11
+Processing 4 leaf nodes...
+[107   1    ]conf:   7, score:  -15.477979, lower:  -15.477979, corrected:  -15.477979 energy:  -12.004765, bounds:[1.034697e+09, 1.502098e+12], delta:    0.999311, time:    7.84 s
+[103   1    ]conf:   8, score:  -15.322614, lower:  -15.322614, corrected:  -15.322614 energy:  -12.010348, bounds:[1.034697e+09, 1.502098e+12], delta:    0.999311, time:    8.04 s
+[106   1    ]conf:   9, score:  -15.451223, lower:  -15.451223, corrected:  -15.451223 energy:  -12.015133, bounds:[1.034697e+09, 1.502098e+12], delta:    0.999311, time:    8.29 s
+[107   3    ]conf:  10, score:  -15.033846, lower:  -15.033846, corrected:  -15.033846 energy:  -11.878959, bounds:[1.034697e+09, 1.502098e+12], delta:    0.999311, time:    8.44 s
+Processed 4 leaves in 3.449950908 seconds.
+Loop complete. Bounds are now [3.405262e+09,8.133650e+11]
+Current overall error bound: 0.9958133656, spread of [3.405262e+09, 8.133650e+11]
+Z Comparison: 0.000000e+00, 3.462442e+11
+Processing 4 leaf nodes...
+[112   1    ]conf:  11, score:  -14.871886, lower:  -14.871886, corrected:  -14.871886 energy:  -12.139068, bounds:[3.405262e+09, 8.133650e+11], delta:    0.995813, time:   11.62 s
+[113   1    ]conf:  12, score:  -14.973498, lower:  -14.973498, corrected:  -14.973498 energy:  -12.252135, bounds:[3.405262e+09, 8.133650e+11], delta:    0.995813, time:   11.72 s
+[103   3    ]conf:  13, score:  -14.877853, lower:  -14.877853, corrected:  -14.877853 energy:  -11.877490, bounds:[3.405262e+09, 8.133650e+11], delta:    0.995813, time:   11.80 s
+[106   3    ]conf:  14, score:  -15.006827, lower:  -15.006827, corrected:  -15.006827 energy:  -11.780599, bounds:[3.405262e+09, 8.133650e+11], delta:    0.995813, time:   11.94 s
+Processed 4 leaves in 3.496725586 seconds.
+Loop complete. Bounds are now [6.040714e+09,4.697562e+11]
+Current overall error bound: 0.9871407462, spread of [6.040714e+09, 4.697562e+11]
+Z Comparison: 0.000000e+00, 2.212821e+11
+Processing 4 leaf nodes...
+[108   1    ]conf:  15, score:  -14.728557, lower:  -14.728557, corrected:  -14.728557 energy:  -11.784178, bounds:[6.040714e+09, 4.697562e+11], delta:    0.987141, time:   14.82 s
+[111   1    ]conf:  16, score:  -14.749068, lower:  -14.749068, corrected:  -14.749068 energy:  -11.923939, bounds:[6.040714e+09, 4.697562e+11], delta:    0.987141, time:   14.90 s
+[113   3    ]conf:  17, score:  -14.529039, lower:  -14.529039, corrected:  -14.529039 energy:  -12.145032, bounds:[6.040714e+09, 4.697562e+11], delta:    0.987141, time:   15.00 s
+[109   1    ]conf:  18, score:  -14.648685, lower:  -14.648685, corrected:  -14.648685 energy:  -11.474528, bounds:[6.040714e+09, 4.697562e+11], delta:    0.987141, time:   15.23 s
+Processed 4 leaves in 3.291044761 seconds.
+Loop complete. Bounds are now [8.042351e+09,2.504757e+11]
+Current overall error bound: 0.9678916958, spread of [8.042351e+09, 2.504757e+11]
+Z Comparison: 0.000000e+00, 1.345920e+11
+Processing 4 leaf nodes...
+[112   3    ]conf:  19, score:  -14.428466, lower:  -14.428466, corrected:  -14.428466 energy:  -11.264143, bounds:[8.042351e+09, 2.504757e+11], delta:    0.967892, time:   17.29 s
+[111   3    ]conf:  20, score:  -14.306215, lower:  -14.306215, corrected:  -14.306215 energy:  -11.663833, bounds:[8.042351e+09, 2.504757e+11], delta:    0.967892, time:   17.76 s
+[108   3    ]conf:  21, score:  -14.287792, lower:  -14.287792, corrected:  -14.287792 energy:  -11.647675, bounds:[8.042351e+09, 2.504757e+11], delta:    0.967892, time:   18.11 s
+[110   1    ]conf:  22, score:  -14.459135, lower:  -14.459135, corrected:  -14.459135 energy:  -11.376969, bounds:[8.042351e+09, 2.504757e+11], delta:    0.967892, time:   18.12 s
+Processed 4 leaves in 2.886279076 seconds.
+Loop complete. Bounds are now [9.120268e+09,1.169616e+11]
+Current overall error bound: 0.9220234050, spread of [9.120268e+09, 1.169616e+11]
+Z Comparison: 0.000000e+00, 6.718675e+10
+Processing 4 leaf nodes...
+[105   1    ]conf:  23, score:  -13.935017, lower:  -13.935017, corrected:  -13.935017 energy:  -11.059540, bounds:[9.120268e+09, 1.169616e+11], delta:    0.922023, time:   19.36 s
+[110   3    ]conf:  24, score:  -14.014238, lower:  -14.014238, corrected:  -14.014238 energy:  -11.059919, bounds:[9.120268e+09, 1.169616e+11], delta:    0.922023, time:   20.82 s
+[109   3    ]conf:  25, score:  -14.204424, lower:  -14.204424, corrected:  -14.204424 energy:  -11.141034, bounds:[9.120268e+09, 1.169616e+11], delta:    0.922023, time:   20.94 s
+[105   3    ]conf:  26, score:  -13.494296, lower:  -13.494296, corrected:  -13.494296 energy:  -11.345123, bounds:[9.120268e+09, 1.169616e+11], delta:    0.922023, time:   21.11 s
+Processed 4 leaves in 2.988659995 seconds.
+Loop complete. Bounds are now [9.718505e+09,5.037309e+10]
+Current overall error bound: 0.8070695104, spread of [9.718505e+09, 5.037309e+10]
+Z Comparison: 0.000000e+00, 1.942327e+10
+Processing 4 leaf nodes...
+[98    1    ]conf:  27, score:  -13.470296, lower:  -13.470296, corrected:  -13.470296 energy:  -12.557303, bounds:[9.718505e+09, 5.037309e+10], delta:    0.807070, time:   24.02 s
+[98    3    ]conf:  28, score:  -13.030145, lower:  -13.030145, corrected:  -13.030145 energy:  -12.186649, bounds:[9.718505e+09, 5.037309e+10], delta:    0.807070, time:   24.25 s
+[95    1    ]conf:  29, score:  -13.165015, lower:  -13.165015, corrected:  -13.165015 energy:  -11.539832, bounds:[9.718505e+09, 5.037309e+10], delta:    0.807070, time:   24.35 s
+[104   1    ]conf:  30, score:  -13.147763, lower:  -13.147763, corrected:  -13.147763 energy:  -11.203371, bounds:[9.718505e+09, 5.037309e+10], delta:    0.807070, time:   24.49 s
+Processed 4 leaves in 3.382039231 seconds.
+Loop complete. Bounds are now [1.257064e+10,3.380196e+10]
+sequence   12/  19   B1=LYS   K*(log10): 8.109444  in [7.702287 , 8.539028] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [1.989914 , 2.397070] (log10)                   , numConfs:    6, delta: 0.608   complex: [10.099357,10.528942] (log10)                   , numConfs:   30, delta: 0.628
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:38175, partial minimizations:    0, time:314.20 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9215594954, spread of [5.464814e+02, 6.966826e+03]
+Z Comparison: 5.641437e+03, 2.495648e+02
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.110422e+03,2.802309e+03]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:63828, partial minimizations:    0, time:379.24 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999995438, spread of [7.014243e+06, 1.537431e+13]
+Z Comparison: 1.387571e+13, 5.027248e+11
+Processing 3 internal nodes...
+Loop complete. Bounds are now [7.930665e+06,4.666796e+12]
+Current overall error bound: 0.9999983006, spread of [7.930665e+06, 4.666796e+12]
+Z Comparison: 0.000000e+00, 1.067140e+12
+Processing 1 leaf nodes...
+[117   1    ]conf:   1, score:  -16.425119, lower:  -16.425119, corrected:  -16.425119 energy:  -12.006471, bounds:[7.930665e+06, 4.666796e+12], delta:    0.999998, time:    1.15 s
+Processed 1 leaves in 1.150138853 seconds.
+Loop complete. Bounds are now [6.279663e+08,3.600276e+12]
+Current overall error bound: 0.9998255783, spread of [6.279663e+08, 3.600276e+12]
+Z Comparison: 0.000000e+00, 1.323699e+12
+Processing 2 leaf nodes...
+[126   1    ]conf:   2, score:  -16.167827, lower:  -16.167827, corrected:  -16.167827 energy:  -12.885520, bounds:[6.279663e+08, 3.600276e+12], delta:    0.999826, time:    3.29 s
+[125   1    ]conf:   3, score:  -16.114619, lower:  -16.114619, corrected:  -16.114619 energy:  -13.378655, bounds:[6.279663e+08, 3.600276e+12], delta:    0.999826, time:    3.31 s
+Processed 2 leaves in 2.153995527 seconds.
+Loop complete. Bounds are now [9.627737e+09,2.285577e+12]
+Current overall error bound: 0.9957876113, spread of [9.627737e+09, 2.285577e+12]
+Z Comparison: 0.000000e+00, 1.224802e+12
+Processing 3 leaf nodes...
+[117   3    ]conf:   4, score:  -15.978734, lower:  -15.978734, corrected:  -15.978734 energy:  -11.031026, bounds:[9.627737e+09, 2.285577e+12], delta:    0.995788, time:    3.87 s
+[126   3    ]conf:   5, score:  -15.725212, lower:  -15.725212, corrected:  -15.725212 energy:  -12.527184, bounds:[9.627737e+09, 2.285577e+12], delta:    0.995788, time:    4.72 s
+[123   1    ]conf:   6, score:  -15.834556, lower:  -15.834556, corrected:  -15.834556 energy:  -12.466441, bounds:[9.627737e+09, 2.285577e+12], delta:    0.995788, time:    5.15 s
+Processed 3 leaves in 1.843917958 seconds.
+Loop complete. Bounds are now [1.258485e+10,1.063732e+12]
+Current overall error bound: 0.9881691499, spread of [1.258485e+10, 1.063732e+12]
+Z Comparison: 0.000000e+00, 7.203223e+11
+Processing 4 leaf nodes...
+[124   1    ]conf:   7, score:  -15.293729, lower:  -15.293729, corrected:  -15.293729 energy:  -12.367015, bounds:[1.258485e+10, 1.063732e+12], delta:    0.988169, time:    7.41 s
+[125   3    ]conf:   8, score:  -15.671715, lower:  -15.671715, corrected:  -15.671715 energy:  -13.121779, bounds:[1.258485e+10, 1.063732e+12], delta:    0.988169, time:    7.64 s
+[124   3    ]conf:   9, score:  -14.851767, lower:  -14.851767, corrected:  -14.851767 energy:  -12.123480, bounds:[1.258485e+10, 1.063732e+12], delta:    0.988169, time:    7.83 s
+[123   3    ]conf:  10, score:  -15.392902, lower:  -15.392902, corrected:  -15.392902 energy:  -12.288917, bounds:[1.258485e+10, 1.063732e+12], delta:    0.988169, time:    7.91 s
+Processed 4 leaves in 2.750386038 seconds.
+Loop complete. Bounds are now [1.953922e+10,3.503639e+11]
+Current overall error bound: 0.9442316406, spread of [1.953922e+10, 3.503639e+11]
+Z Comparison: 0.000000e+00, 1.955380e+11
+Processing 4 leaf nodes...
+[120   3    ]conf:  11, score:  -14.285456, lower:  -14.285456, corrected:  -14.285456 energy:  -13.626148, bounds:[1.953922e+10, 3.503639e+11], delta:    0.944232, time:    8.78 s
+[118   1    ]conf:  12, score:  -14.569832, lower:  -14.569832, corrected:  -14.569832 energy:  -13.563489, bounds:[1.953922e+10, 3.503639e+11], delta:    0.944232, time:   10.21 s
+[122   1    ]conf:  13, score:  -14.705632, lower:  -14.705632, corrected:  -14.705632 energy:  -12.901930, bounds:[1.953922e+10, 3.503639e+11], delta:    0.944232, time:   10.22 s
+[120   1    ]conf:  14, score:  -14.729133, lower:  -14.729133, corrected:  -14.729133 energy:  -14.297129, bounds:[1.953922e+10, 3.503639e+11], delta:    0.944232, time:   10.35 s
+Processed 4 leaves in 2.438451497 seconds.
+Loop complete. Bounds are now [6.992984e+10,2.052165e+11]
+sequence   13/  19   B1=MET   K*(log10): 7.799174  in [7.397147 , 8.266724] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [3.045488 , 3.447516] (log10)                   , numConfs:    0, delta: 0.604   complex: [10.844663,11.312212] (log10)                   , numConfs:   14, delta: 0.659
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:47525, partial minimizations:    0, time:267.58 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9431384685, spread of [2.839880e+01, 4.994379e+02]
+Z Comparison: 3.741445e+02, 8.301401e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [5.759799e+01,2.642334e+02]
+Current overall error bound: 0.7820184996, spread of [5.759799e+01, 2.642334e+02]
+Z Comparison: 0.000000e+00, 9.209142e+01
+Processing 1 leaf nodes...
+[128   1    ]conf:   1, score:   -2.691200, lower:   -2.691200, corrected:   -2.691200 energy:   -2.434962, bounds:[5.759799e+01, 2.642334e+02], delta:    0.782018, time:  11.46 ms
+Processed 1 leaves in 0.009591159 seconds.
+Loop complete. Bounds are now [1.168885e+02,2.314325e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:107384, partial minimizations:    0, time:316.03 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999997738, spread of [7.052176e+05, 3.117414e+12]
+Z Comparison: 2.428722e+12, 2.882599e+11
+Processing 3 internal nodes...
+Loop complete. Bounds are now [7.973077e+05,2.138989e+12]
+Current overall error bound: 0.9999996273, spread of [7.973077e+05, 2.138989e+12]
+Z Comparison: 0.000000e+00, 6.070758e+11
+Processing 1 leaf nodes...
+[131   1    ]conf:   1, score:  -16.090589, lower:  -16.090589, corrected:  -16.090589 energy:  -11.916744, bounds:[7.973077e+05, 2.138989e+12], delta:    1.000000, time:    1.21 s
+Processed 1 leaves in 1.210310535 seconds.
+Loop complete. Bounds are now [5.337349e+08,1.532446e+12]
+Current overall error bound: 0.9996517105, spread of [5.337349e+08, 1.532446e+12]
+Z Comparison: 0.000000e+00, 8.429653e+11
+Processing 2 leaf nodes...
+[128   1    ]conf:   2, score:  -15.665979, lower:  -15.665979, corrected:  -15.665979 energy:  -12.882238, bounds:[5.337349e+08, 1.532446e+12], delta:    0.999652, time:    2.40 s
+[130   1    ]conf:   3, score:  -16.028008, lower:  -16.028008, corrected:  -16.028008 energy:  -12.705573, bounds:[5.337349e+08, 1.532446e+12], delta:    0.999652, time:    2.98 s
+Processed 2 leaves in 1.761228845 seconds.
+Loop complete. Bounds are now [5.263992e+09,6.942108e+11]
+Current overall error bound: 0.9924173010, spread of [5.263992e+09, 6.942108e+11]
+Z Comparison: 0.000000e+00, 6.886885e+11
+Processing 3 leaf nodes...
+[131   3    ]conf:   4, score:  -15.648891, lower:  -15.648891, corrected:  -15.648891 energy:  -11.776425, bounds:[5.263992e+09, 6.942108e+11], delta:    0.992417, time:    5.22 s
+[130   3    ]conf:   5, score:  -15.586319, lower:  -15.586319, corrected:  -15.586319 energy:  -12.494790, bounds:[5.263992e+09, 6.942108e+11], delta:    0.992417, time:    5.24 s
+[128   3    ]conf:   6, score:  -15.224940, lower:  -15.224940, corrected:  -15.224940 energy:  -12.167981, bounds:[5.263992e+09, 6.942108e+11], delta:    0.992417, time:    5.32 s
+Processed 3 leaves in 2.338903374 seconds.
+Loop complete. Bounds are now [7.910681e+09,8.168970e+09]
+sequence   14/  19   B1=PHE   K*(log10): 7.830442  in [7.533790 , 7.844395] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.067772 , 2.364424] (log10)                   , numConfs:    1, delta: 0.495   complex: [9.898214 , 9.912167] (log10)                   , numConfs:    6, delta: 0.032
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:28032, partial minimizations:    0, time:381.60 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.7304713779, spread of [2.752809e+02, 1.021342e+03]
+Z Comparison: 6.325758e+02, 1.222423e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [4.705573e+02,7.287891e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:74264, partial minimizations:    0, time:406.64 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999911679, spread of [3.272346e+06, 3.705080e+11]
+Z Comparison: 3.146135e+11, 8.292485e+09
+Processing 3 internal nodes...
+Loop complete. Bounds are now [3.606149e+06,1.735746e+11]
+Current overall error bound: 0.9999792242, spread of [3.606149e+06, 1.735746e+11]
+Z Comparison: 0.000000e+00, 1.747557e+10
+Processing 1 leaf nodes...
+[145   1    ]conf:   1, score:  -13.986538, lower:  -13.986538, corrected:  -13.986538 energy:  -11.827644, bounds:[3.606149e+06, 1.735746e+11], delta:    0.999979, time: 908.87 ms
+Processed 1 leaves in 0.906199435 seconds.
+Loop complete. Bounds are now [4.621838e+08,1.565576e+11]
+Current overall error bound: 0.9970478353, spread of [4.621838e+08, 1.565576e+11]
+Z Comparison: 0.000000e+00, 2.954218e+10
+Processing 2 leaf nodes...
+[148   1    ]conf:   2, score:  -13.792580, lower:  -13.792580, corrected:  -13.792580 energy:  -11.614695, bounds:[4.621838e+08, 1.565576e+11], delta:    0.997048, time:    1.79 s
+[147   1    ]conf:   3, score:  -13.968131, lower:  -13.968131, corrected:  -13.968131 energy:  -11.864028, bounds:[4.621838e+08, 1.565576e+11], delta:    0.997048, time:    2.22 s
+Processed 2 leaves in 1.306639288 seconds.
+Loop complete. Bounds are now [1.270020e+09,1.278232e+11]
+Current overall error bound: 0.9900642489, spread of [1.270020e+09, 1.278232e+11]
+Z Comparison: 0.000000e+00, 3.479586e+10
+Processing 3 leaf nodes...
+[149   1    ]conf:   4, score:  -13.712905, lower:  -13.712905, corrected:  -13.712905 energy:  -11.555667, bounds:[1.270020e+09, 1.278232e+11], delta:    0.990064, time:    3.89 s
+[133   1    ]conf:   5, score:  -13.750442, lower:  -13.750442, corrected:  -13.750442 energy:  -11.691308, bounds:[1.270020e+09, 1.278232e+11], delta:    0.990064, time:    3.92 s
+[144   1    ]conf:   6, score:  -13.765723, lower:  -13.765723, corrected:  -13.765723 energy:  -11.548403, bounds:[1.270020e+09, 1.278232e+11], delta:    0.990064, time:    3.92 s
+Processed 3 leaves in 1.69732651 seconds.
+Loop complete. Bounds are now [2.210709e+09,9.396807e+10]
+Current overall error bound: 0.9764738244, spread of [2.210709e+09, 9.396807e+10]
+Z Comparison: 0.000000e+00, 3.329417e+10
+Processing 4 leaf nodes...
+[147   3    ]conf:   7, score:  -13.526458, lower:  -13.526458, corrected:  -13.526458 energy:  -11.424853, bounds:[2.210709e+09, 9.396807e+10], delta:    0.976474, time:    5.86 s
+[146   1    ]conf:   8, score:  -13.687666, lower:  -13.687666, corrected:  -13.687666 energy:  -11.475821, bounds:[2.210709e+09, 9.396807e+10], delta:    0.976474, time:    5.96 s
+[145   3    ]conf:   9, score:  -13.544472, lower:  -13.544472, corrected:  -13.544472 energy:  -11.445792, bounds:[2.210709e+09, 9.396807e+10], delta:    0.976474, time:    6.04 s
+[135   1    ]conf:  10, score:  -13.390789, lower:  -13.390789, corrected:  -13.390789 energy:  -11.355107, bounds:[2.210709e+09, 9.396807e+10], delta:    0.976474, time:    6.15 s
+Processed 4 leaves in 2.236369243 seconds.
+Loop complete. Bounds are now [3.143471e+09,6.160665e+10]
+Current overall error bound: 0.9489751376, spread of [3.143471e+09, 6.160665e+10]
+Z Comparison: 0.000000e+00, 2.252331e+10
+Processing 4 leaf nodes...
+[144   3    ]conf:  11, score:  -13.324811, lower:  -13.324811, corrected:  -13.324811 energy:  -11.086554, bounds:[3.143471e+09, 6.160665e+10], delta:    0.948975, time:    7.95 s
+[133   3    ]conf:  12, score:  -13.309618, lower:  -13.309618, corrected:  -13.309618 energy:  -11.101090, bounds:[3.143471e+09, 6.160665e+10], delta:    0.948975, time:    8.19 s
+[149   3    ]conf:  13, score:  -13.271806, lower:  -13.271806, corrected:  -13.271806 energy:  -10.990337, bounds:[3.143471e+09, 6.160665e+10], delta:    0.948975, time:    8.31 s
+[148   3    ]conf:  14, score:  -13.350629, lower:  -13.350629, corrected:  -13.350629 energy:  -11.211157, bounds:[3.143471e+09, 6.160665e+10], delta:    0.948975, time:    8.38 s
+Processed 4 leaves in 2.230200461 seconds.
+Loop complete. Bounds are now [3.682803e+09,3.962267e+10]
+Current overall error bound: 0.9070531429, spread of [3.682803e+09, 3.962267e+10]
+Z Comparison: 0.000000e+00, 1.587086e+10
+Processing 4 leaf nodes...
+[136   1    ]conf:  15, score:  -13.096074, lower:  -13.096074, corrected:  -13.096074 energy:  -10.929355, bounds:[3.682803e+09, 3.962267e+10], delta:    0.907053, time:   10.40 s
+[146   3    ]conf:  16, score:  -13.246212, lower:  -13.246212, corrected:  -13.246212 energy:  -10.991274, bounds:[3.682803e+09, 3.962267e+10], delta:    0.907053, time:   10.40 s
+[137   1    ]conf:  17, score:  -13.043985, lower:  -13.043985, corrected:  -13.043985 energy:  -10.949697, bounds:[3.682803e+09, 3.962267e+10], delta:    0.907053, time:   10.43 s
+[134   1    ]conf:  18, score:  -13.015044, lower:  -13.015044, corrected:  -13.015044 energy:  -10.891533, bounds:[3.682803e+09, 3.962267e+10], delta:    0.907053, time:   10.47 s
+Processed 4 leaves in 2.088028605 seconds.
+Loop complete. Bounds are now [4.094353e+09,2.416337e+10]
+Current overall error bound: 0.8305553890, spread of [4.094353e+09, 2.416337e+10]
+Z Comparison: 0.000000e+00, 9.411443e+09
+Processing 4 leaf nodes...
+[132   1    ]conf:  19, score:  -12.905825, lower:  -12.905825, corrected:  -12.905825 energy:  -10.661170, bounds:[4.094353e+09, 2.416337e+10], delta:    0.830555, time:   11.69 s
+[135   3    ]conf:  20, score:  -12.948012, lower:  -12.948012, corrected:  -12.948012 energy:  -10.823272, bounds:[4.094353e+09, 2.416337e+10], delta:    0.830555, time:   12.37 s
+[136   3    ]conf:  21, score:  -12.656481, lower:  -12.656481, corrected:  -12.656481 energy:  -10.441684, bounds:[4.094353e+09, 2.416337e+10], delta:    0.830555, time:   12.39 s
+[137   3    ]conf:  22, score:  -12.603929, lower:  -12.603929, corrected:  -12.603929 energy:  -10.436972, bounds:[4.094353e+09, 2.416337e+10], delta:    0.830555, time:   12.48 s
+Processed 4 leaves in 2.007349946 seconds.
+Loop complete. Bounds are now [4.330916e+09,1.498849e+10]
+Current overall error bound: 0.7110505436, spread of [4.330916e+09, 1.498849e+10]
+Z Comparison: 0.000000e+00, 4.991067e+09
+Processing 4 leaf nodes...
+[140   1    ]conf:  23, score:  -12.264948, lower:  -12.264948, corrected:  -12.264948 energy:  -11.635926, bounds:[4.330916e+09, 1.498849e+10], delta:    0.711051, time:   14.23 s
+[142   1    ]conf:  24, score:  -12.330769, lower:  -12.330769, corrected:  -12.330769 energy:  -11.766706, bounds:[4.330916e+09, 1.498849e+10], delta:    0.711051, time:   14.42 s
+[134   3    ]conf:  25, score:  -12.575673, lower:  -12.575673, corrected:  -12.575673 energy:  -10.314094, bounds:[4.330916e+09, 1.498849e+10], delta:    0.711051, time:   14.52 s
+[132   3    ]conf:  26, score:  -12.464469, lower:  -12.464469, corrected:  -12.464469 energy:  -10.341662, bounds:[4.330916e+09, 1.498849e+10], delta:    0.711051, time:   14.71 s
+Processed 4 leaves in 2.224175995 seconds.
+Loop complete. Bounds are now [5.149735e+09,1.081624e+10]
+sequence   15/  19   B1=SER   K*(log10): 7.039172  in [6.849183 , 7.361464] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.672613 , 2.862602] (log10)                   , numConfs:    0, delta: 0.354   complex: [9.711785 ,10.034076] (log10)                   , numConfs:   26, delta: 0.524
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:29989, partial minimizations:    0, time:385.08 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 70.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9249289056, spread of [1.509904e+02, 2.011299e+03]
+Z Comparison: 1.607874e+03, 5.329052e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [3.067270e+02,8.520756e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:83034, partial minimizations:    0, time:382.03 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999993950, spread of [6.585900e+05, 1.088629e+12]
+Z Comparison: 9.983282e+11, 2.638238e+10
+Processing 3 internal nodes...
+Loop complete. Bounds are now [7.444908e+05,2.802279e+11]
+Current overall error bound: 0.9999973433, spread of [7.444908e+05, 2.802279e+11]
+Z Comparison: 0.000000e+00, 5.545333e+10
+Processing 1 leaf nodes...
+[151   1    ]conf:   1, score:  -14.671354, lower:  -14.671354, corrected:  -14.671354 energy:  -12.077818, bounds:[7.444908e+05, 2.802279e+11], delta:    0.999997, time: 987.44 ms
+Processed 1 leaves in 0.984609678 seconds.
+Loop complete. Bounds are now [7.000182e+08,2.254738e+11]
+Current overall error bound: 0.9968953457, spread of [7.000182e+08, 2.254738e+11]
+Z Comparison: 0.000000e+00, 5.643641e+10
+Processing 2 leaf nodes...
+[153   1    ]conf:   2, score:  -14.308085, lower:  -14.308085, corrected:  -14.308085 energy:  -11.650479, bounds:[7.000182e+08, 2.254738e+11], delta:    0.996895, time:    2.83 s
+[151   3    ]conf:   3, score:  -14.230814, lower:  -14.230814, corrected:  -14.230814 energy:  -11.665203, bounds:[7.000182e+08, 2.254738e+11], delta:    0.996895, time:    2.85 s
+Processed 2 leaves in 1.860540409 seconds.
+Loop complete. Bounds are now [1.388719e+09,1.697261e+11]
+Current overall error bound: 0.9918178825, spread of [1.388719e+09, 1.697261e+11]
+Z Comparison: 0.000000e+00, 6.798195e+10
+Processing 3 leaf nodes...
+[154   1    ]conf:   4, score:  -14.071025, lower:  -14.071025, corrected:  -14.071025 energy:  -11.340430, bounds:[1.388719e+09, 1.697261e+11], delta:    0.991818, time:    4.69 s
+[152   1    ]conf:   5, score:  -14.123823, lower:  -14.123823, corrected:  -14.123823 energy:  -11.400253, bounds:[1.388719e+09, 1.697261e+11], delta:    0.991818, time:    4.71 s
+[155   1    ]conf:   6, score:  -14.217642, lower:  -14.217642, corrected:  -14.217642 energy:  -11.536055, bounds:[1.388719e+09, 1.697261e+11], delta:    0.991818, time:    4.72 s
+Processed 3 leaves in 1.86971574 seconds.
+Loop complete. Bounds are now [2.093960e+09,1.024494e+11]
+Current overall error bound: 0.9795610270, spread of [2.093960e+09, 1.024494e+11]
+Z Comparison: 0.000000e+00, 5.674389e+10
+Processing 4 leaf nodes...
+[150   1    ]conf:   7, score:  -14.057587, lower:  -14.057587, corrected:  -14.057587 energy:  -11.121988, bounds:[2.093960e+09, 1.024494e+11], delta:    0.979561, time:    6.28 s
+[152   3    ]conf:   8, score:  -13.684547, lower:  -13.684547, corrected:  -13.684547 energy:  -11.037650, bounds:[2.093960e+09, 1.024494e+11], delta:    0.979561, time:    6.90 s
+[153   3    ]conf:   9, score:  -13.865670, lower:  -13.865670, corrected:  -13.865670 energy:  -11.282524, bounds:[2.093960e+09, 1.024494e+11], delta:    0.979561, time:    6.92 s
+[155   3    ]conf:  10, score:  -13.777710, lower:  -13.777710, corrected:  -13.777710 energy:  -11.158767, bounds:[2.093960e+09, 1.024494e+11], delta:    0.979561, time:    7.07 s
+Processed 4 leaves in 2.351996997 seconds.
+Loop complete. Bounds are now [2.685611e+09,4.629715e+10]
+Current overall error bound: 0.9419918735, spread of [2.685611e+09, 4.629715e+10]
+Z Comparison: 0.000000e+00, 2.712871e+10
+Processing 4 leaf nodes...
+[154   3    ]conf:  11, score:  -13.631536, lower:  -13.631536, corrected:  -13.631536 energy:  -11.057618, bounds:[2.685611e+09, 4.629715e+10], delta:    0.941992, time:    8.97 s
+[150   3    ]conf:  12, score:  -13.616407, lower:  -13.616407, corrected:  -13.616407 energy:  -10.985907, bounds:[2.685611e+09, 4.629715e+10], delta:    0.941992, time:    8.97 s
+[165   1    ]conf:  13, score:  -13.160095, lower:  -13.160095, corrected:  -13.160095 energy:  -12.872201, bounds:[2.685611e+09, 4.629715e+10], delta:    0.941992, time:    9.29 s
+[163   1    ]conf:  14, score:  -13.085544, lower:  -13.085544, corrected:  -13.085544 energy:  -12.839358, bounds:[2.685611e+09, 4.629715e+10], delta:    0.941992, time:    9.56 s
+Processed 4 leaves in 2.481416353 seconds.
+Loop complete. Bounds are now [8.116377e+09,2.459921e+10]
+sequence   16/  19   B1=THR   K*(log10): 7.422610  in [6.978884 , 7.904169] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.486752 , 2.930478] (log10)                   , numConfs:    0, delta: 0.640   complex: [9.909362 ,10.390921] (log10)                   , numConfs:   14, delta: 0.670
+Running until leaf is found...
+MARK* expanded:         7, queued:         0, scored/sec:179075, partial minimizations:    0, time:298.04 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9750435466, spread of [5.863569e+01, 2.349520e+03]
+Z Comparison: 2.258400e+03, 1.818286e+01
+Processing 6 internal nodes...
+Loop complete. Bounds are now [2.321313e+02,1.159756e+03]
+Current overall error bound: 0.7998447974, spread of [2.321313e+02, 1.159756e+03]
+Z Comparison: 0.000000e+00, 4.499962e+02
+Processing 1 leaf nodes...
+[170   1    ]conf:   1, score:   -3.685309, lower:   -3.685309, corrected:   -3.685309 energy:   -3.378804, bounds:[2.321313e+02, 1.159756e+03], delta:    0.799845, time:  10.88 ms
+Processed 1 leaves in 0.008578139 seconds.
+Loop complete. Bounds are now [4.804223e+02,9.580512e+02]
+Running until leaf is found...
+MARK* expanded:         7, queued:         0, scored/sec:121434, partial minimizations:    0, time:346.40 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 72.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [5.635566e-13, 2.327528e+13]
+Z Comparison: 2.313759e+13, 9.335478e+10
+Processing 6 internal nodes...
+Loop complete. Bounds are now [1.465168e+06,8.651967e+12]
+Current overall error bound: 0.9999998307, spread of [1.465168e+06, 8.651967e+12]
+Z Comparison: 0.000000e+00, 3.268158e+12
+Processing 1 leaf nodes...
+[170   1    ]conf:   1, score:  -17.088887, lower:  -17.088887, corrected:  -17.088887 energy:  -13.372153, bounds:[1.465168e+06, 8.651967e+12], delta:    1.000000, time:    1.19 s
+Processed 1 leaves in 1.189358115 seconds.
+Loop complete. Bounds are now [6.203215e+09,5.390011e+12]
+Current overall error bound: 0.9988491275, spread of [6.203215e+09, 5.390011e+12]
+Z Comparison: 0.000000e+00, 3.745717e+12
+Processing 2 leaf nodes...
+[170   3    ]conf:   2, score:  -16.640051, lower:  -16.640051, corrected:  -16.640051 energy:  -12.790695, bounds:[6.203215e+09, 5.390011e+12], delta:    0.998849, time:    2.89 s
+[173   1    ]conf:   3, score:  -16.857523, lower:  -16.857523, corrected:  -16.857523 energy:  -12.095426, bounds:[6.203215e+09, 5.390011e+12], delta:    0.998849, time:    3.34 s
+Processed 2 leaves in 2.151212773 seconds.
+Loop complete. Bounds are now [9.250015e+09,1.647341e+12]
+Current overall error bound: 0.9943848801, spread of [9.250015e+09, 1.647341e+12]
+Z Comparison: 0.000000e+00, 1.354578e+12
+Processing 3 leaf nodes...
+[172   1    ]conf:   4, score:  -15.189229, lower:  -15.189229, corrected:  -15.189229 energy:  -12.508046, bounds:[9.250015e+09, 1.647341e+12], delta:    0.994385, time:    5.91 s
+[173   3    ]conf:   5, score:  -16.415964, lower:  -16.415964, corrected:  -16.415964 energy:  -11.972043, bounds:[9.250015e+09, 1.647341e+12], delta:    0.994385, time:    5.92 s
+[169   1    ]conf:   6, score:  -15.339184, lower:  -15.339184, corrected:  -15.339184 energy:  -12.072302, bounds:[9.250015e+09, 1.647341e+12], delta:    0.994385, time:    6.02 s
+Processed 3 leaves in 2.677934636 seconds.
+Loop complete. Bounds are now [1.197155e+10,2.954845e+11]
+Current overall error bound: 0.9594850181, spread of [1.197155e+10, 2.954845e+11]
+Z Comparison: 0.000000e+00, 2.822555e+11
+Processing 4 leaf nodes...
+[174   3    ]conf:   7, score:  -14.538507, lower:  -14.538507, corrected:  -14.538507 energy:  -12.409362, bounds:[1.197155e+10, 2.954845e+11], delta:    0.959485, time:    8.62 s
+[174   1    ]conf:   8, score:  -14.980253, lower:  -14.980253, corrected:  -14.980253 energy:  -12.904068, bounds:[1.197155e+10, 2.954845e+11], delta:    0.959485, time:    9.19 s
+[172   3    ]conf:   9, score:  -14.748194, lower:  -14.748194, corrected:  -14.748194 energy:  -12.200579, bounds:[1.197155e+10, 2.954845e+11], delta:    0.959485, time:    9.35 s
+[169   3    ]conf:  10, score:  -14.899367, lower:  -14.899367, corrected:  -14.899367 energy:  -11.290331, bounds:[1.197155e+10, 2.954845e+11], delta:    0.959485, time:    9.56 s
+Processed 4 leaves in 3.537147962 seconds.
+Loop complete. Bounds are now [1.705628e+10,1.831370e+10]
+sequence   17/  19   B1=TRP   K*(log10): 7.550261  in [7.250496 , 7.581153] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.681623 , 2.981389] (log10)                   , numConfs:    1, delta: 0.499   complex: [10.231884,10.262776] (log10)                   , numConfs:   10, delta: 0.069
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:27318, partial minimizations:    0, time:296.01 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.8874269445, spread of [3.322593e+01, 2.951500e+02]
+Z Comparison: 2.243594e+02, 1.573935e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [6.739392e+01,1.493364e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:104335, partial minimizations:    0, time:329.07 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999998874, spread of [7.928512e+05, 7.040844e+12]
+Z Comparison: 6.350744e+12, 3.768618e+11
+Processing 3 internal nodes...
+Loop complete. Bounds are now [8.964024e+05,2.143819e+12]
+Current overall error bound: 0.9999995819, spread of [8.964024e+05, 2.143819e+12]
+Z Comparison: 0.000000e+00, 7.937062e+11
+Processing 1 leaf nodes...
+[179   1    ]conf:   1, score:  -16.249562, lower:  -16.249562, corrected:  -16.249562 energy:  -12.790775, bounds:[8.964024e+05, 2.143819e+12], delta:    1.000000, time:    1.30 s
+Processed 1 leaves in 1.292943433 seconds.
+Loop complete. Bounds are now [2.327687e+09,1.352439e+12]
+Current overall error bound: 0.9982788976, spread of [2.327687e+09, 1.352439e+12]
+Z Comparison: 0.000000e+00, 9.130603e+11
+Processing 2 leaf nodes...
+[180   1    ]conf:   2, score:  -16.016963, lower:  -16.016963, corrected:  -16.016963 energy:  -12.616646, bounds:[2.327687e+09, 1.352439e+12], delta:    0.998279, time:    3.76 s
+[179   3    ]conf:   3, score:  -15.807838, lower:  -15.807838, corrected:  -15.807838 energy:  -12.386512, bounds:[2.327687e+09, 1.352439e+12], delta:    0.998279, time:    3.77 s
+Processed 2 leaves in 2.475648465 seconds.
+Loop complete. Bounds are now [5.238880e+09,4.422903e+11]
+Current overall error bound: 0.9881551114, spread of [5.238880e+09, 4.422903e+11]
+Z Comparison: 0.000000e+00, 3.290613e+11
+Processing 3 leaf nodes...
+[180   3    ]conf:   4, score:  -15.575122, lower:  -15.575122, corrected:  -15.575122 energy:  -12.369221, bounds:[5.238880e+09, 4.422903e+11], delta:    0.988155, time:    6.23 s
+[181   1    ]conf:   5, score:  -14.539748, lower:  -14.539748, corrected:  -14.539748 energy:  -10.343971, bounds:[5.238880e+09, 4.422903e+11], delta:    0.988155, time:    6.25 s
+[176   1    ]conf:   6, score:  -14.308997, lower:  -14.308997, corrected:  -14.308997 energy:  -11.969435, bounds:[5.238880e+09, 4.422903e+11], delta:    0.988155, time:    6.26 s
+Processed 3 leaves in 2.491088482 seconds.
+Loop complete. Bounds are now [7.001631e+09,1.149918e+11]
+Current overall error bound: 0.9391118814, spread of [7.001631e+09, 1.149918e+11]
+Z Comparison: 0.000000e+00, 8.189513e+10
+Processing 4 leaf nodes...
+[175   1    ]conf:   7, score:  -13.989626, lower:  -13.989626, corrected:  -13.989626 energy:  -10.942198, bounds:[7.001631e+09, 1.149918e+11], delta:    0.939112, time:    9.14 s
+[176   3    ]conf:   8, score:  -13.868446, lower:  -13.868446, corrected:  -13.868446 energy:  -10.953694, bounds:[7.001631e+09, 1.149918e+11], delta:    0.939112, time:    9.36 s
+[181   3    ]conf:   9, score:  -14.097989, lower:  -14.097989, corrected:  -14.097989 energy:  -10.221372, bounds:[7.001631e+09, 1.149918e+11], delta:    0.939112, time:    9.36 s
+[182   1    ]conf:  10, score:  -14.285259, lower:  -14.285259, corrected:  -14.285259 energy:  -10.251890, bounds:[7.001631e+09, 1.149918e+11], delta:    0.939112, time:    9.59 s
+Processed 4 leaves in 3.321351266 seconds.
+Loop complete. Bounds are now [7.272481e+09,3.336747e+10]
+Current overall error bound: 0.7820487787, spread of [7.272481e+09, 3.336747e+10]
+Z Comparison: 0.000000e+00, 2.544156e+10
+Processing 4 leaf nodes...
+[175   3    ]conf:  11, score:  -13.548983, lower:  -13.548983, corrected:  -13.548983 energy:  -10.318990, bounds:[7.272481e+09, 3.336747e+10], delta:    0.782049, time:   12.55 s
+[177   1    ]conf:  12, score:  -12.780237, lower:  -12.780237, corrected:  -12.780237 energy:  -10.146594, bounds:[7.272481e+09, 3.336747e+10], delta:    0.782049, time:   12.83 s
+[177   3    ]conf:  13, score:  -12.329485, lower:  -12.329485, corrected:  -12.329485 energy:   -9.942270, bounds:[7.272481e+09, 3.336747e+10], delta:    0.782049, time:   12.86 s
+[182   3    ]conf:  14, score:  -13.843504, lower:  -13.843504, corrected:  -13.843504 energy:  -10.094074, bounds:[7.272481e+09, 3.336747e+10], delta:    0.782049, time:   12.93 s
+Processed 4 leaves in 3.336606985 seconds.
+Loop complete. Bounds are now [7.379198e+09,8.032627e+09]
+sequence   18/  19   B1=TYR   K*(log10): 8.039388  in [7.693843 , 8.076237] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [1.828621 , 2.174166] (log10)                   , numConfs:    0, delta: 0.549   complex: [9.868009 , 9.904858] (log10)                   , numConfs:   14, delta: 0.081
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:52802, partial minimizations:    0, time:222.78 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.8526740805, spread of [7.229325e+01, 4.907028e+02]
+Z Comparison: 3.769632e+02, 4.061932e+01
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.469183e+02,2.403158e+02]
+Running until leaf is found...
+MARK* expanded:         4, queued:         0, scored/sec:123269, partial minimizations:    0, time:227.13 us, delta:1.00000000000 heapMem:1.0% of 4.0 GiB, 74.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999999947, spread of [1.652477e+02, 3.145256e+10]
+Z Comparison: 2.658483e+10, 4.195013e+09
+Processing 3 internal nodes...
+Loop complete. Bounds are now [1.868166e+02,1.514454e+10]
+Current overall error bound: 0.9999999877, spread of [1.868166e+02, 1.514454e+10]
+Z Comparison: 0.000000e+00, 8.859989e+09
+Processing 1 leaf nodes...
+[184   1    ]conf:   1, score:  -13.583702, lower:  -13.583702, corrected:  -13.583702 energy:  -13.157856, bounds:[1.868166e+02, 1.514454e+10], delta:    1.000000, time:    1.01 s
+Processed 1 leaves in 1.007156453 seconds.
+Loop complete. Bounds are now [4.320991e+09,1.060554e+10]
+sequence   19/  19   B1=VAL   K*(log10): 7.468507  in [7.254801 , 7.858457] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [2.167076 , 2.380782] (log10)                   , numConfs:    0, delta: 0.389   complex: [9.635583 ,10.025533] (log10)                   , numConfs:    1, delta: 0.593
+OSPREY returned 19 scored sequences.
+Enumerating 32 complex conformations for B1=asn...
+Wrote 10 structures for B1=asn to ASN.pdb.
+Enumerating 4 complex conformations for B1=ALA...
+WARNING: B1=ALA has only 4 finite conformations; requested 10.
+Wrote 4 structures for B1=ALA to ALA.pdb.
+Enumerating 136 complex conformations for B1=ARG...
+  B1=ARG: evaluated 100/136 conformations.
+Wrote 10 structures for B1=ARG to ARG.pdb.
+Enumerating 20 complex conformations for B1=ASP...
+Wrote 10 structures for B1=ASP to ASP.pdb.
+Enumerating 12 complex conformations for B1=CYS...
+Wrote 10 structures for B1=CYS to CYS.pdb.
+Enumerating 36 complex conformations for B1=GLN...
+Wrote 10 structures for B1=GLN to GLN.pdb.
+Enumerating 32 complex conformations for B1=GLU...
+Wrote 10 structures for B1=GLU to GLU.pdb.
+Enumerating 4 complex conformations for B1=GLY...
+WARNING: B1=GLY has only 4 finite conformations; requested 10.
+Wrote 4 structures for B1=GLY to GLY.pdb.
+Enumerating 32 complex conformations for B1=HIS...
+Wrote 10 structures for B1=HIS to HIS.pdb.
+Enumerating 28 complex conformations for B1=ILE...
+Wrote 10 structures for B1=ILE to ILE.pdb.
+Enumerating 20 complex conformations for B1=LEU...
+Wrote 10 structures for B1=LEU to LEU.pdb.
+Enumerating 108 complex conformations for B1=LYS...
+  B1=LYS: evaluated 100/108 conformations.
+Wrote 10 structures for B1=LYS to LYS.pdb.
+Enumerating 52 complex conformations for B1=MET...
+Wrote 10 structures for B1=MET to MET.pdb.
+Enumerating 16 complex conformations for B1=PHE...
+Wrote 10 structures for B1=PHE to PHE.pdb.
+Enumerating 72 complex conformations for B1=SER...
+Wrote 10 structures for B1=SER to SER.pdb.
+Enumerating 72 complex conformations for B1=THR...
+Wrote 10 structures for B1=THR to THR.pdb.
+Enumerating 28 complex conformations for B1=TRP...
+Wrote 10 structures for B1=TRP to TRP.pdb.
+Enumerating 32 complex conformations for B1=TYR...
+Wrote 10 structures for B1=TYR to TYR.pdb.
+Enumerating 12 complex conformations for B1=VAL...
+Wrote 10 structures for B1=VAL to VAL.pdb.
+All requested sequence identities have estimated scores within the requested partition-function epsilon.

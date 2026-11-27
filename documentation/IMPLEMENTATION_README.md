@@ -84,6 +84,23 @@ This follows the construction used in `flexibility_study/IAS.py` and
 `run_wt_flex_structure_markstar.py`. The protein-only conformational space
 does not receive these ligand pose degrees of freedom.
 
+The implementation is equivalent to:
+
+```python
+ligand_translate_rotate = osprey.c.confspace.StrandFlex.TranslateRotate(10, 2.0)
+ligand_with_pose_dofs = [strands["B"], ligand_translate_rotate]
+protein = osprey.ConfSpace(strands["A"])
+ligand = osprey.ConfSpace([ligand_with_pose_dofs])
+complex_space = osprey.ConfSpace([strands["A"], ligand_with_pose_dofs])
+```
+
+The bounds are currently fixed constants in `markstar_scan.py`, not CLI
+options. The per-attempt manifest records `translation_rotation_enabled`,
+`translation_rotation_max_rotation_degrees`, and
+`translation_rotation_max_translation_angstrom`; the workflow manifest records
+the same settings for each position. The sequential driver verifies these
+settings before resuming.
+
 OSPREY represents this as six bounded degrees of freedom: three rotations,
 each bounded by ±10 degrees, and three translations, each bounded by ±2.0 Å.
 These are whole-strand movements relative to the pose in the input PDB, in
@@ -225,6 +242,10 @@ and GLU B2 near the beginning. `structures/manifest.tsv` is a separate file
 containing exported structure ranks, energies and RC assignments.
 
 ## Structure export
+
+For the full step-by-step export algorithm, progress files, sequential
+handoff behavior, and optimization tradeoffs, see
+[MARK* structure-export workflow](STRUCTURE_EXPORT_WORKFLOW.md).
 
 After MARK* returns, the script writes up to `--top-k` (default 10) complex
 structures **per returned amino-acid identity**, not the top 10 identities by
