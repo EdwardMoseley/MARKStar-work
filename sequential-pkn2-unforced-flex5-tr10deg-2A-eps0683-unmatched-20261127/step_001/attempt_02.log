@@ -1,0 +1,34 @@
+Input: /home/users/etm33/src/OSPREY3/MARKStar-work/PKN2_SAV1_unforced_pilot_model_0.clean.pdb
+Mutation target: HIS B1; CA (-9.932, 2.462, 16.708)
+PRO excluded explicitly; this is not a complete 20-identity scan.
+Selected 1 of 5 requested neighbors within 4 Å:
+  GLU B2: 3.805 Å
+WARNING: fewer neighbors than requested are within the radius; using all available.
+WARNING: Using incubator modules: jdk.incubator.foreign
+OSPREY 3.3-dev, Python 3.11.15, Java 17.0.18, Linux-7.0.0-43-generic-x86_64-with-glibc2.43
+Using up to 4096 MiB heap memory: 128 MiB for garbage, 3968 MiB for storage
+read PDB file from file: /home/users/etm33/src/OSPREY3/MARKStar-work/PKN2_SAV1_unforced_pilot_model_0.clean.pdb
+WARNING: 1 Strand residue(s) could not be matched to templates and were automatically deleted:
+HIS A 100
+WARNING: OSPREY removed unmatched chain A residues: A100 (HIS)
+Calculating reference energies for 0 residue confs...
+Calculating energy matrix with 0 entries
+Calculating energy matrix with 0 entries
+Calculating reference energies for 196 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 201.5 ms
+Calculating energy matrix with 1879 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 1.7 s
+Calculating energy matrix with 1879 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 91.2 ms
+Calculating reference energies for 196 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 165.9 ms
+Calculating energy matrix with 1879 entries
+Progress:    7.4%   ETA: 1.1 m
+Progress:   13.4%   ETA: 1.1 m
+Progress:   24.3%   ETA: 56.3 s
+Progress:   35.7%   ETA: 39.1 s
+Progress:   46.6%   ETA: 29.2 s
