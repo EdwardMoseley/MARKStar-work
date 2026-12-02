@@ -1,1 +1,4 @@
 Step 1/15: B1; input /home/users/etm33/src/OSPREY3/MARKStar-work/PKN2_SAV1_unforced_pilot_model_0.clean.pdb
+Step 2/15: B2; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-unforced-flex5-tr10deg-2A-eps0683-unmatched-20261127/step_001/next_input.pdb
+Step 3/15: B3; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-unforced-flex5-tr10deg-2A-eps0683-unmatched-20261127/step_002/next_input.pdb
+Step 4/15: B4; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-unforced-flex5-tr10deg-2A-eps0683-unmatched-20261127/step_003/next_input.pdb

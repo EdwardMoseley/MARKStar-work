@@ -1,0 +1,27 @@
+MARK* score validation failed:
+B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite
+B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=ILE: no estimated K* score
+B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=THR: no estimated K* score
+B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B7=VAL: no estimated K* score
+B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite

@@ -1,0 +1,14 @@
+MARK* score validation failed:
+B8=ser ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=ALA ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=GLY ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=ILE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=MET ligand: effective epsilon 0.800131 exceeds requested 0.683 or is non-finite
+B8=PHE ligand: effective epsilon 0.812437 exceeds requested 0.683 or is non-finite
+B8=THR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=VAL ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite

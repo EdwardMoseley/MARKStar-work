@@ -4,3 +4,14 @@ Step 3/15: B3; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark
 Step 4/15: B4; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_003/next_input.pdb
 Step 5/15: B5; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_004/next_input.pdb
 Step 6/15: B6; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_005/next_input.pdb
+Step 7/15: B7; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_006/next_input.pdb
+Step 8/15: B8; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_007/next_input.pdb
+Step 9/15: B9; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_008/next_input.pdb
+Step 10/15: B10; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_009/next_input.pdb
+Step 11/15: B11; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_010/next_input.pdb
+Step 12/15: B12; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_011/next_input.pdb
+Step 13/15: B13; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_012/next_input.pdb
+Step 14/15: B14; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_013/next_input.pdb
+Step 15/15: B15; input /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_014/next_input.pdb
+Workflow finished; manifest: /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/workflow_manifest.csv
+WARNING: one or more steps were skipped or had warnings; inspect the manifest and logs.

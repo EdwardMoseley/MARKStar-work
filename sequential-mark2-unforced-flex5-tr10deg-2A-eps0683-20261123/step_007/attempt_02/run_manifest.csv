@@ -1,0 +1,82 @@
+schema_version,started_utc,updated_utc,status,phase,error,input_pdb,input_sha256,output_directory,python_version,forcefield,requested_neighbors,selected_neighbors,radius_angstrom,distance_metric,translation_rotation_enabled,translation_rotation_max_rotation_degrees,translation_rotation_max_translation_angstrom,cpus,heap_mib,epsilon,top_k,exclude_proline,requested_amino_acids,stability_filter,max_simultaneous_mutations,score_problems,exported_identities,role,residue_id,chain,residue_number,input_residue_name,osprey_wild_type,ca_x_angstrom,ca_y_angstrom,ca_z_angstrom,distance_to_target_ca_angstrom,flexibility,allowed_identities,configuration
+1,2026-11-27T19:53:00.350932+00:00,2026-11-28T06:41:58.557684+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite
+  B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ILE: no estimated K* score
+  B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=THR: no estimated K* score
+  B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=VAL: no estimated K* score
+  B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_006/next_input.pdb,7dac532e95a87b74d2b5437d8aa2744ae275fcd39dd28ebdd7bad8dbdd29969a,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_007/attempt_02,3.11.15,AMBER,5,2,4.0,CA-to-CA,True,10.0,2.0,4,4096,0.683,10,True,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite"", ""B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ILE: no estimated K* score"", ""B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=THR: no estimated K* score"", ""B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=VAL: no estimated K* score"", ""B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite""]","[""GLY"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",mutation_target,B7,B,7,GLY,GLY,-3.354,7.14,9.766,0.0,continuous,requested_amino_acids,configured
+1,2026-11-27T19:53:00.350932+00:00,2026-11-28T06:41:58.557684+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite
+  B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ILE: no estimated K* score
+  B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=THR: no estimated K* score
+  B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=VAL: no estimated K* score
+  B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_006/next_input.pdb,7dac532e95a87b74d2b5437d8aa2744ae275fcd39dd28ebdd7bad8dbdd29969a,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_007/attempt_02,3.11.15,AMBER,5,2,4.0,CA-to-CA,True,10.0,2.0,4,4096,0.683,10,True,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite"", ""B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ILE: no estimated K* score"", ""B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=THR: no estimated K* score"", ""B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=VAL: no estimated K* score"", ""B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite""]","[""GLY"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",neighbor,B8,B,8,SER,SER,-2.723,3.854,11.514,3.7751107268529216,continuous,wild_type_only,configured
+1,2026-11-27T19:53:00.350932+00:00,2026-11-28T06:41:58.557684+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite
+  B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ILE: no estimated K* score
+  B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=THR: no estimated K* score
+  B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=VAL: no estimated K* score
+  B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_006/next_input.pdb,7dac532e95a87b74d2b5437d8aa2744ae275fcd39dd28ebdd7bad8dbdd29969a,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-flex5-tr10deg-2A-eps0683-20261123/step_007/attempt_02,3.11.15,AMBER,5,2,4.0,CA-to-CA,True,10.0,2.0,4,4096,0.683,10,True,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B7=ALA ligand: effective epsilon 0.970137 exceeds requested 0.683 or is non-finite"", ""B7=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=ILE: no estimated K* score"", ""B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=THR: no estimated K* score"", ""B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B7=VAL: no estimated K* score"", ""B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite""]","[""GLY"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",neighbor,B6,B,6,TRP,TRP,-6.123,9.674,10.304,3.791828187035905,continuous,wild_type_only,configured
