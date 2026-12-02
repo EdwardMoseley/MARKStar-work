@@ -8,3 +8,6 @@ For the sequential ligand scan, see
 
 For the separate future-job version that removes and records residues OSPREY
 cannot match, see [Unmatched residue workflow](documentation/UNMATCHED_RESIDUE_WORKFLOW.md).
+
+For the isolated sequential workflow with optional ligand translation and rotation,
+see [Pose switch workflow](documentation/POSE_SWITCH_WORKFLOW.md).
