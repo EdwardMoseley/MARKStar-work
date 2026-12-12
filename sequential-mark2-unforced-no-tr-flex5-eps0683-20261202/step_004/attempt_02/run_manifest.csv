@@ -1,0 +1,82 @@
+schema_version,started_utc,updated_utc,status,phase,error,input_pdb,input_sha256,output_directory,python_version,forcefield,requested_neighbors,selected_neighbors,radius_angstrom,distance_metric,translation_rotation_enabled,translation_rotation_max_rotation_degrees,translation_rotation_max_translation_angstrom,cpus,heap_mib,epsilon,top_k,exclude_proline,requested_amino_acids,stability_filter,max_simultaneous_mutations,score_problems,exported_identities,role,residue_id,chain,residue_number,input_residue_name,osprey_wild_type,ca_x_angstrom,ca_y_angstrom,ca_z_angstrom,distance_to_target_ca_angstrom,flexibility,allowed_identities,configuration
+1,2026-12-04T19:43:29.422653+00:00,2026-12-04T23:39:44.192171+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B4=ARG: no estimated K* score
+  B4=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=ASN: no estimated K* score
+  B4=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=GLN: no estimated K* score
+  B4=GLN complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=GLU: no estimated K* score
+  B4=GLU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=HIS: no estimated K* score
+  B4=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=ILE: no estimated K* score
+  B4=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=LEU: no estimated K* score
+  B4=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=LYS: no estimated K* score
+  B4=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=MET: no estimated K* score
+  B4=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=PHE: no estimated K* score
+  B4=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=TRP: no estimated K* score
+  B4=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=TYR: no estimated K* score
+  B4=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=VAL complex: effective epsilon 0.999309 exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_003/next_input.pdb,38412408da64b0268ae971b8255c509af18955d52997858aa90181c17bade748,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_004/attempt_02,3.11.15,AMBER,5,2,4.0,CA-to-CA,False,,,4,4096,0.683,10,True,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B4=ARG: no estimated K* score"", ""B4=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=ASN: no estimated K* score"", ""B4=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=GLN: no estimated K* score"", ""B4=GLN complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=GLU: no estimated K* score"", ""B4=GLU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=HIS: no estimated K* score"", ""B4=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=ILE: no estimated K* score"", ""B4=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=LEU: no estimated K* score"", ""B4=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=LYS: no estimated K* score"", ""B4=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=MET: no estimated K* score"", ""B4=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=PHE: no estimated K* score"", ""B4=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=TRP: no estimated K* score"", ""B4=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=TYR: no estimated K* score"", ""B4=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=VAL complex: effective epsilon 0.999309 exceeds requested 0.683 or is non-finite""]","[""SER"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",mutation_target,B4,B,4,SER,SER,-5.166,9.571,4.824,0.0,continuous,requested_amino_acids,configured
+1,2026-12-04T19:43:29.422653+00:00,2026-12-04T23:39:44.192171+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B4=ARG: no estimated K* score
+  B4=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=ASN: no estimated K* score
+  B4=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=GLN: no estimated K* score
+  B4=GLN complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=GLU: no estimated K* score
+  B4=GLU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=HIS: no estimated K* score
+  B4=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=ILE: no estimated K* score
+  B4=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=LEU: no estimated K* score
+  B4=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=LYS: no estimated K* score
+  B4=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=MET: no estimated K* score
+  B4=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=PHE: no estimated K* score
+  B4=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=TRP: no estimated K* score
+  B4=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=TYR: no estimated K* score
+  B4=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=VAL complex: effective epsilon 0.999309 exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_003/next_input.pdb,38412408da64b0268ae971b8255c509af18955d52997858aa90181c17bade748,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_004/attempt_02,3.11.15,AMBER,5,2,4.0,CA-to-CA,False,,,4,4096,0.683,10,True,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B4=ARG: no estimated K* score"", ""B4=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=ASN: no estimated K* score"", ""B4=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=GLN: no estimated K* score"", ""B4=GLN complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=GLU: no estimated K* score"", ""B4=GLU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=HIS: no estimated K* score"", ""B4=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=ILE: no estimated K* score"", ""B4=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=LEU: no estimated K* score"", ""B4=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=LYS: no estimated K* score"", ""B4=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=MET: no estimated K* score"", ""B4=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=PHE: no estimated K* score"", ""B4=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=TRP: no estimated K* score"", ""B4=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=TYR: no estimated K* score"", ""B4=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=VAL complex: effective epsilon 0.999309 exceeds requested 0.683 or is non-finite""]","[""SER"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",neighbor,B5,B,5,LYS,LYS,-5.979,12.063,7.55,3.7818129250400534,continuous,wild_type_only,configured
+1,2026-12-04T19:43:29.422653+00:00,2026-12-04T23:39:44.192171+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B4=ARG: no estimated K* score
+  B4=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=ASN: no estimated K* score
+  B4=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=GLN: no estimated K* score
+  B4=GLN complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=GLU: no estimated K* score
+  B4=GLU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=HIS: no estimated K* score
+  B4=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B4=ILE: no estimated K* score
+  B4=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=LEU: no estimated K* score
+  B4=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=LYS: no estimated K* score
+  B4=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=MET: no estimated K* score
+  B4=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=PHE: no estimated K* score
+  B4=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=TRP: no estimated K* score
+  B4=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=TYR: no estimated K* score
+  B4=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B4=VAL complex: effective epsilon 0.999309 exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_003/next_input.pdb,38412408da64b0268ae971b8255c509af18955d52997858aa90181c17bade748,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_004/attempt_02,3.11.15,AMBER,5,2,4.0,CA-to-CA,False,,,4,4096,0.683,10,True,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B4=ARG: no estimated K* score"", ""B4=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=ASN: no estimated K* score"", ""B4=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=GLN: no estimated K* score"", ""B4=GLN complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=GLU: no estimated K* score"", ""B4=GLU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=HIS: no estimated K* score"", ""B4=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B4=ILE: no estimated K* score"", ""B4=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=LEU: no estimated K* score"", ""B4=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=LYS: no estimated K* score"", ""B4=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=MET: no estimated K* score"", ""B4=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=PHE: no estimated K* score"", ""B4=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=TRP: no estimated K* score"", ""B4=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=TYR: no estimated K* score"", ""B4=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B4=VAL complex: effective epsilon 0.999309 exceeds requested 0.683 or is non-finite""]","[""SER"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",neighbor,B3,B,3,HIS,HIP,-3.989,11.98,2.156,3.7824375738404465,continuous,wild_type_only,configured

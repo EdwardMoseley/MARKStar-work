@@ -1,0 +1,630 @@
+Input: /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_006/next_input.pdb
+Mutation target: GLY B7; CA (-3.772, 6.836, 9.076)
+PRO excluded explicitly; this is not a complete 20-identity scan.
+Selected 2 of 5 requested neighbors within 4 Å:
+  SER B8: 3.775 Å
+  TRP B6: 3.792 Å
+WARNING: fewer neighbors than requested are within the radius; using all available.
+WARNING: Using incubator modules: jdk.incubator.foreign
+OSPREY 3.3-dev, Python 3.11.15, Java 17.0.18, Linux-7.0.0-43-generic-x86_64-with-glibc2.43
+Using up to 4096 MiB heap memory: 128 MiB for garbage, 3968 MiB for storage
+read PDB file from file: /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-mark2-unforced-no-tr-flex5-eps0683-20261202/step_006/next_input.pdb
+Calculating reference energies for 0 residue confs...
+Calculating energy matrix with 0 entries
+Calculating energy matrix with 0 entries
+Calculating reference energies for 214 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 121.5 ms
+Calculating energy matrix with 5415 entries
+Progress:  100.0%   ETA: 38.0 ms
+Finished in 1.7 s
+Calculating energy matrix with 5415 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 156.4 ms
+Calculating reference energies for 214 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 101.8 ms
+Calculating energy matrix with 5415 entries
+Progress:   98.2%   ETA: 228.0 ms
+Progress:  100.0%   ETA: 0 ns
+Finished in 5.2 s
+Calculating energy matrix with 5415 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 978.2 ms
+computing K* scores for 19 sequences to epsilon = 0.683 ...
+Running until leaf is found...
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:31827, partial minimizations:    0, time:13.54 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.7908887118, spread of [3.531443e+06, 1.688786e+07]
+Z Comparison: 1.325938e+07, 4.852673e+04
+Processing 25 internal nodes...
+Loop complete. Bounds are now [6.507939e+06,1.280480e+07]
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec: 4434, partial minimizations:    0, time:2.51 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9919654335, spread of [2.838054e+10, 3.532306e+12]
+Z Comparison: 3.352616e+12, 7.566296e+10
+Processing 25 internal nodes...
+Loop complete. Bounds are now [4.208507e+10,3.561173e+11]
+Current overall error bound: 0.8818224569, spread of [4.208507e+10, 3.561173e+11]
+Z Comparison: 2.078486e+08, 8.126628e+10
+Processing 1 leaf nodes...
+[4     186   18   ]conf:   1, score:  -14.945972, lower:  -14.945972, corrected:  -14.930800 energy:  -14.930800, bounds:[4.208507e+10, 3.561173e+11], delta:    0.881822, time: 372.90 ms
+Processed 1 leaves in 0.349375934 seconds.
+Loop complete. Bounds are now [1.211258e+11,3.538917e+11]
+sequence    1/  19   B7=gly   K*(log10): 4.269793  in [3.975864 , 4.735427] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [6.813443 , 7.107373] (log10)                   , numConfs:    0, delta: 0.492   complex: [11.083237,11.548870] (log10)                   , numConfs:    1, delta: 0.658
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:1.46 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:1.12 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    2/  19   B7=ALA   K*(log10): 3.907296  in [3.221250 , 6.003076] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-15.37943,-14.69339] (log10)                   , numConfs:    0, delta: 0.794   complex: [-11.47214,-9.376362] (log10)                   , numConfs:    0, delta: 0.992
+Running until leaf is found...
+MARK* expanded:        42, queued:         0, scored/sec:    0, partial minimizations:    0, time:1.81 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        42, queued:         0, scored/sec:    0, partial minimizations:    0, time:1.36 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    3/  19   B7=ARG   K*(log10): 3.351341  in [-9.134173,19.120630] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-20.79575,-8.310236] (log10)                   , numConfs:    0, delta: 1.000   complex: [-17.44440,-1.675120] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        15, queued:         0, scored/sec:    0, partial minimizations:    0, time:768.24 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:778.77 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [8.978958e-18, 7.134038e+00]
+Z Comparison: 7.079521e+00, 5.427579e-02
+Processing 25 internal nodes...
+Loop complete. Bounds are now [1.329625e-17,1.084014e-01]
+sequence    4/  19   B7=ASN   K*(log10): 4.897932  in [-11.77135,20.809237] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-21.77420,-5.104918] (log10)                   , numConfs:    0, delta: 1.000   complex: [-16.87627,-0.964965] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        13, queued:         0, scored/sec:    0, partial minimizations:    0, time:700.90 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:676.25 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [1.567956e-29, 1.281619e+01]
+Z Comparison: 1.268020e+01, 1.359922e-01
+Processing 25 internal nodes...
+Loop complete. Bounds are now [2.324675e-29,2.701500e-01]
+sequence    5/  19   B7=ASP   K*(log10): 6.271384  in [-22.54542,34.336626] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-34.90502,-6.088209] (log10)                   , numConfs:    0, delta: 1.000   complex: [-28.63363,-0.568395] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        11, queued:         0, scored/sec:    0, partial minimizations:    0, time:562.27 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:13643, partial minimizations:    0, time:654.96 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999999995, spread of [1.467551e-06, 3.174006e+03]
+Z Comparison: 3.080703e+03, 5.507886e+01
+Processing 25 internal nodes...
+Loop complete. Bounds are now [2.174863e-06,1.849452e+02]
+Current overall error bound: 0.9999999882, spread of [2.174863e-06, 1.849452e+02]
+Z Comparison: 2.115937e-01, 5.507886e+01
+Processing 1 leaf nodes...
+[7     49    18   ]conf:   1, score:   -2.377399, lower:   -2.377399, corrected:   -2.167924 energy:   -2.167924, bounds:[2.174863e-06, 1.849452e+02], delta:    1.000000, time: 172.19 ms
+Processed 1 leaves in 0.170452669 seconds.
+Loop complete. Bounds are now [3.868879e+01,1.685552e+02]
+Current overall error bound: 0.7704680881, spread of [3.868879e+01, 1.685552e+02]
+Z Comparison: 2.115937e-01, 9.220082e+01
+Processing 2 leaf nodes...
+[7     48    18   ]conf:   2, score:   -2.160756, lower:   -2.160756, corrected:   -2.128641 energy:   -2.128641, bounds:[3.868879e+01, 1.685552e+02], delta:    0.770468, time: 359.40 ms
+[4     49    18   ]conf:   3, score:   -2.365414, lower:   -2.365414, corrected:   -2.160772 energy:   -2.160772, bounds:[3.868879e+01, 1.685552e+02], delta:    0.770468, time: 579.84 ms
+Processed 2 leaves in 0.402962597 seconds.
+Loop complete. Bounds are now [1.131229e+02,1.507884e+02]
+sequence    6/  19   B7=CYS   K*(log10): 11.825729 in [3.893725 ,11.950547] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-9.772179,-1.840175] (log10)                   , numConfs:    0, delta: 1.000   complex: [2.053550 , 2.178368] (log10)                   , numConfs:    3, delta: 0.250
+Running until leaf is found...
+MARK* expanded:        17, queued:         0, scored/sec:    0, partial minimizations:    0, time:455.62 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        17, queued:         0, scored/sec:    0, partial minimizations:    0, time:404.83 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    7/  19   B7=GLN   K*(log10): 4.059544  in [-10.71335,21.849012] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.45673,-8.683839] (log10)                   , numConfs:    0, delta: 1.000   complex: [-19.39719,-1.607722] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        16, queued:         0, scored/sec:    0, partial minimizations:    0, time:534.15 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        16, queued:         0, scored/sec:    0, partial minimizations:    0, time:364.78 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    8/  19   B7=GLU   K*(log10): 4.976159  in [-8.987078,21.452780] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-21.64561,-7.682381] (log10)                   , numConfs:    0, delta: 1.000   complex: [-16.66945,-0.192838] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        16, queued:         0, scored/sec:    0, partial minimizations:    0, time:497.36 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:505.28 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [5.894809e-15, 4.986025e+00]
+Z Comparison: 4.951348e+00, 3.322836e-02
+Processing 25 internal nodes...
+Loop complete. Bounds are now [8.720933e-15,6.896566e-02]
+sequence    9/  19   B7=HIS   K*(log10): 4.175543  in [-10.82204,17.073613] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-18.23498,-3.237391] (log10)                   , numConfs:    0, delta: 1.000   complex: [-14.05943,-1.161367] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        15, queued:         0, scored/sec:    0, partial minimizations:    0, time:394.63 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   10/  19   B7=ILE   K*(log10): none      in [NaN      , Infinity] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-Infinity,-Infinity] (log10,Unstable)          , numConfs:    0, delta: NaN   complex: [-Infinity, Infinity] (log10,Aborted)           , numConfs:    0, delta: NaN
+Running until leaf is found...
+MARK* expanded:        13, queued:         0, scored/sec:    0, partial minimizations:    0, time:440.91 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:505.48 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   11/  19   B7=LEU   K*(log10): 4.375224  in [-10.82262,20.968618] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.98031,-8.782469] (log10)                   , numConfs:    0, delta: 1.000   complex: [-19.60509,-3.011701] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        35, queued:         0, scored/sec:    0, partial minimizations:    0, time:652.80 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        35, queued:         0, scored/sec:    0, partial minimizations:    0, time:510.03 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   12/  19   B7=LYS   K*(log10): 2.671702  in [-10.38609,19.245477] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-21.91027,-8.852481] (log10)                   , numConfs:    0, delta: 1.000   complex: [-19.23857,-2.664796] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        21, queued:         0, scored/sec:    0, partial minimizations:    0, time:452.59 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        21, queued:         0, scored/sec:    0, partial minimizations:    0, time:447.54 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   13/  19   B7=MET   K*(log10): 4.454646  in [-10.27394,21.462547] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.21160,-8.483009] (log10)                   , numConfs:    0, delta: 1.000   complex: [-18.75695,-1.749057] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        12, queued:         0, scored/sec:    0, partial minimizations:    0, time:515.51 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:613.49 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [8.236846e-15, 4.620034e+00]
+Z Comparison: 4.558555e+00, 6.128891e-02
+Processing 25 internal nodes...
+Loop complete. Bounds are now [1.219962e-14,1.218830e-01]
+sequence   14/  19   B7=PHE   K*(log10): 5.155217  in [-8.750505,18.154814] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-19.06887,-5.163148] (log10)                   , numConfs:    0, delta: 1.000   complex: [-13.91365,-0.914057] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:475.33 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:10602, partial minimizations:    0, time:542.33 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [3.070860e-10, 1.707001e+04]
+Z Comparison: 1.696105e+04, 5.055469e+01
+Processing 25 internal nodes...
+Loop complete. Bounds are now [4.551207e-10,2.168724e+02]
+Current overall error bound: 1.0000000000, spread of [4.551207e-10, 2.168724e+02]
+Z Comparison: 1.161790e+00, 5.055469e+01
+Processing 1 leaf nodes...
+[7     140   18   ]conf:   1, score:   -2.326569, lower:   -2.326569, corrected:   -2.266125 energy:   -2.266125, bounds:[4.551207e-10, 2.168724e+02], delta:    1.000000, time: 150.61 ms
+Processed 1 leaves in 0.14307096 seconds.
+Loop complete. Bounds are now [4.565599e+01,2.119737e+02]
+Current overall error bound: 0.7846148627, spread of [4.565599e+01, 2.119737e+02]
+Z Comparison: 1.161790e+00, 9.150871e+01
+Processing 2 leaf nodes...
+[7     142   18   ]conf:   2, score:   -2.216337, lower:   -2.216337, corrected:   -2.148072 energy:   -2.148072, bounds:[4.565599e+01, 2.119737e+02], delta:    0.784615, time: 396.03 ms
+[4     140   18   ]conf:   3, score:   -2.314415, lower:   -2.314415, corrected:   -2.258958 energy:   -2.258958, bounds:[4.565599e+01, 2.119737e+02], delta:    0.784615, time: 568.91 ms
+Processed 2 leaves in 0.417157333 seconds.
+Loop complete. Bounds are now [1.281788e+02,2.029878e+02]
+sequence   15/  19   B7=SER   K*(log10): 16.611364 in [3.702217 ,16.811018] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-14.50354,-1.594401] (log10)                   , numConfs:    0, delta: 1.000   complex: [2.107816 , 2.307470] (log10)                   , numConfs:    3, delta: 0.369
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:380.31 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   16/  19   B7=THR   K*(log10): none      in [NaN      , Infinity] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-Infinity,-Infinity] (log10,Unstable)          , numConfs:    0, delta: NaN   complex: [-Infinity, Infinity] (log10,Aborted)           , numConfs:    0, delta: NaN
+Running until leaf is found...
+MARK* expanded:        15, queued:         0, scored/sec:    0, partial minimizations:    0, time:346.96 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:18503, partial minimizations:    0, time:440.60 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 62.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 1.0000000000, spread of [1.283417e-11, 3.891789e+04]
+Z Comparison: 3.862055e+04, 2.962349e+02
+Processing 25 internal nodes...
+Loop complete. Bounds are now [1.900236e-11,5.910617e+02]
+Current overall error bound: 1.0000000000, spread of [1.900236e-11, 5.910617e+02]
+Z Comparison: 2.654428e+00, 2.962349e+02
+Processing 1 leaf nodes...
+[7     170   18   ]conf:   1, score:   -3.375139, lower:   -3.375139, corrected:   -3.028828 energy:   -3.028828, bounds:[1.900236e-11, 5.910617e+02], delta:    1.000000, time: 225.27 ms
+Processed 1 leaves in 0.221783043 seconds.
+Loop complete. Bounds are now [1.652078e+02,4.600347e+02]
+sequence   17/  19   B7=TRP   K*(log10): 18.004111 in [5.697057 ,18.448871] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-15.78608,-3.479026] (log10)                   , numConfs:    0, delta: 1.000   complex: [2.218031 , 2.662791] (log10)                   , numConfs:    1, delta: 0.641
+Running until leaf is found...
+MARK* expanded:        16, queued:         0, scored/sec:    0, partial minimizations:    0, time:338.44 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:391.11 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   18/  19   B7=TYR   K*(log10): 4.980350  in [-9.404201,20.204423] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-27.70187,-13.31732] (log10)                   , numConfs:    0, delta: 1.000   complex: [-22.72152,-7.497453] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        11, queued:         0, scored/sec:    0, partial minimizations:    0, time:302.44 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 64.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   19/  19   B7=VAL   K*(log10): none      in [NaN      , Infinity] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-Infinity,-Infinity] (log10,Unstable)          , numConfs:    0, delta: NaN   complex: [-Infinity, Infinity] (log10,Aborted)           , numConfs:    0, delta: NaN
+OSPREY returned 19 scored sequences.
+WARNING: MARK* score validation failed; exported structures are not evidence of reliable binding scores:
+  B7=ALA ligand: effective epsilon 0.793959 exceeds requested 0.683 or is non-finite
+  B7=ALA complex: effective epsilon 0.991979 exceeds requested 0.683 or is non-finite
+  B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ILE: no estimated K* score
+  B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LEU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=THR: no estimated K* score
+  B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=VAL: no estimated K* score
+  B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+Enumerating 304 complex conformations for B7=gly...
+  B7=gly: evaluated 100/304 conformations.
+  B7=gly: evaluated 200/304 conformations.
+  B7=gly: evaluated 300/304 conformations.
+Wrote 10 structures for B7=gly to GLY.pdb.
+Enumerating 152 complex conformations for B7=ALA...
+  B7=ALA: evaluated 100/152 conformations.
+Wrote 10 structures for B7=ALA to ALA.pdb.
+Enumerating 5168 complex conformations for B7=ARG...
+  B7=ARG: evaluated 100/5168 conformations.
+  B7=ARG: evaluated 200/5168 conformations.
+  B7=ARG: evaluated 300/5168 conformations.
+  B7=ARG: evaluated 400/5168 conformations.
+  B7=ARG: evaluated 500/5168 conformations.
+  B7=ARG: evaluated 600/5168 conformations.
+  B7=ARG: evaluated 700/5168 conformations.
+  B7=ARG: evaluated 800/5168 conformations.
+  B7=ARG: evaluated 900/5168 conformations.
+  B7=ARG: evaluated 1000/5168 conformations.
+  B7=ARG: evaluated 1100/5168 conformations.
+  B7=ARG: evaluated 1200/5168 conformations.
+  B7=ARG: evaluated 1300/5168 conformations.
+  B7=ARG: evaluated 1400/5168 conformations.
+  B7=ARG: evaluated 1500/5168 conformations.
+  B7=ARG: evaluated 1600/5168 conformations.
+  B7=ARG: evaluated 1700/5168 conformations.
+  B7=ARG: evaluated 1800/5168 conformations.
+  B7=ARG: evaluated 1900/5168 conformations.
+  B7=ARG: evaluated 2000/5168 conformations.
+  B7=ARG: evaluated 2100/5168 conformations.
+  B7=ARG: evaluated 2200/5168 conformations.
+  B7=ARG: evaluated 2300/5168 conformations.
+  B7=ARG: evaluated 2400/5168 conformations.
+  B7=ARG: evaluated 2500/5168 conformations.
+  B7=ARG: evaluated 2600/5168 conformations.
+  B7=ARG: evaluated 2700/5168 conformations.
+  B7=ARG: evaluated 2800/5168 conformations.
+  B7=ARG: evaluated 2900/5168 conformations.
+  B7=ARG: evaluated 3000/5168 conformations.
+  B7=ARG: evaluated 3100/5168 conformations.
+  B7=ARG: evaluated 3200/5168 conformations.
+  B7=ARG: evaluated 3300/5168 conformations.
+  B7=ARG: evaluated 3400/5168 conformations.
+  B7=ARG: evaluated 3500/5168 conformations.
+  B7=ARG: evaluated 3600/5168 conformations.
+  B7=ARG: evaluated 3700/5168 conformations.
+  B7=ARG: evaluated 3800/5168 conformations.
+  B7=ARG: evaluated 3900/5168 conformations.
+  B7=ARG: evaluated 4000/5168 conformations.
+  B7=ARG: evaluated 4100/5168 conformations.
+  B7=ARG: evaluated 4200/5168 conformations.
+  B7=ARG: evaluated 4300/5168 conformations.
+  B7=ARG: evaluated 4400/5168 conformations.
+  B7=ARG: evaluated 4500/5168 conformations.
+  B7=ARG: evaluated 4600/5168 conformations.
+  B7=ARG: evaluated 4700/5168 conformations.
+  B7=ARG: evaluated 4800/5168 conformations.
+  B7=ARG: evaluated 4900/5168 conformations.
+  B7=ARG: evaluated 5000/5168 conformations.
+  B7=ARG: evaluated 5100/5168 conformations.
+Wrote 10 structures for B7=ARG to ARG.pdb.
+Enumerating 1064 complex conformations for B7=ASN...
+  B7=ASN: evaluated 100/1064 conformations.
+  B7=ASN: evaluated 200/1064 conformations.
+  B7=ASN: evaluated 300/1064 conformations.
+  B7=ASN: evaluated 400/1064 conformations.
+  B7=ASN: evaluated 500/1064 conformations.
+  B7=ASN: evaluated 600/1064 conformations.
+  B7=ASN: evaluated 700/1064 conformations.
+  B7=ASN: evaluated 800/1064 conformations.
+  B7=ASN: evaluated 900/1064 conformations.
+  B7=ASN: evaluated 1000/1064 conformations.
+Wrote 10 structures for B7=ASN to ASN.pdb.
+Enumerating 760 complex conformations for B7=ASP...
+  B7=ASP: evaluated 100/760 conformations.
+  B7=ASP: evaluated 200/760 conformations.
+  B7=ASP: evaluated 300/760 conformations.
+  B7=ASP: evaluated 400/760 conformations.
+  B7=ASP: evaluated 500/760 conformations.
+  B7=ASP: evaluated 600/760 conformations.
+  B7=ASP: evaluated 700/760 conformations.
+Wrote 10 structures for B7=ASP to ASP.pdb.
+Enumerating 456 complex conformations for B7=CYS...
+  B7=CYS: evaluated 100/456 conformations.
+  B7=CYS: evaluated 200/456 conformations.
+  B7=CYS: evaluated 300/456 conformations.
+  B7=CYS: evaluated 400/456 conformations.
+Wrote 10 structures for B7=CYS to CYS.pdb.
+Enumerating 1368 complex conformations for B7=GLN...
+  B7=GLN: evaluated 100/1368 conformations.
+  B7=GLN: evaluated 200/1368 conformations.
+  B7=GLN: evaluated 300/1368 conformations.
+  B7=GLN: evaluated 400/1368 conformations.
+  B7=GLN: evaluated 500/1368 conformations.
+  B7=GLN: evaluated 600/1368 conformations.
+  B7=GLN: evaluated 700/1368 conformations.
+  B7=GLN: evaluated 800/1368 conformations.
+  B7=GLN: evaluated 900/1368 conformations.
+  B7=GLN: evaluated 1000/1368 conformations.
+  B7=GLN: evaluated 1100/1368 conformations.
+  B7=GLN: evaluated 1200/1368 conformations.
+  B7=GLN: evaluated 1300/1368 conformations.
+Wrote 10 structures for B7=GLN to GLN.pdb.
+Enumerating 1216 complex conformations for B7=GLU...
+  B7=GLU: evaluated 100/1216 conformations.
+  B7=GLU: evaluated 200/1216 conformations.
+  B7=GLU: evaluated 300/1216 conformations.
+  B7=GLU: evaluated 400/1216 conformations.
+  B7=GLU: evaluated 500/1216 conformations.
+  B7=GLU: evaluated 600/1216 conformations.
+  B7=GLU: evaluated 700/1216 conformations.
+  B7=GLU: evaluated 800/1216 conformations.
+  B7=GLU: evaluated 900/1216 conformations.
+  B7=GLU: evaluated 1000/1216 conformations.
+  B7=GLU: evaluated 1100/1216 conformations.
+  B7=GLU: evaluated 1200/1216 conformations.
+Wrote 10 structures for B7=GLU to GLU.pdb.
+Enumerating 1216 complex conformations for B7=HIS...
+  B7=HIS: evaluated 100/1216 conformations.
+  B7=HIS: evaluated 200/1216 conformations.
+  B7=HIS: evaluated 300/1216 conformations.
+  B7=HIS: evaluated 400/1216 conformations.
+  B7=HIS: evaluated 500/1216 conformations.
+  B7=HIS: evaluated 600/1216 conformations.
+  B7=HIS: evaluated 700/1216 conformations.
+  B7=HIS: evaluated 800/1216 conformations.
+  B7=HIS: evaluated 900/1216 conformations.
+  B7=HIS: evaluated 1000/1216 conformations.
+  B7=HIS: evaluated 1100/1216 conformations.
+  B7=HIS: evaluated 1200/1216 conformations.
+Wrote 10 structures for B7=HIS to HIS.pdb.
+Enumerating 1064 complex conformations for B7=ILE...
+  B7=ILE: evaluated 100/1064 conformations.
+  B7=ILE: evaluated 200/1064 conformations.
+  B7=ILE: evaluated 300/1064 conformations.
+  B7=ILE: evaluated 400/1064 conformations.
+  B7=ILE: evaluated 500/1064 conformations.
+  B7=ILE: evaluated 600/1064 conformations.
+  B7=ILE: evaluated 700/1064 conformations.
+  B7=ILE: evaluated 800/1064 conformations.
+  B7=ILE: evaluated 900/1064 conformations.
+  B7=ILE: evaluated 1000/1064 conformations.
+Wrote 10 structures for B7=ILE to ILE.pdb.
+Enumerating 760 complex conformations for B7=LEU...
+  B7=LEU: evaluated 100/760 conformations.
+  B7=LEU: evaluated 200/760 conformations.
+  B7=LEU: evaluated 300/760 conformations.
+  B7=LEU: evaluated 400/760 conformations.
+  B7=LEU: evaluated 500/760 conformations.
+  B7=LEU: evaluated 600/760 conformations.
+  B7=LEU: evaluated 700/760 conformations.
+Wrote 10 structures for B7=LEU to LEU.pdb.
+Enumerating 4104 complex conformations for B7=LYS...
+  B7=LYS: evaluated 100/4104 conformations.
+  B7=LYS: evaluated 200/4104 conformations.
+  B7=LYS: evaluated 300/4104 conformations.
+  B7=LYS: evaluated 400/4104 conformations.
+  B7=LYS: evaluated 500/4104 conformations.
+  B7=LYS: evaluated 600/4104 conformations.
+  B7=LYS: evaluated 700/4104 conformations.
+  B7=LYS: evaluated 800/4104 conformations.
+  B7=LYS: evaluated 900/4104 conformations.
+  B7=LYS: evaluated 1000/4104 conformations.
+  B7=LYS: evaluated 1100/4104 conformations.
+  B7=LYS: evaluated 1200/4104 conformations.
+  B7=LYS: evaluated 1300/4104 conformations.
+  B7=LYS: evaluated 1400/4104 conformations.
+  B7=LYS: evaluated 1500/4104 conformations.
+  B7=LYS: evaluated 1600/4104 conformations.
+  B7=LYS: evaluated 1700/4104 conformations.
+  B7=LYS: evaluated 1800/4104 conformations.
+  B7=LYS: evaluated 1900/4104 conformations.
+  B7=LYS: evaluated 2000/4104 conformations.
+  B7=LYS: evaluated 2100/4104 conformations.
+  B7=LYS: evaluated 2200/4104 conformations.
+  B7=LYS: evaluated 2300/4104 conformations.
+  B7=LYS: evaluated 2400/4104 conformations.
+  B7=LYS: evaluated 2500/4104 conformations.
+  B7=LYS: evaluated 2600/4104 conformations.
+  B7=LYS: evaluated 2700/4104 conformations.
+  B7=LYS: evaluated 2800/4104 conformations.
+  B7=LYS: evaluated 2900/4104 conformations.
+  B7=LYS: evaluated 3000/4104 conformations.
+  B7=LYS: evaluated 3100/4104 conformations.
+  B7=LYS: evaluated 3200/4104 conformations.
+  B7=LYS: evaluated 3300/4104 conformations.
+  B7=LYS: evaluated 3400/4104 conformations.
+  B7=LYS: evaluated 3500/4104 conformations.
+  B7=LYS: evaluated 3600/4104 conformations.
+  B7=LYS: evaluated 3700/4104 conformations.
+  B7=LYS: evaluated 3800/4104 conformations.
+  B7=LYS: evaluated 3900/4104 conformations.
+  B7=LYS: evaluated 4000/4104 conformations.
+  B7=LYS: evaluated 4100/4104 conformations.
+Wrote 10 structures for B7=LYS to LYS.pdb.
+Enumerating 1976 complex conformations for B7=MET...
+  B7=MET: evaluated 100/1976 conformations.
+  B7=MET: evaluated 200/1976 conformations.
+  B7=MET: evaluated 300/1976 conformations.
+  B7=MET: evaluated 400/1976 conformations.
+  B7=MET: evaluated 500/1976 conformations.
+  B7=MET: evaluated 600/1976 conformations.
+  B7=MET: evaluated 700/1976 conformations.
+  B7=MET: evaluated 800/1976 conformations.
+  B7=MET: evaluated 900/1976 conformations.
+  B7=MET: evaluated 1000/1976 conformations.
+  B7=MET: evaluated 1100/1976 conformations.
+  B7=MET: evaluated 1200/1976 conformations.
+  B7=MET: evaluated 1300/1976 conformations.
+  B7=MET: evaluated 1400/1976 conformations.
+  B7=MET: evaluated 1500/1976 conformations.
+  B7=MET: evaluated 1600/1976 conformations.
+  B7=MET: evaluated 1700/1976 conformations.
+  B7=MET: evaluated 1800/1976 conformations.
+  B7=MET: evaluated 1900/1976 conformations.
+Wrote 10 structures for B7=MET to MET.pdb.
+Enumerating 608 complex conformations for B7=PHE...
+  B7=PHE: evaluated 100/608 conformations.
+  B7=PHE: evaluated 200/608 conformations.
+  B7=PHE: evaluated 300/608 conformations.
+  B7=PHE: evaluated 400/608 conformations.
+  B7=PHE: evaluated 500/608 conformations.
+  B7=PHE: evaluated 600/608 conformations.
+Wrote 10 structures for B7=PHE to PHE.pdb.
+Enumerating 2736 complex conformations for B7=SER...
+  B7=SER: evaluated 100/2736 conformations.
+  B7=SER: evaluated 200/2736 conformations.
+  B7=SER: evaluated 300/2736 conformations.
+  B7=SER: evaluated 400/2736 conformations.
+  B7=SER: evaluated 500/2736 conformations.
+  B7=SER: evaluated 600/2736 conformations.
+  B7=SER: evaluated 700/2736 conformations.
+  B7=SER: evaluated 800/2736 conformations.
+  B7=SER: evaluated 900/2736 conformations.
+  B7=SER: evaluated 1000/2736 conformations.
+  B7=SER: evaluated 1100/2736 conformations.
+  B7=SER: evaluated 1200/2736 conformations.
+  B7=SER: evaluated 1300/2736 conformations.
+  B7=SER: evaluated 1400/2736 conformations.
+  B7=SER: evaluated 1500/2736 conformations.
+  B7=SER: evaluated 1600/2736 conformations.
+  B7=SER: evaluated 1700/2736 conformations.
+  B7=SER: evaluated 1800/2736 conformations.
+  B7=SER: evaluated 1900/2736 conformations.
+  B7=SER: evaluated 2000/2736 conformations.
+  B7=SER: evaluated 2100/2736 conformations.
+  B7=SER: evaluated 2200/2736 conformations.
+  B7=SER: evaluated 2300/2736 conformations.
+  B7=SER: evaluated 2400/2736 conformations.
+  B7=SER: evaluated 2500/2736 conformations.
+  B7=SER: evaluated 2600/2736 conformations.
+  B7=SER: evaluated 2700/2736 conformations.
+Wrote 10 structures for B7=SER to SER.pdb.
+Enumerating 2736 complex conformations for B7=THR...
+  B7=THR: evaluated 100/2736 conformations.
+  B7=THR: evaluated 200/2736 conformations.
+  B7=THR: evaluated 300/2736 conformations.
+  B7=THR: evaluated 400/2736 conformations.
+  B7=THR: evaluated 500/2736 conformations.
+  B7=THR: evaluated 600/2736 conformations.
+  B7=THR: evaluated 700/2736 conformations.
+  B7=THR: evaluated 800/2736 conformations.
+  B7=THR: evaluated 900/2736 conformations.
+  B7=THR: evaluated 1000/2736 conformations.
+  B7=THR: evaluated 1100/2736 conformations.
+  B7=THR: evaluated 1200/2736 conformations.
+  B7=THR: evaluated 1300/2736 conformations.
+  B7=THR: evaluated 1400/2736 conformations.
+  B7=THR: evaluated 1500/2736 conformations.
+  B7=THR: evaluated 1600/2736 conformations.
+  B7=THR: evaluated 1700/2736 conformations.
+  B7=THR: evaluated 1800/2736 conformations.
+  B7=THR: evaluated 1900/2736 conformations.
+  B7=THR: evaluated 2000/2736 conformations.
+  B7=THR: evaluated 2100/2736 conformations.
+  B7=THR: evaluated 2200/2736 conformations.
+  B7=THR: evaluated 2300/2736 conformations.
+  B7=THR: evaluated 2400/2736 conformations.
+  B7=THR: evaluated 2500/2736 conformations.
+  B7=THR: evaluated 2600/2736 conformations.
+  B7=THR: evaluated 2700/2736 conformations.
+Wrote 10 structures for B7=THR to THR.pdb.
+Enumerating 1064 complex conformations for B7=TRP...
+  B7=TRP: evaluated 100/1064 conformations.
+  B7=TRP: evaluated 200/1064 conformations.
+  B7=TRP: evaluated 300/1064 conformations.
+  B7=TRP: evaluated 400/1064 conformations.
+  B7=TRP: evaluated 500/1064 conformations.
+  B7=TRP: evaluated 600/1064 conformations.
+  B7=TRP: evaluated 700/1064 conformations.
+  B7=TRP: evaluated 800/1064 conformations.
+  B7=TRP: evaluated 900/1064 conformations.
+  B7=TRP: evaluated 1000/1064 conformations.
+Wrote 10 structures for B7=TRP to TRP.pdb.
+Enumerating 1216 complex conformations for B7=TYR...
+  B7=TYR: evaluated 100/1216 conformations.
+  B7=TYR: evaluated 200/1216 conformations.
+  B7=TYR: evaluated 300/1216 conformations.
+  B7=TYR: evaluated 400/1216 conformations.
+  B7=TYR: evaluated 500/1216 conformations.
+  B7=TYR: evaluated 600/1216 conformations.
+  B7=TYR: evaluated 700/1216 conformations.
+  B7=TYR: evaluated 800/1216 conformations.
+  B7=TYR: evaluated 900/1216 conformations.
+  B7=TYR: evaluated 1000/1216 conformations.
+  B7=TYR: evaluated 1100/1216 conformations.
+  B7=TYR: evaluated 1200/1216 conformations.
+Wrote 10 structures for B7=TYR to TYR.pdb.
+Enumerating 456 complex conformations for B7=VAL...
+  B7=VAL: evaluated 100/456 conformations.
+  B7=VAL: evaluated 200/456 conformations.
+  B7=VAL: evaluated 300/456 conformations.
+  B7=VAL: evaluated 400/456 conformations.
+Wrote 10 structures for B7=VAL to VAL.pdb.
+Traceback (most recent call last):
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/pose-switch-workflow/markstar_scan.py", line 515, in <module>
+    main()
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/pose-switch-workflow/markstar_scan.py", line 505, in main
+    run_osprey(args, residues, target, neighbors, manifest)
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/pose-switch-workflow/markstar_scan.py", line 467, in run_osprey
+    raise RuntimeError("Incomplete or insufficiently precise results:\n  " + "\n  ".join(problems))
+RuntimeError: Incomplete or insufficiently precise results:
+  B7=ALA ligand: effective epsilon 0.793959 exceeds requested 0.683 or is non-finite
+  B7=ALA complex: effective epsilon 0.991979 exceeds requested 0.683 or is non-finite
+  B7=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=GLU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=ILE: no estimated K* score
+  B7=ILE ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LEU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=MET complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=THR: no estimated K* score
+  B7=THR ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=THR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B7=VAL: no estimated K* score
+  B7=VAL ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B7=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite

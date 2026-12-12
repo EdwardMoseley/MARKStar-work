@@ -1,0 +1,4 @@
+MARK* score validation failed:
+B3=LEU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B3=TRP: no estimated K* score
+B3=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite

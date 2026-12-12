@@ -1,0 +1,9 @@
+MARK* score validation failed:
+B12=ARG: no estimated K* score
+B12=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B12=PHE: no estimated K* score
+B12=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B12=TRP: no estimated K* score
+B12=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B12=TYR: no estimated K* score
+B12=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
