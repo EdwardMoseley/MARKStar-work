@@ -1,0 +1,3 @@
+MARK* score validation failed:
+B15=PRO ligand: effective epsilon 0.827608 exceeds requested 0.683 or is non-finite
+B15=PRO complex: effective epsilon 0.911566 exceeds requested 0.683 or is non-finite

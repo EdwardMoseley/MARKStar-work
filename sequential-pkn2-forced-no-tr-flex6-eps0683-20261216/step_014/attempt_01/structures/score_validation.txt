@@ -1,0 +1,23 @@
+MARK* score validation failed:
+B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite
+B14=ARG: no estimated K* score
+B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite
+B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=GLN: no estimated K* score
+B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite
+B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite
+B14=ILE: no estimated K* score
+B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite
+B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=LEU: no estimated K* score
+B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B14=LYS: no estimated K* score
+B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite
+B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite
+B14=PHE: no estimated K* score
+B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite

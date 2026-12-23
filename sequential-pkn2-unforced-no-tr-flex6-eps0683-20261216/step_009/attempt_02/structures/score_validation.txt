@@ -1,0 +1,2 @@
+MARK* score validation failed:
+B9=PHE complex: effective epsilon 0.999999 exceeds requested 0.683 or is non-finite

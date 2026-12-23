@@ -4943,3 +4943,735 @@ Loop complete. Bounds are now [6.874675e+11,8.400232e+12]
 Current overall error bound: 0.9181608941, spread of [6.874675e+11, 8.400232e+12]
 Z Comparison: 0.000000e+00, 2.460655e+12
 Processing 2 leaf nodes...
+[3     175   27   ]conf:   2, score:  -16.570722, lower:  -16.570722, corrected:  -15.883789 energy:  -15.883789, bounds:[6.874675e+11, 8.400232e+12], delta:    0.918161, time:    1.56 s
+[8     176   27   ]conf:   3, score:  -16.447472, lower:  -16.447472, corrected:  -15.856856 energy:  -15.856856, bounds:[6.874675e+11, 8.400232e+12], delta:    0.918161, time:    1.77 s
+Processed 2 leaves in 1.249959447 seconds.
+Loop complete. Bounds are now [1.513577e+12,6.765686e+12]
+Current overall error bound: 0.7762863285, spread of [1.513577e+12, 6.765686e+12]
+Z Comparison: 0.000000e+00, 2.132474e+12
+Processing 3 leaf nodes...
+[2     176   27   ]conf:   4, score:  -16.249318, lower:  -16.249318, corrected:  -14.451856 energy:  -14.451856, bounds:[1.513577e+12, 6.765686e+12], delta:    0.776286, time:    2.54 s
+[3     176   27   ]conf:   5, score:  -16.246781, lower:  -16.246781, corrected:  -15.595346 energy:  -15.595346, bounds:[1.513577e+12, 6.765686e+12], delta:    0.776286, time:    3.04 s
+[2     175   27   ]conf:   6, score:  -16.031357, lower:  -16.031357, corrected:  -14.502696 energy:  -14.502696, bounds:[1.513577e+12, 6.765686e+12], delta:    0.776286, time:    3.31 s
+Processed 3 leaves in 1.541884386 seconds.
+Loop complete. Bounds are now [1.856706e+12,4.976342e+12]
+sequence   19/  20   B2=TRP   K*(log10): 4.069487  in [3.573291 , 4.497654] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [8.199256 , 8.695452] (log10)                   , numConfs:   38, delta: 0.681   complex: [12.268743,12.696910] (log10)                   , numConfs:    6, delta: 0.627
+Running until leaf is found...
+MARK* expanded:        17, queued:         0, scored/sec:358237, partial minimizations:    0, time:272.11 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 70.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999999387, spread of [5.806071e+02, 9.472988e+09]
+Z Comparison: 9.471705e+09, 3.793237e+05
+Processing 15 internal nodes...
+Loop complete. Bounds are now [1.905306e+03,1.707397e+09]
+Current overall error bound: 0.9999988841, spread of [1.905306e+03, 1.707397e+09]
+Z Comparison: 1.678170e+09, 1.304390e+07
+Processing 62 internal nodes...
+Loop complete. Bounds are now [1.976278e+06,1.978267e+08]
+Current overall error bound: 0.9900100538, spread of [1.976278e+06, 1.978267e+08]
+Z Comparison: 0.000000e+00, 1.304390e+07
+Processing 1 leaf nodes...
+[8     178   9    ]conf:   1, score:   -9.716452, lower:   -9.716452, corrected:   -6.948286 energy:   -6.948286, bounds:[1.976278e+06, 1.978267e+08], delta:    0.990010, time:  53.99 ms
+Processed 1 leaves in 0.045754982 seconds.
+Loop complete. Bounds are now [2.098417e+06,1.849049e+08]
+Current overall error bound: 0.9886513739, spread of [2.098417e+06, 1.849049e+08]
+Z Comparison: 0.000000e+00, 1.767719e+07
+Processing 2 leaf nodes...
+[8     182   9    ]conf:   2, score:   -9.486890, lower:   -9.486890, corrected:   -7.468735 energy:   -7.468735, bounds:[2.098417e+06, 1.849049e+08], delta:    0.988651, time: 107.86 ms
+[3     178   9    ]conf:   3, score:   -9.487043, lower:   -9.487043, corrected:   -6.630000 energy:   -6.630000, bounds:[2.098417e+06, 1.849049e+08], delta:    0.988651, time: 122.12 ms
+Processed 2 leaves in 0.067956713 seconds.
+Loop complete. Bounds are now [2.424671e+06,1.675540e+08]
+Current overall error bound: 0.9855290159, spread of [2.424671e+06, 1.675540e+08]
+Z Comparison: 0.000000e+00, 2.340309e+07
+Processing 3 leaf nodes...
+[8     181   9    ]conf:   4, score:   -9.408012, lower:   -9.408012, corrected:   -7.406519 energy:   -7.406519, bounds:[2.424671e+06, 1.675540e+08], delta:    0.985529, time: 182.77 ms
+[8     178   8    ]conf:   5, score:   -9.435953, lower:   -9.435953, corrected:   -9.435953 energy:   -6.082883, bounds:[2.424671e+06, 1.675540e+08], delta:    0.985529, time: 182.96 ms
+[8     177   9    ]conf:   6, score:   -9.392723, lower:   -9.392723, corrected:   -6.695738 energy:   -6.695738, bounds:[2.424671e+06, 1.675540e+08], delta:    0.985529, time: 199.29 ms
+Processed 3 leaves in 0.07699932 seconds.
+Loop complete. Bounds are now [2.761718e+06,1.444879e+08]
+Current overall error bound: 0.9808861702, spread of [2.761718e+06, 1.444879e+08]
+Z Comparison: 0.000000e+00, 2.137990e+07
+Processing 4 leaf nodes...
+[8     182   8    ]conf:   7, score:   -9.203672, lower:   -9.203672, corrected:   -9.203672 energy:   -6.592432, bounds:[2.761718e+06, 1.444879e+08], delta:    0.980886, time: 219.13 ms
+[3     182   9    ]conf:   8, score:   -9.211273, lower:   -9.211273, corrected:   -7.124420 energy:   -7.124420, bounds:[2.761718e+06, 1.444879e+08], delta:    0.980886, time: 270.81 ms
+[2     182   22   ]conf:   9, score:   -9.184315, lower:   -9.184315, corrected:   -6.516366 energy:   -6.516366, bounds:[2.761718e+06, 1.444879e+08], delta:    0.980886, time: 286.69 ms
+[3     177   9    ]conf:  10, score:   -9.151968, lower:   -9.151968, corrected:   -6.361880 energy:   -6.361880, bounds:[2.761718e+06, 1.444879e+08], delta:    0.980886, time: 298.85 ms
+Processed 4 leaves in 0.099321844 seconds.
+Loop complete. Bounds are now [3.065784e+06,1.234121e+08]
+Current overall error bound: 0.9751581618, spread of [3.065784e+06, 1.234121e+08]
+Z Comparison: 0.000000e+00, 1.974078e+07
+Processing 4 leaf nodes...
+[8     177   8    ]conf:  11, score:   -9.150375, lower:   -9.150375, corrected:   -9.150375 energy:   -5.885225, bounds:[3.065784e+06, 1.234121e+08], delta:    0.975158, time: 323.64 ms
+[8     182   21   ]conf:  12, score:   -9.171503, lower:   -9.171503, corrected:   -9.171503 energy:   -8.136781, bounds:[3.065784e+06, 1.234121e+08], delta:    0.975158, time: 328.33 ms
+[3     178   8    ]conf:  13, score:   -9.132311, lower:   -9.132311, corrected:   -9.132311 energy:   -5.754339, bounds:[3.065784e+06, 1.234121e+08], delta:    0.975158, time: 330.56 ms
+[3     181   9    ]conf:  14, score:   -9.132057, lower:   -9.132057, corrected:   -7.061974 energy:   -7.061974, bounds:[3.065784e+06, 1.234121e+08], delta:    0.975158, time: 353.68 ms
+Processed 4 leaves in 0.054641823 seconds.
+Loop complete. Bounds are now [3.934047e+06,1.045396e+08]
+Current overall error bound: 0.9623678728, spread of [3.934047e+06, 1.045396e+08]
+Z Comparison: 0.000000e+00, 1.789289e+07
+Processing 4 leaf nodes...
+[8     181   8    ]conf:  15, score:   -9.122807, lower:   -9.122807, corrected:   -9.122807 energy:   -6.528157, bounds:[3.934047e+06, 1.045396e+08], delta:    0.962368, time: 375.28 ms
+[3     182   21   ]conf:  16, score:   -9.111165, lower:   -9.111165, corrected:   -9.111165 energy:   -8.161281, bounds:[3.934047e+06, 1.045396e+08], delta:    0.962368, time: 378.98 ms
+[2     181   22   ]conf:  17, score:   -9.031703, lower:   -9.031703, corrected:   -6.430999 energy:   -6.430999, bounds:[3.934047e+06, 1.045396e+08], delta:    0.962368, time: 417.78 ms
+[8     181   21   ]conf:  18, score:   -9.098867, lower:   -9.098867, corrected:   -9.098867 energy:   -8.080341, bounds:[3.934047e+06, 1.045396e+08], delta:    0.962368, time: 417.86 ms
+Processed 4 leaves in 0.06392729 seconds.
+Loop complete. Bounds are now [5.502387e+06,8.821504e+07]
+Current overall error bound: 0.9376252941, spread of [5.502387e+06, 8.821504e+07]
+Z Comparison: 0.000000e+00, 1.362099e+07
+Processing 4 leaf nodes...
+[2     182   18   ]conf:  19, score:   -8.950246, lower:   -8.950246, corrected:   -8.950246 energy:   -5.813543, bounds:[5.502387e+06, 8.821504e+07], delta:    0.937625, time: 433.89 ms
+[3     181   21   ]conf:  20, score:   -9.038191, lower:   -9.038191, corrected:   -9.038191 energy:   -8.107245, bounds:[5.502387e+06, 8.821504e+07], delta:    0.937625, time: 441.23 ms
+[3     182   8    ]conf:  21, score:   -8.853822, lower:   -8.853822, corrected:   -8.853822 energy:   -6.239585, bounds:[5.502387e+06, 8.821504e+07], delta:    0.937625, time: 444.04 ms
+[3     177   8    ]conf:  22, score:   -8.835387, lower:   -8.835387, corrected:   -8.835387 energy:   -5.537188, bounds:[5.502387e+06, 8.821504e+07], delta:    0.937625, time: 448.22 ms
+Processed 4 leaves in 0.030161937 seconds.
+Loop complete. Bounds are now [6.316216e+06,7.540788e+07]
+Current overall error bound: 0.9162393143, spread of [6.316216e+06, 7.540788e+07]
+Z Comparison: 0.000000e+00, 1.080323e+07
+Processing 4 leaf nodes...
+[2     181   18   ]conf:  23, score:   -8.790102, lower:   -8.790102, corrected:   -8.790102 energy:   -5.728987, bounds:[6.316216e+06, 7.540788e+07], delta:    0.916239, time: 462.69 ms
+[8     182   22   ]conf:  24, score:   -8.820222, lower:   -8.820222, corrected:   -8.820222 energy:   -7.833444, bounds:[6.316216e+06, 7.540788e+07], delta:    0.916239, time: 478.36 ms
+[3     181   8    ]conf:  25, score:   -8.772619, lower:   -8.772619, corrected:   -8.772619 energy:   -6.174827, bounds:[6.316216e+06, 7.540788e+07], delta:    0.916239, time: 482.22 ms
+[8     181   22   ]conf:  26, score:   -8.754897, lower:   -8.754897, corrected:   -8.754897 energy:   -7.784717, bounds:[6.316216e+06, 7.540788e+07], delta:    0.916239, time: 488.54 ms
+Processed 4 leaves in 0.040120675 seconds.
+Loop complete. Bounds are now [7.367905e+06,6.565634e+07]
+Current overall error bound: 0.8877807616, spread of [7.367905e+06, 6.565634e+07]
+Z Comparison: 0.000000e+00, 8.041555e+06
+Processing 4 leaf nodes...
+[8     178   0    ]conf:  27, score:   -8.548845, lower:   -8.548845, corrected:   -8.548845 energy:   -5.728227, bounds:[7.367905e+06, 6.565634e+07], delta:    0.887781, time: 515.56 ms
+[3     182   22   ]conf:  28, score:   -8.710877, lower:   -8.710877, corrected:   -8.710877 energy:   -7.706730, bounds:[7.367905e+06, 6.565634e+07], delta:    0.887781, time: 520.31 ms
+[2     182   21   ]conf:  29, score:   -8.511650, lower:   -8.511650, corrected:   -8.511650 energy:   -6.005138, bounds:[7.367905e+06, 6.565634e+07], delta:    0.887781, time: 521.86 ms
+[3     181   22   ]conf:  30, score:   -8.645214, lower:   -8.645214, corrected:   -8.645214 energy:   -7.657653, bounds:[7.367905e+06, 6.565634e+07], delta:    0.887781, time: 528.95 ms
+Processed 4 leaves in 0.040177922 seconds.
+Loop complete. Bounds are now [8.227676e+06,5.847456e+07]
+Current overall error bound: 0.8592947730, spread of [8.227676e+06, 5.847456e+07]
+Z Comparison: 0.000000e+00, 5.428785e+06
+Processing 4 leaf nodes...
+[8     182   19   ]conf:  31, score:   -8.419186, lower:   -8.419186, corrected:   -8.419186 energy:   -7.207998, bounds:[8.227676e+06, 5.847456e+07], delta:    0.859295, time: 549.58 ms
+[8     178   13   ]conf:  32, score:   -8.446214, lower:   -8.446214, corrected:   -8.446214 energy:   -6.425810, bounds:[8.227676e+06, 5.847456e+07], delta:    0.859295, time: 551.47 ms
+[2     181   21   ]conf:  33, score:   -8.351727, lower:   -8.351727, corrected:   -8.351727 energy:   -5.912325, bounds:[8.227676e+06, 5.847456e+07], delta:    0.859295, time: 557.08 ms
+[8     181   19   ]conf:  34, score:   -8.346325, lower:   -8.346325, corrected:   -8.346325 energy:   -7.152704, bounds:[8.227676e+06, 5.847456e+07], delta:    0.859295, time: 560.94 ms
+Processed 4 leaves in 0.031770777 seconds.
+Loop complete. Bounds are now [8.495343e+06,5.331344e+07]
+Current overall error bound: 0.8406528753, spread of [8.495343e+06, 5.331344e+07]
+Z Comparison: 0.000000e+00, 4.371803e+06
+Processing 4 leaf nodes...
+[2     182   27   ]conf:  35, score:   -8.265642, lower:   -8.265642, corrected:   -8.265642 energy:   -6.097802, bounds:[8.495343e+06, 5.331344e+07], delta:    0.840653, time: 583.02 ms
+[3     178   13   ]conf:  36, score:   -8.256327, lower:   -8.256327, corrected:   -8.256327 energy:   -6.140925, bounds:[8.495343e+06, 5.331344e+07], delta:    0.840653, time: 584.62 ms
+[8     181   17   ]conf:  37, score:   -8.216317, lower:   -8.216317, corrected:   -8.216317 energy:   -7.037456, bounds:[8.495343e+06, 5.331344e+07], delta:    0.840653, time: 595.07 ms
+[8     182   17   ]conf:  38, score:   -8.292145, lower:   -8.292145, corrected:   -8.292145 energy:   -7.104768, bounds:[8.495343e+06, 5.331344e+07], delta:    0.840653, time: 597.44 ms
+Processed 4 leaves in 0.036286348 seconds.
+Loop complete. Bounds are now [8.766845e+06,4.921314e+07]
+Current overall error bound: 0.8218596694, spread of [8.766845e+06, 4.921314e+07]
+Z Comparison: 0.000000e+00, 3.536656e+06
+Processing 4 leaf nodes...
+[3     182   19   ]conf:  39, score:   -8.203372, lower:   -8.203372, corrected:   -8.203372 energy:   -6.901079, bounds:[8.766845e+06, 4.921314e+07], delta:    0.821860, time: 614.53 ms
+[8     182   27   ]conf:  40, score:   -8.185209, lower:   -8.185209, corrected:   -8.185209 energy:   -7.400492, bounds:[8.766845e+06, 4.921314e+07], delta:    0.821860, time: 618.34 ms
+[3     181   19   ]conf:  41, score:   -8.130174, lower:   -8.130174, corrected:   -8.130174 energy:   -6.848599, bounds:[8.766845e+06, 4.921314e+07], delta:    0.821860, time: 622.92 ms
+[2     181   27   ]conf:  42, score:   -8.097172, lower:   -8.097172, corrected:   -8.097172 energy:   -5.991309, bounds:[8.766845e+06, 4.921314e+07], delta:    0.821860, time: 623.42 ms
+Processed 4 leaves in 0.025752337 seconds.
+Loop complete. Bounds are now [9.054303e+06,4.596394e+07]
+Current overall error bound: 0.8030129013, spread of [9.054303e+06, 4.596394e+07]
+Z Comparison: 0.000000e+00, 3.162426e+06
+Processing 4 leaf nodes...
+[8     178   11   ]conf:  43, score:   -8.072275, lower:   -8.072275, corrected:   -8.072275 energy:   -6.462899, bounds:[9.054303e+06, 4.596394e+07], delta:    0.803013, time: 641.02 ms
+[8     182   18   ]conf:  44, score:   -8.073268, lower:   -8.073268, corrected:   -8.073268 energy:   -6.832021, bounds:[9.054303e+06, 4.596394e+07], delta:    0.803013, time: 647.16 ms
+[8     181   27   ]conf:  45, score:   -8.104025, lower:   -8.104025, corrected:   -8.104025 energy:   -7.334606, bounds:[9.054303e+06, 4.596394e+07], delta:    0.803013, time: 652.05 ms
+[3     182   17   ]conf:  46, score:   -8.071147, lower:   -8.071147, corrected:   -8.071147 energy:   -6.816768, bounds:[9.054303e+06, 4.596394e+07], delta:    0.803013, time: 655.63 ms
+Processed 4 leaves in 0.032005063 seconds.
+Loop complete. Bounds are now [9.398406e+06,4.314562e+07]
+Current overall error bound: 0.7821700972, spread of [9.398406e+06, 4.314562e+07]
+Z Comparison: 0.000000e+00, 2.834967e+06
+Processing 4 leaf nodes...
+[2     182   15   ]conf:  47, score:   -7.980263, lower:   -7.980263, corrected:   -7.980263 energy:   -4.987378, bounds:[9.398406e+06, 4.314562e+07], delta:    0.782170, time: 679.19 ms
+[8     181   18   ]conf:  48, score:   -8.000412, lower:   -8.000412, corrected:   -8.000412 energy:   -6.785519, bounds:[9.398406e+06, 4.314562e+07], delta:    0.782170, time: 679.39 ms
+[8     177   0    ]conf:  49, score:   -8.015291, lower:   -8.015291, corrected:   -8.015291 energy:   -5.377039, bounds:[9.398406e+06, 4.314562e+07], delta:    0.782170, time: 683.50 ms
+[3     181   17   ]conf:  50, score:   -7.994982, lower:   -7.994982, corrected:   -7.994982 energy:   -6.754695, bounds:[9.398406e+06, 4.314562e+07], delta:    0.782170, time: 691.92 ms
+Processed 4 leaves in 0.036092814 seconds.
+Loop complete. Bounds are now [9.550987e+06,4.046323e+07]
+Current overall error bound: 0.7639588715, spread of [9.550987e+06, 4.046323e+07]
+Z Comparison: 0.000000e+00, 2.537687e+06
+Processing 4 leaf nodes...
+[3     182   27   ]conf:  51, score:   -7.962120, lower:   -7.962120, corrected:   -7.962120 energy:   -7.127103, bounds:[9.550987e+06, 4.046323e+07], delta:    0.763959, time: 709.13 ms
+[8     182   13   ]conf:  52, score:   -7.969202, lower:   -7.969202, corrected:   -7.969202 energy:   -6.748047, bounds:[9.550987e+06, 4.046323e+07], delta:    0.763959, time: 711.63 ms
+[2     182   19   ]conf:  53, score:   -7.951852, lower:   -7.951852, corrected:   -7.951852 energy:   -5.456443, bounds:[9.550987e+06, 4.046323e+07], delta:    0.763959, time: 712.17 ms
+[8     181   13   ]conf:  54, score:   -7.890167, lower:   -7.890167, corrected:   -7.890167 energy:   -6.685801, bounds:[9.550987e+06, 4.046323e+07], delta:    0.763959, time: 719.19 ms
+Processed 4 leaves in 0.027054773 seconds.
+Loop complete. Bounds are now [9.802472e+06,3.817703e+07]
+Current overall error bound: 0.7432363961, spread of [9.802472e+06, 3.817703e+07]
+Z Comparison: 0.000000e+00, 2.194182e+06
+Processing 4 leaf nodes...
+[8     182   11   ]conf:  55, score:   -7.851591, lower:   -7.851591, corrected:   -7.851591 energy:   -6.990373, bounds:[9.802472e+06, 3.817703e+07], delta:    0.743236, time: 738.47 ms
+[2     181   15   ]conf:  56, score:   -7.823106, lower:   -7.823106, corrected:   -7.823106 energy:   -4.900972, bounds:[9.802472e+06, 3.817703e+07], delta:    0.743236, time: 740.55 ms
+[3     181   27   ]conf:  57, score:   -7.880599, lower:   -7.880599, corrected:   -7.880599 energy:   -7.060132, bounds:[9.802472e+06, 3.817703e+07], delta:    0.743236, time: 744.14 ms
+[3     178   11   ]conf:  58, score:   -7.878896, lower:   -7.878896, corrected:   -7.878896 energy:   -6.198899, bounds:[9.802472e+06, 3.817703e+07], delta:    0.743236, time: 746.39 ms
+Processed 4 leaves in 0.026990536 seconds.
+Loop complete. Bounds are now [1.003821e+07,3.621859e+07]
+Current overall error bound: 0.7228435981, spread of [1.003821e+07, 3.621859e+07]
+Z Comparison: 0.000000e+00, 2.011962e+06
+Processing 4 leaf nodes...
+[3     182   18   ]conf:  59, score:   -7.821315, lower:   -7.821315, corrected:   -7.821315 energy:   -6.452051, bounds:[1.003821e+07, 3.621859e+07], delta:    0.722844, time: 766.19 ms
+[2     181   19   ]conf:  60, score:   -7.791704, lower:   -7.791704, corrected:   -7.791704 energy:   -5.358435, bounds:[1.003821e+07, 3.621859e+07], delta:    0.722844, time: 767.00 ms
+[8     177   11   ]conf:  61, score:   -7.759199, lower:   -7.759199, corrected:   -7.759199 energy:   -6.209260, bounds:[1.003821e+07, 3.621859e+07], delta:    0.722844, time: 774.96 ms
+[8     177   13   ]conf:  62, score:   -7.782975, lower:   -7.782975, corrected:   -7.782975 energy:   -5.833193, bounds:[1.003821e+07, 3.621859e+07], delta:    0.722844, time: 779.55 ms
+Processed 4 leaves in 0.032947483 seconds.
+Loop complete. Bounds are now [1.014185e+07,3.431026e+07]
+Current overall error bound: 0.7044077006, spread of [1.014185e+07, 3.431026e+07]
+Z Comparison: 0.000000e+00, 1.813875e+06
+Processing 4 leaf nodes...
+[3     181   18   ]conf:  63, score:   -7.748120, lower:   -7.748120, corrected:   -7.748120 energy:   -6.405572, bounds:[1.014185e+07, 3.431026e+07], delta:    0.704408, time: 797.64 ms
+[3     182   13   ]conf:  64, score:   -7.733107, lower:   -7.733107, corrected:   -7.733107 energy:   -6.443157, bounds:[1.014185e+07, 3.431026e+07], delta:    0.704408, time: 799.32 ms
+[8     178   12   ]conf:  65, score:   -7.686350, lower:   -7.686350, corrected:   -7.686350 energy:   -5.930620, bounds:[1.014185e+07, 3.431026e+07], delta:    0.704408, time: 805.30 ms
+[8     181   11   ]conf:  66, score:   -7.771247, lower:   -7.771247, corrected:   -7.771247 energy:   -6.925219, bounds:[1.014185e+07, 3.431026e+07], delta:    0.704408, time: 806.91 ms
+Processed 4 leaves in 0.027084549 seconds.
+Loop complete. Bounds are now [1.034845e+07,3.270299e+07]
+Current overall error bound: 0.6835625162, spread of [1.034845e+07, 3.270299e+07]
+Z Comparison: 0.000000e+00, 1.540110e+06
+Processing 4 leaf nodes...
+[3     181   13   ]conf:  67, score:   -7.653734, lower:   -7.653734, corrected:   -7.653734 energy:   -6.380625, bounds:[1.034845e+07, 3.270299e+07], delta:    0.683563, time: 826.46 ms
+[8     178   2    ]conf:  68, score:   -7.652482, lower:   -7.652482, corrected:   -7.652482 energy:   -2.500060, bounds:[1.034845e+07, 3.270299e+07], delta:    0.683563, time: 828.02 ms
+[3     182   11   ]conf:  69, score:   -7.612003, lower:   -7.612003, corrected:   -7.612003 energy:   -6.700004, bounds:[1.034845e+07, 3.270299e+07], delta:    0.683563, time: 838.12 ms
+[8     184   9    ]conf:  70, score:   -7.618470, lower:   -7.618470, corrected:   -5.701681 energy:   -5.701681, bounds:[1.034845e+07, 3.270299e+07], delta:    0.683563, time: 872.12 ms
+Processed 4 leaves in 0.065029402 seconds.
+Loop complete. Bounds are now [1.047231e+07,3.128673e+07]
+Running until leaf is found...
+MARK* expanded:        17, queued:         0, scored/sec:325768, partial minimizations:    0, time:287.04 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 70.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9999999454, spread of [1.088817e+07, 1.994550e+14]
+Z Comparison: 1.994451e+14, 8.437044e+09
+Processing 15 internal nodes...
+Loop complete. Bounds are now [2.025211e+10,3.848175e+13]
+Current overall error bound: 0.9994737217, spread of [2.025211e+10, 3.848175e+13]
+Z Comparison: 3.753766e+13, 4.051491e+11
+Processing 61 internal nodes...
+Loop complete. Bounds are now [3.773848e+10,2.534182e+12]
+Current overall error bound: 0.9851082181, spread of [3.773848e+10, 2.534182e+12]
+Z Comparison: 0.000000e+00, 4.051491e+11
+Processing 1 leaf nodes...
+[8     182   27   ]conf:   1, score:  -15.864239, lower:  -15.864239, corrected:  -15.135945 energy:  -15.135945, bounds:[3.773848e+10, 2.534182e+12], delta:    0.985108, time: 593.77 ms
+Processed 1 leaves in 0.585073414 seconds.
+Loop complete. Bounds are now [1.498063e+11,2.241100e+12]
+Current overall error bound: 0.9331550338, spread of [1.498063e+11, 2.241100e+12]
+Z Comparison: 0.000000e+00, 6.979516e+11
+Processing 2 leaf nodes...
+[8     181   27   ]conf:   2, score:  -15.793537, lower:  -15.793537, corrected:  -15.080453 energy:  -15.080453, bounds:[1.498063e+11, 2.241100e+12], delta:    0.933155, time:    1.23 s
+[2     182   27   ]conf:   3, score:  -15.745347, lower:  -15.745347, corrected:  -13.644515 energy:  -13.644515, bounds:[1.498063e+11, 2.241100e+12], delta:    0.933155, time:    1.49 s
+Processed 2 leaves in 0.894275173 seconds.
+Loop complete. Bounds are now [2.610590e+11,1.654402e+12]
+Current overall error bound: 0.8422033849, spread of [2.610590e+11, 1.654402e+12]
+Z Comparison: 0.000000e+00, 8.058125e+11
+Processing 3 leaf nodes...
+[2     181   27   ]conf:   4, score:  -15.587357, lower:  -15.587357, corrected:  -13.545820 energy:  -13.545820, bounds:[2.610590e+11, 1.654402e+12], delta:    0.842203, time:    2.34 s
+[3     182   27   ]conf:   5, score:  -15.663675, lower:  -15.663675, corrected:  -15.175308 energy:  -15.175308, bounds:[2.610590e+11, 1.654402e+12], delta:    0.842203, time:    2.84 s
+[3     181   27   ]conf:   6, score:  -15.592635, lower:  -15.592635, corrected:  -15.119657 energy:  -15.119657, bounds:[2.610590e+11, 1.654402e+12], delta:    0.842203, time:    3.02 s
+Processed 3 leaves in 1.528621326 seconds.
+Loop complete. Bounds are now [5.054284e+11,1.092958e+12]
+sequence   20/  20   B2=TYR   K*(log10): 4.683617  in [4.208299 , 5.018561] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [7.020042 , 7.495360] (log10)                   , numConfs:   70, delta: 0.665   complex: [11.703660,12.038604] (log10)                   , numConfs:    6, delta: 0.538
+OSPREY returned 20 scored sequences.
+Enumerating 1008 complex conformations for B2=val...
+  B2=val: evaluated 100/1008 conformations.
+  B2=val: evaluated 200/1008 conformations.
+  B2=val: evaluated 300/1008 conformations.
+  B2=val: evaluated 400/1008 conformations.
+  B2=val: evaluated 500/1008 conformations.
+  B2=val: evaluated 600/1008 conformations.
+  B2=val: evaluated 700/1008 conformations.
+  B2=val: evaluated 800/1008 conformations.
+  B2=val: evaluated 900/1008 conformations.
+  B2=val: evaluated 1000/1008 conformations.
+Wrote 10 structures for B2=val to VAL.pdb.
+Enumerating 252 complex conformations for B2=ALA...
+  B2=ALA: evaluated 100/252 conformations.
+  B2=ALA: evaluated 200/252 conformations.
+Wrote 10 structures for B2=ALA to ALA.pdb.
+Enumerating 8568 complex conformations for B2=ARG...
+  B2=ARG: evaluated 100/8568 conformations.
+  B2=ARG: evaluated 200/8568 conformations.
+  B2=ARG: evaluated 300/8568 conformations.
+  B2=ARG: evaluated 400/8568 conformations.
+  B2=ARG: evaluated 500/8568 conformations.
+  B2=ARG: evaluated 600/8568 conformations.
+  B2=ARG: evaluated 700/8568 conformations.
+  B2=ARG: evaluated 800/8568 conformations.
+  B2=ARG: evaluated 900/8568 conformations.
+  B2=ARG: evaluated 1000/8568 conformations.
+  B2=ARG: evaluated 1100/8568 conformations.
+  B2=ARG: evaluated 1200/8568 conformations.
+  B2=ARG: evaluated 1300/8568 conformations.
+  B2=ARG: evaluated 1400/8568 conformations.
+  B2=ARG: evaluated 1500/8568 conformations.
+  B2=ARG: evaluated 1600/8568 conformations.
+  B2=ARG: evaluated 1700/8568 conformations.
+  B2=ARG: evaluated 1800/8568 conformations.
+  B2=ARG: evaluated 1900/8568 conformations.
+  B2=ARG: evaluated 2000/8568 conformations.
+  B2=ARG: evaluated 2100/8568 conformations.
+  B2=ARG: evaluated 2200/8568 conformations.
+  B2=ARG: evaluated 2300/8568 conformations.
+  B2=ARG: evaluated 2400/8568 conformations.
+  B2=ARG: evaluated 2500/8568 conformations.
+  B2=ARG: evaluated 2600/8568 conformations.
+  B2=ARG: evaluated 2700/8568 conformations.
+  B2=ARG: evaluated 2800/8568 conformations.
+  B2=ARG: evaluated 2900/8568 conformations.
+  B2=ARG: evaluated 3000/8568 conformations.
+  B2=ARG: evaluated 3100/8568 conformations.
+  B2=ARG: evaluated 3200/8568 conformations.
+  B2=ARG: evaluated 3300/8568 conformations.
+  B2=ARG: evaluated 3400/8568 conformations.
+  B2=ARG: evaluated 3500/8568 conformations.
+  B2=ARG: evaluated 3600/8568 conformations.
+  B2=ARG: evaluated 3700/8568 conformations.
+  B2=ARG: evaluated 3800/8568 conformations.
+  B2=ARG: evaluated 3900/8568 conformations.
+  B2=ARG: evaluated 4000/8568 conformations.
+  B2=ARG: evaluated 4100/8568 conformations.
+  B2=ARG: evaluated 4200/8568 conformations.
+  B2=ARG: evaluated 4300/8568 conformations.
+  B2=ARG: evaluated 4400/8568 conformations.
+  B2=ARG: evaluated 4500/8568 conformations.
+  B2=ARG: evaluated 4600/8568 conformations.
+  B2=ARG: evaluated 4700/8568 conformations.
+  B2=ARG: evaluated 4800/8568 conformations.
+  B2=ARG: evaluated 4900/8568 conformations.
+  B2=ARG: evaluated 5000/8568 conformations.
+  B2=ARG: evaluated 5100/8568 conformations.
+  B2=ARG: evaluated 5200/8568 conformations.
+  B2=ARG: evaluated 5300/8568 conformations.
+  B2=ARG: evaluated 5400/8568 conformations.
+  B2=ARG: evaluated 5500/8568 conformations.
+  B2=ARG: evaluated 5600/8568 conformations.
+  B2=ARG: evaluated 5700/8568 conformations.
+  B2=ARG: evaluated 5800/8568 conformations.
+  B2=ARG: evaluated 5900/8568 conformations.
+  B2=ARG: evaluated 6000/8568 conformations.
+  B2=ARG: evaluated 6100/8568 conformations.
+  B2=ARG: evaluated 6200/8568 conformations.
+  B2=ARG: evaluated 6300/8568 conformations.
+  B2=ARG: evaluated 6400/8568 conformations.
+  B2=ARG: evaluated 6500/8568 conformations.
+  B2=ARG: evaluated 6600/8568 conformations.
+  B2=ARG: evaluated 6700/8568 conformations.
+  B2=ARG: evaluated 6800/8568 conformations.
+  B2=ARG: evaluated 6900/8568 conformations.
+  B2=ARG: evaluated 7000/8568 conformations.
+  B2=ARG: evaluated 7100/8568 conformations.
+  B2=ARG: evaluated 7200/8568 conformations.
+  B2=ARG: evaluated 7300/8568 conformations.
+  B2=ARG: evaluated 7400/8568 conformations.
+  B2=ARG: evaluated 7500/8568 conformations.
+  B2=ARG: evaluated 7600/8568 conformations.
+  B2=ARG: evaluated 7700/8568 conformations.
+  B2=ARG: evaluated 7800/8568 conformations.
+  B2=ARG: evaluated 7900/8568 conformations.
+  B2=ARG: evaluated 8000/8568 conformations.
+  B2=ARG: evaluated 8100/8568 conformations.
+  B2=ARG: evaluated 8200/8568 conformations.
+  B2=ARG: evaluated 8300/8568 conformations.
+  B2=ARG: evaluated 8400/8568 conformations.
+  B2=ARG: evaluated 8500/8568 conformations.
+Wrote 10 structures for B2=ARG to ARG.pdb.
+Enumerating 1764 complex conformations for B2=ASN...
+  B2=ASN: evaluated 100/1764 conformations.
+  B2=ASN: evaluated 200/1764 conformations.
+  B2=ASN: evaluated 300/1764 conformations.
+  B2=ASN: evaluated 400/1764 conformations.
+  B2=ASN: evaluated 500/1764 conformations.
+  B2=ASN: evaluated 600/1764 conformations.
+  B2=ASN: evaluated 700/1764 conformations.
+  B2=ASN: evaluated 800/1764 conformations.
+  B2=ASN: evaluated 900/1764 conformations.
+  B2=ASN: evaluated 1000/1764 conformations.
+  B2=ASN: evaluated 1100/1764 conformations.
+  B2=ASN: evaluated 1200/1764 conformations.
+  B2=ASN: evaluated 1300/1764 conformations.
+  B2=ASN: evaluated 1400/1764 conformations.
+  B2=ASN: evaluated 1500/1764 conformations.
+  B2=ASN: evaluated 1600/1764 conformations.
+  B2=ASN: evaluated 1700/1764 conformations.
+Wrote 10 structures for B2=ASN to ASN.pdb.
+Enumerating 1260 complex conformations for B2=ASP...
+  B2=ASP: evaluated 100/1260 conformations.
+  B2=ASP: evaluated 200/1260 conformations.
+  B2=ASP: evaluated 300/1260 conformations.
+  B2=ASP: evaluated 400/1260 conformations.
+  B2=ASP: evaluated 500/1260 conformations.
+  B2=ASP: evaluated 600/1260 conformations.
+  B2=ASP: evaluated 700/1260 conformations.
+  B2=ASP: evaluated 800/1260 conformations.
+  B2=ASP: evaluated 900/1260 conformations.
+  B2=ASP: evaluated 1000/1260 conformations.
+  B2=ASP: evaluated 1100/1260 conformations.
+  B2=ASP: evaluated 1200/1260 conformations.
+Wrote 10 structures for B2=ASP to ASP.pdb.
+Enumerating 756 complex conformations for B2=CYS...
+  B2=CYS: evaluated 100/756 conformations.
+  B2=CYS: evaluated 200/756 conformations.
+  B2=CYS: evaluated 300/756 conformations.
+  B2=CYS: evaluated 400/756 conformations.
+  B2=CYS: evaluated 500/756 conformations.
+  B2=CYS: evaluated 600/756 conformations.
+  B2=CYS: evaluated 700/756 conformations.
+Wrote 10 structures for B2=CYS to CYS.pdb.
+Enumerating 2268 complex conformations for B2=GLN...
+  B2=GLN: evaluated 100/2268 conformations.
+  B2=GLN: evaluated 200/2268 conformations.
+  B2=GLN: evaluated 300/2268 conformations.
+  B2=GLN: evaluated 400/2268 conformations.
+  B2=GLN: evaluated 500/2268 conformations.
+  B2=GLN: evaluated 600/2268 conformations.
+  B2=GLN: evaluated 700/2268 conformations.
+  B2=GLN: evaluated 800/2268 conformations.
+  B2=GLN: evaluated 900/2268 conformations.
+  B2=GLN: evaluated 1000/2268 conformations.
+  B2=GLN: evaluated 1100/2268 conformations.
+  B2=GLN: evaluated 1200/2268 conformations.
+  B2=GLN: evaluated 1300/2268 conformations.
+  B2=GLN: evaluated 1400/2268 conformations.
+  B2=GLN: evaluated 1500/2268 conformations.
+  B2=GLN: evaluated 1600/2268 conformations.
+  B2=GLN: evaluated 1700/2268 conformations.
+  B2=GLN: evaluated 1800/2268 conformations.
+  B2=GLN: evaluated 1900/2268 conformations.
+  B2=GLN: evaluated 2000/2268 conformations.
+  B2=GLN: evaluated 2100/2268 conformations.
+  B2=GLN: evaluated 2200/2268 conformations.
+Wrote 10 structures for B2=GLN to GLN.pdb.
+Enumerating 2016 complex conformations for B2=GLU...
+  B2=GLU: evaluated 100/2016 conformations.
+  B2=GLU: evaluated 200/2016 conformations.
+  B2=GLU: evaluated 300/2016 conformations.
+  B2=GLU: evaluated 400/2016 conformations.
+  B2=GLU: evaluated 500/2016 conformations.
+  B2=GLU: evaluated 600/2016 conformations.
+  B2=GLU: evaluated 700/2016 conformations.
+  B2=GLU: evaluated 800/2016 conformations.
+  B2=GLU: evaluated 900/2016 conformations.
+  B2=GLU: evaluated 1000/2016 conformations.
+  B2=GLU: evaluated 1100/2016 conformations.
+  B2=GLU: evaluated 1200/2016 conformations.
+  B2=GLU: evaluated 1300/2016 conformations.
+  B2=GLU: evaluated 1400/2016 conformations.
+  B2=GLU: evaluated 1500/2016 conformations.
+  B2=GLU: evaluated 1600/2016 conformations.
+  B2=GLU: evaluated 1700/2016 conformations.
+  B2=GLU: evaluated 1800/2016 conformations.
+  B2=GLU: evaluated 1900/2016 conformations.
+  B2=GLU: evaluated 2000/2016 conformations.
+Wrote 10 structures for B2=GLU to GLU.pdb.
+Enumerating 252 complex conformations for B2=GLY...
+  B2=GLY: evaluated 100/252 conformations.
+  B2=GLY: evaluated 200/252 conformations.
+Wrote 10 structures for B2=GLY to GLY.pdb.
+Enumerating 2016 complex conformations for B2=HIS...
+  B2=HIS: evaluated 100/2016 conformations.
+  B2=HIS: evaluated 200/2016 conformations.
+  B2=HIS: evaluated 300/2016 conformations.
+  B2=HIS: evaluated 400/2016 conformations.
+  B2=HIS: evaluated 500/2016 conformations.
+  B2=HIS: evaluated 600/2016 conformations.
+  B2=HIS: evaluated 700/2016 conformations.
+  B2=HIS: evaluated 800/2016 conformations.
+  B2=HIS: evaluated 900/2016 conformations.
+  B2=HIS: evaluated 1000/2016 conformations.
+  B2=HIS: evaluated 1100/2016 conformations.
+  B2=HIS: evaluated 1200/2016 conformations.
+  B2=HIS: evaluated 1300/2016 conformations.
+  B2=HIS: evaluated 1400/2016 conformations.
+  B2=HIS: evaluated 1500/2016 conformations.
+  B2=HIS: evaluated 1600/2016 conformations.
+  B2=HIS: evaluated 1700/2016 conformations.
+  B2=HIS: evaluated 1800/2016 conformations.
+  B2=HIS: evaluated 1900/2016 conformations.
+  B2=HIS: evaluated 2000/2016 conformations.
+Wrote 10 structures for B2=HIS to HIS.pdb.
+Enumerating 1764 complex conformations for B2=ILE...
+  B2=ILE: evaluated 100/1764 conformations.
+  B2=ILE: evaluated 200/1764 conformations.
+  B2=ILE: evaluated 300/1764 conformations.
+  B2=ILE: evaluated 400/1764 conformations.
+  B2=ILE: evaluated 500/1764 conformations.
+  B2=ILE: evaluated 600/1764 conformations.
+  B2=ILE: evaluated 700/1764 conformations.
+  B2=ILE: evaluated 800/1764 conformations.
+  B2=ILE: evaluated 900/1764 conformations.
+  B2=ILE: evaluated 1000/1764 conformations.
+  B2=ILE: evaluated 1100/1764 conformations.
+  B2=ILE: evaluated 1200/1764 conformations.
+  B2=ILE: evaluated 1300/1764 conformations.
+  B2=ILE: evaluated 1400/1764 conformations.
+  B2=ILE: evaluated 1500/1764 conformations.
+  B2=ILE: evaluated 1600/1764 conformations.
+  B2=ILE: evaluated 1700/1764 conformations.
+Wrote 10 structures for B2=ILE to ILE.pdb.
+Enumerating 1260 complex conformations for B2=LEU...
+  B2=LEU: evaluated 100/1260 conformations.
+  B2=LEU: evaluated 200/1260 conformations.
+  B2=LEU: evaluated 300/1260 conformations.
+  B2=LEU: evaluated 400/1260 conformations.
+  B2=LEU: evaluated 500/1260 conformations.
+  B2=LEU: evaluated 600/1260 conformations.
+  B2=LEU: evaluated 700/1260 conformations.
+  B2=LEU: evaluated 800/1260 conformations.
+  B2=LEU: evaluated 900/1260 conformations.
+  B2=LEU: evaluated 1000/1260 conformations.
+  B2=LEU: evaluated 1100/1260 conformations.
+  B2=LEU: evaluated 1200/1260 conformations.
+Wrote 10 structures for B2=LEU to LEU.pdb.
+Enumerating 6804 complex conformations for B2=LYS...
+  B2=LYS: evaluated 100/6804 conformations.
+  B2=LYS: evaluated 200/6804 conformations.
+  B2=LYS: evaluated 300/6804 conformations.
+  B2=LYS: evaluated 400/6804 conformations.
+  B2=LYS: evaluated 500/6804 conformations.
+  B2=LYS: evaluated 600/6804 conformations.
+  B2=LYS: evaluated 700/6804 conformations.
+  B2=LYS: evaluated 800/6804 conformations.
+  B2=LYS: evaluated 900/6804 conformations.
+  B2=LYS: evaluated 1000/6804 conformations.
+  B2=LYS: evaluated 1100/6804 conformations.
+  B2=LYS: evaluated 1200/6804 conformations.
+  B2=LYS: evaluated 1300/6804 conformations.
+  B2=LYS: evaluated 1400/6804 conformations.
+  B2=LYS: evaluated 1500/6804 conformations.
+  B2=LYS: evaluated 1600/6804 conformations.
+  B2=LYS: evaluated 1700/6804 conformations.
+  B2=LYS: evaluated 1800/6804 conformations.
+  B2=LYS: evaluated 1900/6804 conformations.
+  B2=LYS: evaluated 2000/6804 conformations.
+  B2=LYS: evaluated 2100/6804 conformations.
+  B2=LYS: evaluated 2200/6804 conformations.
+  B2=LYS: evaluated 2300/6804 conformations.
+  B2=LYS: evaluated 2400/6804 conformations.
+  B2=LYS: evaluated 2500/6804 conformations.
+  B2=LYS: evaluated 2600/6804 conformations.
+  B2=LYS: evaluated 2700/6804 conformations.
+  B2=LYS: evaluated 2800/6804 conformations.
+  B2=LYS: evaluated 2900/6804 conformations.
+  B2=LYS: evaluated 3000/6804 conformations.
+  B2=LYS: evaluated 3100/6804 conformations.
+  B2=LYS: evaluated 3200/6804 conformations.
+  B2=LYS: evaluated 3300/6804 conformations.
+  B2=LYS: evaluated 3400/6804 conformations.
+  B2=LYS: evaluated 3500/6804 conformations.
+  B2=LYS: evaluated 3600/6804 conformations.
+  B2=LYS: evaluated 3700/6804 conformations.
+  B2=LYS: evaluated 3800/6804 conformations.
+  B2=LYS: evaluated 3900/6804 conformations.
+  B2=LYS: evaluated 4000/6804 conformations.
+  B2=LYS: evaluated 4100/6804 conformations.
+  B2=LYS: evaluated 4200/6804 conformations.
+  B2=LYS: evaluated 4300/6804 conformations.
+  B2=LYS: evaluated 4400/6804 conformations.
+  B2=LYS: evaluated 4500/6804 conformations.
+  B2=LYS: evaluated 4600/6804 conformations.
+  B2=LYS: evaluated 4700/6804 conformations.
+  B2=LYS: evaluated 4800/6804 conformations.
+  B2=LYS: evaluated 4900/6804 conformations.
+  B2=LYS: evaluated 5000/6804 conformations.
+  B2=LYS: evaluated 5100/6804 conformations.
+  B2=LYS: evaluated 5200/6804 conformations.
+  B2=LYS: evaluated 5300/6804 conformations.
+  B2=LYS: evaluated 5400/6804 conformations.
+  B2=LYS: evaluated 5500/6804 conformations.
+  B2=LYS: evaluated 5600/6804 conformations.
+  B2=LYS: evaluated 5700/6804 conformations.
+  B2=LYS: evaluated 5800/6804 conformations.
+  B2=LYS: evaluated 5900/6804 conformations.
+  B2=LYS: evaluated 6000/6804 conformations.
+  B2=LYS: evaluated 6100/6804 conformations.
+  B2=LYS: evaluated 6200/6804 conformations.
+  B2=LYS: evaluated 6300/6804 conformations.
+  B2=LYS: evaluated 6400/6804 conformations.
+  B2=LYS: evaluated 6500/6804 conformations.
+  B2=LYS: evaluated 6600/6804 conformations.
+  B2=LYS: evaluated 6700/6804 conformations.
+  B2=LYS: evaluated 6800/6804 conformations.
+Wrote 10 structures for B2=LYS to LYS.pdb.
+Enumerating 3276 complex conformations for B2=MET...
+  B2=MET: evaluated 100/3276 conformations.
+  B2=MET: evaluated 200/3276 conformations.
+  B2=MET: evaluated 300/3276 conformations.
+  B2=MET: evaluated 400/3276 conformations.
+  B2=MET: evaluated 500/3276 conformations.
+  B2=MET: evaluated 600/3276 conformations.
+  B2=MET: evaluated 700/3276 conformations.
+  B2=MET: evaluated 800/3276 conformations.
+  B2=MET: evaluated 900/3276 conformations.
+  B2=MET: evaluated 1000/3276 conformations.
+  B2=MET: evaluated 1100/3276 conformations.
+  B2=MET: evaluated 1200/3276 conformations.
+  B2=MET: evaluated 1300/3276 conformations.
+  B2=MET: evaluated 1400/3276 conformations.
+  B2=MET: evaluated 1500/3276 conformations.
+  B2=MET: evaluated 1600/3276 conformations.
+  B2=MET: evaluated 1700/3276 conformations.
+  B2=MET: evaluated 1800/3276 conformations.
+  B2=MET: evaluated 1900/3276 conformations.
+  B2=MET: evaluated 2000/3276 conformations.
+  B2=MET: evaluated 2100/3276 conformations.
+  B2=MET: evaluated 2200/3276 conformations.
+  B2=MET: evaluated 2300/3276 conformations.
+  B2=MET: evaluated 2400/3276 conformations.
+  B2=MET: evaluated 2500/3276 conformations.
+  B2=MET: evaluated 2600/3276 conformations.
+  B2=MET: evaluated 2700/3276 conformations.
+  B2=MET: evaluated 2800/3276 conformations.
+  B2=MET: evaluated 2900/3276 conformations.
+  B2=MET: evaluated 3000/3276 conformations.
+  B2=MET: evaluated 3100/3276 conformations.
+  B2=MET: evaluated 3200/3276 conformations.
+Wrote 10 structures for B2=MET to MET.pdb.
+Enumerating 1008 complex conformations for B2=PHE...
+  B2=PHE: evaluated 100/1008 conformations.
+  B2=PHE: evaluated 200/1008 conformations.
+  B2=PHE: evaluated 300/1008 conformations.
+  B2=PHE: evaluated 400/1008 conformations.
+  B2=PHE: evaluated 500/1008 conformations.
+  B2=PHE: evaluated 600/1008 conformations.
+  B2=PHE: evaluated 700/1008 conformations.
+  B2=PHE: evaluated 800/1008 conformations.
+  B2=PHE: evaluated 900/1008 conformations.
+  B2=PHE: evaluated 1000/1008 conformations.
+Wrote 10 structures for B2=PHE to PHE.pdb.
+Enumerating 504 complex conformations for B2=PRO...
+  B2=PRO: evaluated 100/504 conformations.
+  B2=PRO: evaluated 200/504 conformations.
+  B2=PRO: evaluated 300/504 conformations.
+  B2=PRO: evaluated 400/504 conformations.
+  B2=PRO: evaluated 500/504 conformations.
+Wrote 10 structures for B2=PRO to PRO.pdb.
+Enumerating 4536 complex conformations for B2=SER...
+  B2=SER: evaluated 100/4536 conformations.
+  B2=SER: evaluated 200/4536 conformations.
+  B2=SER: evaluated 300/4536 conformations.
+  B2=SER: evaluated 400/4536 conformations.
+  B2=SER: evaluated 500/4536 conformations.
+  B2=SER: evaluated 600/4536 conformations.
+  B2=SER: evaluated 700/4536 conformations.
+  B2=SER: evaluated 800/4536 conformations.
+  B2=SER: evaluated 900/4536 conformations.
+  B2=SER: evaluated 1000/4536 conformations.
+  B2=SER: evaluated 1100/4536 conformations.
+  B2=SER: evaluated 1200/4536 conformations.
+  B2=SER: evaluated 1300/4536 conformations.
+  B2=SER: evaluated 1400/4536 conformations.
+  B2=SER: evaluated 1500/4536 conformations.
+  B2=SER: evaluated 1600/4536 conformations.
+  B2=SER: evaluated 1700/4536 conformations.
+  B2=SER: evaluated 1800/4536 conformations.
+  B2=SER: evaluated 1900/4536 conformations.
+  B2=SER: evaluated 2000/4536 conformations.
+  B2=SER: evaluated 2100/4536 conformations.
+  B2=SER: evaluated 2200/4536 conformations.
+  B2=SER: evaluated 2300/4536 conformations.
+  B2=SER: evaluated 2400/4536 conformations.
+  B2=SER: evaluated 2500/4536 conformations.
+  B2=SER: evaluated 2600/4536 conformations.
+  B2=SER: evaluated 2700/4536 conformations.
+  B2=SER: evaluated 2800/4536 conformations.
+  B2=SER: evaluated 2900/4536 conformations.
+  B2=SER: evaluated 3000/4536 conformations.
+  B2=SER: evaluated 3100/4536 conformations.
+  B2=SER: evaluated 3200/4536 conformations.
+  B2=SER: evaluated 3300/4536 conformations.
+  B2=SER: evaluated 3400/4536 conformations.
+  B2=SER: evaluated 3500/4536 conformations.
+  B2=SER: evaluated 3600/4536 conformations.
+  B2=SER: evaluated 3700/4536 conformations.
+  B2=SER: evaluated 3800/4536 conformations.
+  B2=SER: evaluated 3900/4536 conformations.
+  B2=SER: evaluated 4000/4536 conformations.
+  B2=SER: evaluated 4100/4536 conformations.
+  B2=SER: evaluated 4200/4536 conformations.
+  B2=SER: evaluated 4300/4536 conformations.
+  B2=SER: evaluated 4400/4536 conformations.
+  B2=SER: evaluated 4500/4536 conformations.
+Wrote 10 structures for B2=SER to SER.pdb.
+Enumerating 4536 complex conformations for B2=THR...
+  B2=THR: evaluated 100/4536 conformations.
+  B2=THR: evaluated 200/4536 conformations.
+  B2=THR: evaluated 300/4536 conformations.
+  B2=THR: evaluated 400/4536 conformations.
+  B2=THR: evaluated 500/4536 conformations.
+  B2=THR: evaluated 600/4536 conformations.
+  B2=THR: evaluated 700/4536 conformations.
+  B2=THR: evaluated 800/4536 conformations.
+  B2=THR: evaluated 900/4536 conformations.
+  B2=THR: evaluated 1000/4536 conformations.
+  B2=THR: evaluated 1100/4536 conformations.
+  B2=THR: evaluated 1200/4536 conformations.
+  B2=THR: evaluated 1300/4536 conformations.
+  B2=THR: evaluated 1400/4536 conformations.
+  B2=THR: evaluated 1500/4536 conformations.
+  B2=THR: evaluated 1600/4536 conformations.
+  B2=THR: evaluated 1700/4536 conformations.
+  B2=THR: evaluated 1800/4536 conformations.
+  B2=THR: evaluated 1900/4536 conformations.
+  B2=THR: evaluated 2000/4536 conformations.
+  B2=THR: evaluated 2100/4536 conformations.
+  B2=THR: evaluated 2200/4536 conformations.
+  B2=THR: evaluated 2300/4536 conformations.
+  B2=THR: evaluated 2400/4536 conformations.
+  B2=THR: evaluated 2500/4536 conformations.
+  B2=THR: evaluated 2600/4536 conformations.
+  B2=THR: evaluated 2700/4536 conformations.
+  B2=THR: evaluated 2800/4536 conformations.
+  B2=THR: evaluated 2900/4536 conformations.
+  B2=THR: evaluated 3000/4536 conformations.
+  B2=THR: evaluated 3100/4536 conformations.
+  B2=THR: evaluated 3200/4536 conformations.
+  B2=THR: evaluated 3300/4536 conformations.
+  B2=THR: evaluated 3400/4536 conformations.
+  B2=THR: evaluated 3500/4536 conformations.
+  B2=THR: evaluated 3600/4536 conformations.
+  B2=THR: evaluated 3700/4536 conformations.
+  B2=THR: evaluated 3800/4536 conformations.
+  B2=THR: evaluated 3900/4536 conformations.
+  B2=THR: evaluated 4000/4536 conformations.
+  B2=THR: evaluated 4100/4536 conformations.
+  B2=THR: evaluated 4200/4536 conformations.
+  B2=THR: evaluated 4300/4536 conformations.
+  B2=THR: evaluated 4400/4536 conformations.
+  B2=THR: evaluated 4500/4536 conformations.
+Wrote 10 structures for B2=THR to THR.pdb.
+Enumerating 1764 complex conformations for B2=TRP...
+  B2=TRP: evaluated 100/1764 conformations.
+  B2=TRP: evaluated 200/1764 conformations.
+  B2=TRP: evaluated 300/1764 conformations.
+  B2=TRP: evaluated 400/1764 conformations.
+  B2=TRP: evaluated 500/1764 conformations.
+  B2=TRP: evaluated 600/1764 conformations.
+  B2=TRP: evaluated 700/1764 conformations.
+  B2=TRP: evaluated 800/1764 conformations.
+  B2=TRP: evaluated 900/1764 conformations.
+  B2=TRP: evaluated 1000/1764 conformations.
+  B2=TRP: evaluated 1100/1764 conformations.
+  B2=TRP: evaluated 1200/1764 conformations.
+  B2=TRP: evaluated 1300/1764 conformations.
+  B2=TRP: evaluated 1400/1764 conformations.
+  B2=TRP: evaluated 1500/1764 conformations.
+  B2=TRP: evaluated 1600/1764 conformations.
+  B2=TRP: evaluated 1700/1764 conformations.
+Wrote 10 structures for B2=TRP to TRP.pdb.
+Enumerating 2016 complex conformations for B2=TYR...
+  B2=TYR: evaluated 100/2016 conformations.
+  B2=TYR: evaluated 200/2016 conformations.
+  B2=TYR: evaluated 300/2016 conformations.
+  B2=TYR: evaluated 400/2016 conformations.
+  B2=TYR: evaluated 500/2016 conformations.
+  B2=TYR: evaluated 600/2016 conformations.
+  B2=TYR: evaluated 700/2016 conformations.
+  B2=TYR: evaluated 800/2016 conformations.
+  B2=TYR: evaluated 900/2016 conformations.
+  B2=TYR: evaluated 1000/2016 conformations.
+  B2=TYR: evaluated 1100/2016 conformations.
+  B2=TYR: evaluated 1200/2016 conformations.
+  B2=TYR: evaluated 1300/2016 conformations.
+  B2=TYR: evaluated 1400/2016 conformations.
+  B2=TYR: evaluated 1500/2016 conformations.
+  B2=TYR: evaluated 1600/2016 conformations.
+  B2=TYR: evaluated 1700/2016 conformations.
+  B2=TYR: evaluated 1800/2016 conformations.
+  B2=TYR: evaluated 1900/2016 conformations.
+  B2=TYR: evaluated 2000/2016 conformations.
+Wrote 10 structures for B2=TYR to TYR.pdb.
+All requested sequence identities have estimated scores within the requested partition-function epsilon.

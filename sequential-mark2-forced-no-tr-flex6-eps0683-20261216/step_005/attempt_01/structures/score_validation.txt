@@ -1,0 +1,4 @@
+MARK* score validation failed:
+B5=PRO: no estimated K* score
+B5=PRO ligand: effective epsilon nan exceeds requested 0.683 or is non-finite
+B5=PRO complex: effective epsilon nan exceeds requested 0.683 or is non-finite

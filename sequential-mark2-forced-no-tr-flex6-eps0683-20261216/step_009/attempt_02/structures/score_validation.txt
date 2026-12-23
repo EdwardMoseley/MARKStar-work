@@ -1,0 +1,5 @@
+MARK* score validation failed:
+B9=LEU ligand: effective epsilon 0.944739 exceeds requested 0.683 or is non-finite
+B9=TYR: no estimated K* score
+B9=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B9=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite

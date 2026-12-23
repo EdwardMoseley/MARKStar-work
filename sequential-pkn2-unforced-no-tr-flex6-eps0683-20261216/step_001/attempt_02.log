@@ -568,3 +568,37 @@ Wrote 10 structures for B1=LEU to LEU.pdb.
 Enumerating 243 complex conformations for B1=LYS...
   B1=LYS: evaluated 100/243 conformations.
   B1=LYS: evaluated 200/243 conformations.
+Wrote 10 structures for B1=LYS to LYS.pdb.
+Enumerating 117 complex conformations for B1=MET...
+  B1=MET: evaluated 100/117 conformations.
+Wrote 10 structures for B1=MET to MET.pdb.
+Enumerating 36 complex conformations for B1=PHE...
+Wrote 10 structures for B1=PHE to PHE.pdb.
+Enumerating 162 complex conformations for B1=SER...
+  B1=SER: evaluated 100/162 conformations.
+Wrote 10 structures for B1=SER to SER.pdb.
+Enumerating 162 complex conformations for B1=THR...
+  B1=THR: evaluated 100/162 conformations.
+Wrote 10 structures for B1=THR to THR.pdb.
+Enumerating 63 complex conformations for B1=TRP...
+Wrote 10 structures for B1=TRP to TRP.pdb.
+Enumerating 72 complex conformations for B1=TYR...
+Wrote 10 structures for B1=TYR to TYR.pdb.
+Enumerating 27 complex conformations for B1=VAL...
+Wrote 10 structures for B1=VAL to VAL.pdb.
+Traceback (most recent call last):
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 537, in <module>
+    main()
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 527, in main
+    run_osprey(args, residues, target, neighbors, manifest)
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 489, in run_osprey
+    raise RuntimeError("Incomplete or insufficiently precise results:\n  " + "\n  ".join(problems))
+RuntimeError: Incomplete or insufficiently precise results:
+  B1=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B1=GLU complex: effective epsilon 0.994896 exceeds requested 0.683 or is non-finite
+  B1=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B1=LEU: no estimated K* score
+  B1=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B1=TRP: no estimated K* score
+  B1=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B1=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite

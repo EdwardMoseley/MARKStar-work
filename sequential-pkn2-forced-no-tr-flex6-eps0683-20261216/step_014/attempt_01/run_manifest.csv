@@ -1,0 +1,70 @@
+schema_version,started_utc,updated_utc,status,phase,error,input_pdb,input_sha256,output_directory,python_version,forcefield,requested_neighbors,selected_neighbors,radius_angstrom,distance_metric,translation_rotation_enabled,translation_rotation_max_rotation_degrees,translation_rotation_max_translation_angstrom,cpus,heap_mib,epsilon,top_k,exclude_proline,requested_amino_acids,stability_filter,max_simultaneous_mutations,score_problems,exported_identities,unmatched_policy,unmatched_residues,role,residue_id,chain,residue_number,input_residue_name,osprey_wild_type,ca_x_angstrom,ca_y_angstrom,ca_z_angstrom,distance_to_target_ca_angstrom,flexibility,allowed_identities,configuration
+1,2026-12-19T12:09:39.756147+00:00,2026-12-19T13:10:15.737246+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite
+  B14=ARG: no estimated K* score
+  B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite
+  B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN: no estimated K* score
+  B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite
+  B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite
+  B14=ILE: no estimated K* score
+  B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite
+  B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU: no estimated K* score
+  B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B14=LYS: no estimated K* score
+  B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite
+  B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite
+  B14=PHE: no estimated K* score
+  B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-forced-no-tr-flex6-eps0683-20261216/step_013/next_input.pdb,185ff1554c22dc67be2161dbee328402695a707f462e9e37549f1cb8347633bf,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-forced-no-tr-flex6-eps0683-20261216/step_014/attempt_01,3.11.15,AMBER,5,2,4.0,CA-to-CA,False,,,4,4096,0.683,10,False,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""PRO"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite"", ""B14=ARG: no estimated K* score"", ""B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite"", ""B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=GLN: no estimated K* score"", ""B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite"", ""B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite"", ""B14=ILE: no estimated K* score"", ""B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite"", ""B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=LEU: no estimated K* score"", ""B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B14=LYS: no estimated K* score"", ""B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite"", ""B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite"", ""B14=PHE: no estimated K* score"", ""B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite""]","[""PRO"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",remove_and_log,[],mutation_target,B14,B,14,PRO,PRO,-17.611,-6.463,-12.387,0.0,continuous,requested_amino_acids,configured
+1,2026-12-19T12:09:39.756147+00:00,2026-12-19T13:10:15.737246+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite
+  B14=ARG: no estimated K* score
+  B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite
+  B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN: no estimated K* score
+  B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite
+  B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite
+  B14=ILE: no estimated K* score
+  B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite
+  B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU: no estimated K* score
+  B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B14=LYS: no estimated K* score
+  B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite
+  B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite
+  B14=PHE: no estimated K* score
+  B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-forced-no-tr-flex6-eps0683-20261216/step_013/next_input.pdb,185ff1554c22dc67be2161dbee328402695a707f462e9e37549f1cb8347633bf,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-forced-no-tr-flex6-eps0683-20261216/step_014/attempt_01,3.11.15,AMBER,5,2,4.0,CA-to-CA,False,,,4,4096,0.683,10,False,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""PRO"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite"", ""B14=ARG: no estimated K* score"", ""B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite"", ""B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=GLN: no estimated K* score"", ""B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite"", ""B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite"", ""B14=ILE: no estimated K* score"", ""B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite"", ""B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=LEU: no estimated K* score"", ""B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B14=LYS: no estimated K* score"", ""B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite"", ""B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite"", ""B14=PHE: no estimated K* score"", ""B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite""]","[""PRO"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",remove_and_log,[],neighbor,B15,B,15,SER,SER,-20.722,-7.322,-14.375,3.790560116922036,continuous,wild_type_only,configured
+1,2026-12-19T12:09:39.756147+00:00,2026-12-19T13:10:15.737246+00:00,failed,exporting_structures,"RuntimeError: Incomplete or insufficiently precise results:
+  B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite
+  B14=ARG: no estimated K* score
+  B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite
+  B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN: no estimated K* score
+  B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite
+  B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite
+  B14=ILE: no estimated K* score
+  B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite
+  B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU: no estimated K* score
+  B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+  B14=LYS: no estimated K* score
+  B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite
+  B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite
+  B14=PHE: no estimated K* score
+  B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite",/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-forced-no-tr-flex6-eps0683-20261216/step_013/next_input.pdb,185ff1554c22dc67be2161dbee328402695a707f462e9e37549f1cb8347633bf,/home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-forced-no-tr-flex6-eps0683-20261216/step_014/attempt_01,3.11.15,AMBER,5,2,4.0,CA-to-CA,False,,,4,4096,0.683,10,False,"[""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""PRO"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",disabled,1,"[""B14=ALA ligand: effective epsilon 0.906377 exceeds requested 0.683 or is non-finite"", ""B14=ARG: no estimated K* score"", ""B14=ARG ligand: effective epsilon 0.969371 exceeds requested 0.683 or is non-finite"", ""B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=GLN: no estimated K* score"", ""B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=HIS ligand: effective epsilon 0.996973 exceeds requested 0.683 or is non-finite"", ""B14=HIS complex: effective epsilon 0.813614 exceeds requested 0.683 or is non-finite"", ""B14=ILE: no estimated K* score"", ""B14=ILE ligand: effective epsilon 0.999981 exceeds requested 0.683 or is non-finite"", ""B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=LEU: no estimated K* score"", ""B14=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite"", ""B14=LYS: no estimated K* score"", ""B14=LYS ligand: effective epsilon 0.996513 exceeds requested 0.683 or is non-finite"", ""B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=MET complex: effective epsilon 0.999959 exceeds requested 0.683 or is non-finite"", ""B14=PHE: no estimated K* score"", ""B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite"", ""B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite""]","[""PRO"", ""ALA"", ""ARG"", ""ASN"", ""ASP"", ""CYS"", ""GLN"", ""GLU"", ""GLY"", ""HIS"", ""ILE"", ""LEU"", ""LYS"", ""MET"", ""PHE"", ""SER"", ""THR"", ""TRP"", ""TYR"", ""VAL""]",remove_and_log,[],neighbor,B13,B,13,HIS,HIP,-17.725,-3.681,-9.786,3.8102127237202916,continuous,wild_type_only,configured

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 537, in <module>
+    main()
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 507, in main
+    raise ValueError("Cannot exclude PRO when the wild-type target is PRO.")
+ValueError: Cannot exclude PRO when the wild-type target is PRO.

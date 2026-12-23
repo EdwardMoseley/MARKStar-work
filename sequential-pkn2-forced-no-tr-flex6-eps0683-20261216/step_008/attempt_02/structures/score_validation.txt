@@ -1,0 +1,25 @@
+MARK* score validation failed:
+B8=ARG: no estimated K* score
+B8=ARG complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=ASN: no estimated K* score
+B8=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=ASP: no estimated K* score
+B8=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B8=HIS: no estimated K* score
+B8=HIS complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=ILE: no estimated K* score
+B8=ILE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=LEU: no estimated K* score
+B8=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=LYS: no estimated K* score
+B8=LYS complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=MET: no estimated K* score
+B8=MET complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=PHE: no estimated K* score
+B8=PHE complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=TRP: no estimated K* score
+B8=TRP complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=TYR: no estimated K* score
+B8=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B8=VAL: no estimated K* score
+B8=VAL complex: effective epsilon nan exceeds requested 0.683 or is non-finite

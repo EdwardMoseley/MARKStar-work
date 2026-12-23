@@ -1,0 +1,1669 @@
+Input: /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-unforced-no-tr-flex6-eps0683-20261216/step_013/next_input.pdb
+Mutation target: PRO B14; CA (8.028, -20.076, 4.935)
+Selected 2 of 5 requested neighbors within 4 Å:
+  SER B15: 3.787 Å
+  ARG B13: 3.806 Å
+WARNING: fewer neighbors than requested are within the radius; using all available.
+WARNING: Using incubator modules: jdk.incubator.foreign
+OSPREY 3.3-dev, Python 3.11.15, Java 17.0.18, Linux-7.0.0-43-generic-x86_64-with-glibc2.43
+Using up to 4096 MiB heap memory: 128 MiB for garbage, 3968 MiB for storage
+read PDB file from file: /home/users/etm33/src/OSPREY3/MARKStar-work/sequential-pkn2-unforced-no-tr-flex6-eps0683-20261216/step_013/next_input.pdb
+Calculating reference energies for 0 residue confs...
+Calculating energy matrix with 0 entries
+Calculating energy matrix with 0 entries
+Calculating reference energies for 243 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 187.7 ms
+Calculating energy matrix with 11114 entries
+Progress:  100.0%   ETA: 361.0 ms
+Finished in 3.8 s
+Calculating energy matrix with 11114 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 234.2 ms
+Calculating reference energies for 243 residue confs...
+Progress:  100.0%   ETA: 0 ns
+Finished in 126.7 ms
+Calculating energy matrix with 11114 entries
+Progress:   51.6%   ETA: 5.0 s
+Progress:  100.0%   ETA: 91.0 ms
+Finished in 9.1 s
+Calculating energy matrix with 11114 entries
+Progress:  100.0%   ETA: 0 ns
+Finished in 2.0 s
+computing K* scores for 20 sequences to epsilon = 0.683 ...
+Running until leaf is found...
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:47780, partial minimizations:    0, time:19.56 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 76.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9989401793, spread of [3.834920e+02, 3.618462e+05]
+Z Comparison: 3.614627e+05, 7.190392e-04
+Processing 52 internal nodes...
+Loop complete. Bounds are now [6.994144e+03,7.023528e+04]
+Current overall error bound: 0.9004183667, spread of [6.994144e+03, 7.023528e+04]
+Z Comparison: 6.205212e+04, 1.337566e+02
+Processing 646 internal nodes...
+Loop complete. Bounds are now [1.152037e+04,5.069313e+04]
+Current overall error bound: 0.7727428788, spread of [1.152037e+04, 5.069313e+04]
+Z Comparison: 0.000000e+00, 1.201285e+03
+Processing 1 leaf nodes...
+[2     188   17   ]conf:   1, score:   -4.262187, lower:   -4.262187, corrected:   -3.164249 energy:   -3.164249, bounds:[1.152037e+04, 5.069313e+04], delta:    0.772743, time: 354.43 ms
+Processed 1 leaves in 0.178036384 seconds.
+Loop complete. Bounds are now [1.160726e+04,4.957872e+04]
+Current overall error bound: 0.7658822790, spread of [1.160726e+04, 4.957872e+04]
+Z Comparison: 0.000000e+00, 1.965317e+03
+Processing 2 leaf nodes...
+[2     188   14   ]conf:   2, score:   -4.216827, lower:   -4.216827, corrected:   -4.216827 energy:   -3.061052, bounds:[1.160726e+04, 4.957872e+04], delta:    0.765882, time: 377.23 ms
+[2     132   17   ]conf:   3, score:   -4.039103, lower:   -4.039103, corrected:   -2.945465 energy:   -2.945465, bounds:[1.160726e+04, 4.957872e+04], delta:    0.765882, time: 421.35 ms
+Processed 2 leaves in 0.066113491 seconds.
+Loop complete. Bounds are now [1.175838e+04,4.776453e+04]
+Current overall error bound: 0.7538261594, spread of [1.175838e+04, 4.776453e+04]
+Z Comparison: 0.000000e+00, 2.001456e+03
+Processing 3 leaf nodes...
+[2     132   14   ]conf:   4, score:   -3.994638, lower:   -3.994638, corrected:   -3.994638 energy:   -2.845595, bounds:[1.175838e+04, 4.776453e+04], delta:    0.753826, time: 469.68 ms
+[5     188   17   ]conf:   5, score:   -3.871788, lower:   -3.871788, corrected:   -3.344784 energy:   -3.344784, bounds:[1.175838e+04, 4.776453e+04], delta:    0.753826, time: 510.41 ms
+[2     188   12   ]conf:   6, score:   -3.875159, lower:   -3.875159, corrected:   -3.875159 energy:   -2.828992, bounds:[1.175838e+04, 4.776453e+04], delta:    0.753826, time: 510.96 ms
+Processed 3 leaves in 0.088565869 seconds.
+Loop complete. Bounds are now [1.206577e+04,4.607047e+04]
+Current overall error bound: 0.7381017675, spread of [1.206577e+04, 4.607047e+04]
+Z Comparison: 0.000000e+00, 1.976427e+03
+Processing 4 leaf nodes...
+[6     188   17   ]conf:   7, score:   -3.788879, lower:   -3.788879, corrected:   -2.976741 energy:   -2.976741, bounds:[1.206577e+04, 4.607047e+04], delta:    0.738102, time: 585.32 ms
+[5     188   14   ]conf:   8, score:   -3.748620, lower:   -3.748620, corrected:   -3.748620 energy:   -3.214175, bounds:[1.206577e+04, 4.607047e+04], delta:    0.738102, time: 604.54 ms
+[2     133   17   ]conf:   9, score:   -3.742787, lower:   -3.742787, corrected:   -2.646841 energy:   -2.646841, bounds:[1.206577e+04, 4.607047e+04], delta:    0.738102, time: 608.24 ms
+[2     133   14   ]conf:  10, score:   -3.697855, lower:   -3.697855, corrected:   -2.544580 energy:   -2.544580, bounds:[1.206577e+04, 4.607047e+04], delta:    0.738102, time: 622.08 ms
+Processed 4 leaves in 0.110230354 seconds.
+Loop complete. Bounds are now [1.236678e+04,4.439505e+04]
+Current overall error bound: 0.7214377974, spread of [1.236678e+04, 4.439505e+04]
+Z Comparison: 0.000000e+00, 1.690195e+03
+Processing 4 leaf nodes...
+[2     132   12   ]conf:  11, score:   -3.650333, lower:   -3.650333, corrected:   -3.650333 energy:   -2.610106, bounds:[1.236678e+04, 4.439505e+04], delta:    0.721438, time: 669.35 ms
+[5     188   12   ]conf:  12, score:   -3.603268, lower:   -3.603268, corrected:   -3.603268 energy:   -3.045922, bounds:[1.236678e+04, 4.439505e+04], delta:    0.721438, time: 679.51 ms
+[6     188   14   ]conf:  13, score:   -3.724324, lower:   -3.724324, corrected:   -3.724324 energy:   -2.871172, bounds:[1.236678e+04, 4.439505e+04], delta:    0.721438, time: 679.88 ms
+[5     132   17   ]conf:  14, score:   -3.658097, lower:   -3.658097, corrected:   -3.156003 energy:   -3.156003, bounds:[1.236678e+04, 4.439505e+04], delta:    0.721438, time: 680.59 ms
+Processed 4 leaves in 0.057370241 seconds.
+Loop complete. Bounds are now [1.272244e+04,4.306051e+04]
+Current overall error bound: 0.7045450919, spread of [1.272244e+04, 4.306051e+04]
+Z Comparison: 0.000000e+00, 1.362278e+03
+Processing 4 leaf nodes...
+[6     132   17   ]conf:  15, score:   -3.589924, lower:   -3.589924, corrected:   -2.769384 energy:   -2.769384, bounds:[1.272244e+04, 4.306051e+04], delta:    0.704545, time: 734.71 ms
+[5     132   14   ]conf:  16, score:   -3.535826, lower:   -3.535826, corrected:   -3.535826 energy:   -3.025870, bounds:[1.272244e+04, 4.306051e+04], delta:    0.704545, time: 736.20 ms
+[32    188   17   ]conf:  17, score:   -3.467239, lower:   -3.467239, corrected:   -3.119397 energy:   -3.119397, bounds:[1.272244e+04, 4.306051e+04], delta:    0.704545, time: 736.60 ms
+[6     132   14   ]conf:  18, score:   -3.526263, lower:   -3.526263, corrected:   -2.665129 energy:   -2.665129, bounds:[1.272244e+04, 4.306051e+04], delta:    0.704545, time: 749.71 ms
+Processed 4 leaves in 0.068543986 seconds.
+Loop complete. Bounds are now [1.309554e+04,4.207134e+04]
+Current overall error bound: 0.6887300409, spread of [1.309554e+04, 4.207134e+04]
+Z Comparison: 0.000000e+00, 1.033210e+03
+Processing 4 leaf nodes...
+[2     133   12   ]conf:  19, score:   -3.354342, lower:   -3.354342, corrected:   -3.354342 energy:   -2.309818, bounds:[1.309554e+04, 4.207134e+04], delta:    0.688730, time: 782.14 ms
+[5     132   12   ]conf:  20, score:   -3.387836, lower:   -3.387836, corrected:   -3.387836 energy:   -2.854850, bounds:[1.309554e+04, 4.207134e+04], delta:    0.688730, time: 782.56 ms
+[32    188   14   ]conf:  21, score:   -3.313011, lower:   -3.313011, corrected:   -3.313011 energy:   -2.960570, bounds:[1.309554e+04, 4.207134e+04], delta:    0.688730, time: 782.87 ms
+[21    188   17   ]conf:  22, score:   -3.634664, lower:   -3.634664, corrected:   -3.523016 energy:   -3.523016, bounds:[1.309554e+04, 4.207134e+04], delta:    0.688730, time: 783.12 ms
+Processed 4 leaves in 0.032514701 seconds.
+Loop complete. Bounds are now [1.351417e+04,4.145675e+04]
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:445834, partial minimizations:    0, time:1.95 ms, delta:1.00000000000 heapMem:1.2% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+Current overall error bound: 0.9935553530, spread of [9.704804e+07, 1.505871e+10]
+Z Comparison: 1.496166e+10, 4.053243e+01
+Processing 52 internal nodes...
+Loop complete. Bounds are now [3.531722e+08,3.461348e+09]
+Current overall error bound: 0.8979668520, spread of [3.531722e+08, 3.461348e+09]
+Z Comparison: 2.557143e+09, 8.449348e+07
+Processing 646 internal nodes...
+Loop complete. Bounds are now [5.133854e+08,2.207040e+09]
+Current overall error bound: 0.7673873213, spread of [5.133854e+08, 2.207040e+09]
+Z Comparison: 0.000000e+00, 8.449348e+07
+Processing 1 leaf nodes...
+[34    188   17   ]conf:   1, score:  -11.090497, lower:  -11.090497, corrected:  -10.945650 energy:  -10.945650, bounds:[5.133854e+08, 2.207040e+09], delta:    0.767387, time: 349.74 ms
+Processed 1 leaves in 0.294067449 seconds.
+Loop complete. Bounds are now [5.692038e+08,2.178364e+09]
+Current overall error bound: 0.7387013197, spread of [5.692038e+08, 2.178364e+09]
+Z Comparison: 0.000000e+00, 1.405406e+08
+Processing 2 leaf nodes...
+[34    188   12   ]conf:   2, score:  -10.888223, lower:  -10.888223, corrected:  -10.888223 energy:  -10.713773, bounds:[5.692038e+08, 2.178364e+09], delta:    0.738701, time: 429.37 ms
+[34    188   14   ]conf:   3, score:  -10.966592, lower:  -10.966592, corrected:  -10.966592 energy:  -10.804630, bounds:[5.692038e+08, 2.178364e+09], delta:    0.738701, time: 480.78 ms
+Processed 2 leaves in 0.130643027 seconds.
+Loop complete. Bounds are now [6.601070e+08,2.128727e+09]
+Current overall error bound: 0.6899052970, spread of [6.601070e+08, 2.128727e+09]
+Z Comparison: 0.000000e+00, 1.317649e+08
+Processing 3 leaf nodes...
+[27    188   17   ]conf:   4, score:  -10.614275, lower:  -10.614275, corrected:  -10.565248 energy:  -10.565248, bounds:[6.601070e+08, 2.128727e+09], delta:    0.689905, time: 830.25 ms
+[27    188   14   ]conf:   5, score:  -10.494594, lower:  -10.494594, corrected:  -10.425659 energy:  -10.425659, bounds:[6.601070e+08, 2.128727e+09], delta:    0.689905, time: 917.97 ms
+[27    188   12   ]conf:   6, score:  -10.414842, lower:  -10.414842, corrected:  -10.330914 energy:  -10.330914, bounds:[6.601070e+08, 2.128727e+09], delta:    0.689905, time: 952.06 ms
+Processed 3 leaves in 0.470790257 seconds.
+Loop complete. Bounds are now [7.762635e+08,2.113119e+09]
+sequence    1/  20   B14=pro   K*(log10): 4.759220  in [4.272414 , 5.194135] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [4.130789 , 4.617595] (log10)                   , numConfs:   22, delta: 0.674   complex: [8.890009 , 9.324924] (log10)                   , numConfs:    6, delta: 0.633
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:    0, partial minimizations:    0, time:1.26 ms, delta:1.00000000000 heapMem:1.2% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:    0, partial minimizations:    0, time:1.09 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    2/  20   B14=ALA   K*(log10): 1.937635  in [-4.806280,10.354835] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-19.95753,-13.21362] (log10)                   , numConfs:    0, delta: 1.000   complex: [-18.01990,-9.602704] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        53, queued:         0, scored/sec:    0, partial minimizations:    0, time:2.66 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        53, queued:         0, scored/sec:    0, partial minimizations:    0, time:2.18 ms, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    3/  20   B14=ARG   K*(log10): none      in [-Infinity,19.163315] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-25.62794,-13.81777] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-6.464634] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:568.90 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:589.37 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    4/  20   B14=ASN   K*(log10): none      in [-Infinity,24.958215] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-32.81466,-12.13561] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-7.856453] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        24, queued:         0, scored/sec:    0, partial minimizations:    0, time:485.54 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        24, queued:         0, scored/sec:    0, partial minimizations:    0, time:464.33 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    5/  20   B14=ASP   K*(log10): none      in [-Infinity,17.002202] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-22.56307,-7.326574] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-5.560873] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        22, queued:         0, scored/sec:    0, partial minimizations:    0, time:601.09 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:    0, partial minimizations:    0, time:708.27 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    6/  20   B14=CYS   K*(log10): 6.506827  in [-5.899718,15.795618] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-24.26949,-11.86294] (log10)                   , numConfs:    0, delta: 1.000   complex: [-17.76266,-8.473872] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        28, queued:         0, scored/sec:    0, partial minimizations:    0, time:547.67 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        28, queued:         0, scored/sec:    0, partial minimizations:    0, time:675.83 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    7/  20   B14=GLN   K*(log10): none      in [-Infinity,15.835880] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-24.48467,-12.08612] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-8.648798] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:619.99 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:571.87 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    8/  20   B14=GLU   K*(log10): none      in [-Infinity,14.959308] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-22.59928,-8.977057] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-7.639975] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:    0, partial minimizations:    0, time:855.22 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:    0, partial minimizations:    0, time:754.88 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence    9/  20   B14=GLY   K*(log10): 1.722348  in [-5.063211,10.119463] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-24.46848,-17.68292] (log10)                   , numConfs:    0, delta: 1.000   complex: [-22.74613,-14.34902] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        43, queued:         0, scored/sec:    0, partial minimizations:    0, time:534.51 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        43, queued:         0, scored/sec:    0, partial minimizations:    0, time:495.06 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   10/  20   B14=HIS   K*(log10): none      in [-Infinity,16.881870] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-26.52226,-14.74541] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-9.640393] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:496.88 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:432.12 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 78.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   11/  20   B14=ILE   K*(log10): none      in [-Infinity,20.910455] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-31.99005,-15.68844] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-11.07960] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        24, queued:         0, scored/sec:    0, partial minimizations:    0, time:542.69 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        24, queued:         0, scored/sec:    0, partial minimizations:    0, time:465.45 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   12/  20   B14=LEU   K*(log10): none      in [-Infinity,21.849859] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-29.05790,-12.13187] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-7.208043] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        46, queued:         0, scored/sec:    0, partial minimizations:    0, time:580.11 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        46, queued:         0, scored/sec:    0, partial minimizations:    0, time:713.08 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   13/  20   B14=LYS   K*(log10): none      in [-Infinity,18.282856] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-25.77122,-13.99049] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-7.488372] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        32, queued:         0, scored/sec:    0, partial minimizations:    0, time:407.62 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        32, queued:         0, scored/sec:    0, partial minimizations:    0, time:383.32 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   14/  20   B14=MET   K*(log10): none      in [-Infinity,17.300566] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.86470,-11.62839] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-6.564139] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        23, queued:         0, scored/sec:    0, partial minimizations:    0, time:317.58 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        23, queued:         0, scored/sec:    0, partial minimizations:    0, time:358.39 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   15/  20   B14=PHE   K*(log10): none      in [-Infinity,14.666146] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.76996,-12.04394] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-9.103821] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        37, queued:         0, scored/sec:    0, partial minimizations:    0, time:523.85 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        54, queued:         0, scored/sec:    0, partial minimizations:    0, time:662.82 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   16/  20   B14=SER   K*(log10): 5.670522  in [-6.055405,15.400801] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.15948,-11.43355] (log10)                   , numConfs:    0, delta: 1.000   complex: [-17.48895,-7.758679] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        37, queued:         0, scored/sec:    0, partial minimizations:    0, time:562.89 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        37, queued:         0, scored/sec:    0, partial minimizations:    0, time:653.11 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   17/  20   B14=THR   K*(log10): 1.981977  in [-10.54795,16.822173] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.88956,-11.35962] (log10)                   , numConfs:    0, delta: 1.000   complex: [-21.90758,-7.067388] (log10)                   , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:331.94 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        26, queued:         0, scored/sec:    0, partial minimizations:    0, time:383.71 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   18/  20   B14=TRP   K*(log10): none      in [-Infinity,15.904301] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-23.15757,-11.19504] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-7.253277] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:335.43 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        27, queued:         0, scored/sec:    0, partial minimizations:    0, time:332.28 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   19/  20   B14=TYR   K*(log10): none      in [-Infinity,16.103622] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-25.42544,-11.69167] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-9.321824] (log10,Unstable)          , numConfs:    0, delta: 1.000
+Running until leaf is found...
+MARK* expanded:        22, queued:         0, scored/sec:    0, partial minimizations:    0, time:320.03 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+Running until leaf is found...
+MARK* expanded:        22, queued:         0, scored/sec:    0, partial minimizations:    0, time:315.70 us, delta:1.00000000000 heapMem:1.1% of 4.0 GiB, 80.0 MiB alloc, extMem:0 B
+Found a leaf!
+sequence   20/  20   B14=VAL   K*(log10): none      in [-Infinity,19.273938] (log10)   protein: [0.000000 , 0.000000] (log10)                   , numConfs:    0, delta: 0.000   ligand: [-27.59069,-12.71183] (log10)                   , numConfs:    0, delta: 1.000   complex: [-Infinity,-8.316761] (log10,Unstable)          , numConfs:    0, delta: 1.000
+OSPREY returned 20 scored sequences.
+WARNING: MARK* score validation failed; exported structures are not evidence of reliable binding scores:
+  B14=ALA ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ARG: no estimated K* score
+  B14=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASN: no estimated K* score
+  B14=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASP: no estimated K* score
+  B14=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=CYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN: no estimated K* score
+  B14=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLU: no estimated K* score
+  B14=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLY ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLY complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS: no estimated K* score
+  B14=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ILE: no estimated K* score
+  B14=ILE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU: no estimated K* score
+  B14=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LYS: no estimated K* score
+  B14=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET: no estimated K* score
+  B14=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=PHE: no estimated K* score
+  B14=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=SER complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=THR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=THR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP: no estimated K* score
+  B14=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR: no estimated K* score
+  B14=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL: no estimated K* score
+  B14=VAL ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+Enumerating 1995 complex conformations for B14=pro...
+  B14=pro: evaluated 100/1995 conformations.
+  B14=pro: evaluated 200/1995 conformations.
+  B14=pro: evaluated 300/1995 conformations.
+  B14=pro: evaluated 400/1995 conformations.
+  B14=pro: evaluated 500/1995 conformations.
+  B14=pro: evaluated 600/1995 conformations.
+  B14=pro: evaluated 700/1995 conformations.
+  B14=pro: evaluated 800/1995 conformations.
+  B14=pro: evaluated 900/1995 conformations.
+  B14=pro: evaluated 1000/1995 conformations.
+  B14=pro: evaluated 1100/1995 conformations.
+  B14=pro: evaluated 1200/1995 conformations.
+  B14=pro: evaluated 1300/1995 conformations.
+  B14=pro: evaluated 1400/1995 conformations.
+  B14=pro: evaluated 1500/1995 conformations.
+  B14=pro: evaluated 1600/1995 conformations.
+  B14=pro: evaluated 1700/1995 conformations.
+  B14=pro: evaluated 1800/1995 conformations.
+  B14=pro: evaluated 1900/1995 conformations.
+Wrote 10 structures for B14=pro to PRO.pdb.
+Enumerating 665 complex conformations for B14=ALA...
+  B14=ALA: evaluated 100/665 conformations.
+  B14=ALA: evaluated 200/665 conformations.
+  B14=ALA: evaluated 300/665 conformations.
+  B14=ALA: evaluated 400/665 conformations.
+  B14=ALA: evaluated 500/665 conformations.
+  B14=ALA: evaluated 600/665 conformations.
+Wrote 10 structures for B14=ALA to ALA.pdb.
+Enumerating 22610 complex conformations for B14=ARG...
+  B14=ARG: evaluated 100/22610 conformations.
+  B14=ARG: evaluated 200/22610 conformations.
+  B14=ARG: evaluated 300/22610 conformations.
+  B14=ARG: evaluated 400/22610 conformations.
+  B14=ARG: evaluated 500/22610 conformations.
+  B14=ARG: evaluated 600/22610 conformations.
+  B14=ARG: evaluated 700/22610 conformations.
+  B14=ARG: evaluated 800/22610 conformations.
+  B14=ARG: evaluated 900/22610 conformations.
+  B14=ARG: evaluated 1000/22610 conformations.
+  B14=ARG: evaluated 1100/22610 conformations.
+  B14=ARG: evaluated 1200/22610 conformations.
+  B14=ARG: evaluated 1300/22610 conformations.
+  B14=ARG: evaluated 1400/22610 conformations.
+  B14=ARG: evaluated 1500/22610 conformations.
+  B14=ARG: evaluated 1600/22610 conformations.
+  B14=ARG: evaluated 1700/22610 conformations.
+  B14=ARG: evaluated 1800/22610 conformations.
+  B14=ARG: evaluated 1900/22610 conformations.
+  B14=ARG: evaluated 2000/22610 conformations.
+  B14=ARG: evaluated 2100/22610 conformations.
+  B14=ARG: evaluated 2200/22610 conformations.
+  B14=ARG: evaluated 2300/22610 conformations.
+  B14=ARG: evaluated 2400/22610 conformations.
+  B14=ARG: evaluated 2500/22610 conformations.
+  B14=ARG: evaluated 2600/22610 conformations.
+  B14=ARG: evaluated 2700/22610 conformations.
+  B14=ARG: evaluated 2800/22610 conformations.
+  B14=ARG: evaluated 2900/22610 conformations.
+  B14=ARG: evaluated 3000/22610 conformations.
+  B14=ARG: evaluated 3100/22610 conformations.
+  B14=ARG: evaluated 3200/22610 conformations.
+  B14=ARG: evaluated 3300/22610 conformations.
+  B14=ARG: evaluated 3400/22610 conformations.
+  B14=ARG: evaluated 3500/22610 conformations.
+  B14=ARG: evaluated 3600/22610 conformations.
+  B14=ARG: evaluated 3700/22610 conformations.
+  B14=ARG: evaluated 3800/22610 conformations.
+  B14=ARG: evaluated 3900/22610 conformations.
+  B14=ARG: evaluated 4000/22610 conformations.
+  B14=ARG: evaluated 4100/22610 conformations.
+  B14=ARG: evaluated 4200/22610 conformations.
+  B14=ARG: evaluated 4300/22610 conformations.
+  B14=ARG: evaluated 4400/22610 conformations.
+  B14=ARG: evaluated 4500/22610 conformations.
+  B14=ARG: evaluated 4600/22610 conformations.
+  B14=ARG: evaluated 4700/22610 conformations.
+  B14=ARG: evaluated 4800/22610 conformations.
+  B14=ARG: evaluated 4900/22610 conformations.
+  B14=ARG: evaluated 5000/22610 conformations.
+  B14=ARG: evaluated 5100/22610 conformations.
+  B14=ARG: evaluated 5200/22610 conformations.
+  B14=ARG: evaluated 5300/22610 conformations.
+  B14=ARG: evaluated 5400/22610 conformations.
+  B14=ARG: evaluated 5500/22610 conformations.
+  B14=ARG: evaluated 5600/22610 conformations.
+  B14=ARG: evaluated 5700/22610 conformations.
+  B14=ARG: evaluated 5800/22610 conformations.
+  B14=ARG: evaluated 5900/22610 conformations.
+  B14=ARG: evaluated 6000/22610 conformations.
+  B14=ARG: evaluated 6100/22610 conformations.
+  B14=ARG: evaluated 6200/22610 conformations.
+  B14=ARG: evaluated 6300/22610 conformations.
+  B14=ARG: evaluated 6400/22610 conformations.
+  B14=ARG: evaluated 6500/22610 conformations.
+  B14=ARG: evaluated 6600/22610 conformations.
+  B14=ARG: evaluated 6700/22610 conformations.
+  B14=ARG: evaluated 6800/22610 conformations.
+  B14=ARG: evaluated 6900/22610 conformations.
+  B14=ARG: evaluated 7000/22610 conformations.
+  B14=ARG: evaluated 7100/22610 conformations.
+  B14=ARG: evaluated 7200/22610 conformations.
+  B14=ARG: evaluated 7300/22610 conformations.
+  B14=ARG: evaluated 7400/22610 conformations.
+  B14=ARG: evaluated 7500/22610 conformations.
+  B14=ARG: evaluated 7600/22610 conformations.
+  B14=ARG: evaluated 7700/22610 conformations.
+  B14=ARG: evaluated 7800/22610 conformations.
+  B14=ARG: evaluated 7900/22610 conformations.
+  B14=ARG: evaluated 8000/22610 conformations.
+  B14=ARG: evaluated 8100/22610 conformations.
+  B14=ARG: evaluated 8200/22610 conformations.
+  B14=ARG: evaluated 8300/22610 conformations.
+  B14=ARG: evaluated 8400/22610 conformations.
+  B14=ARG: evaluated 8500/22610 conformations.
+  B14=ARG: evaluated 8600/22610 conformations.
+  B14=ARG: evaluated 8700/22610 conformations.
+  B14=ARG: evaluated 8800/22610 conformations.
+  B14=ARG: evaluated 8900/22610 conformations.
+  B14=ARG: evaluated 9000/22610 conformations.
+  B14=ARG: evaluated 9100/22610 conformations.
+  B14=ARG: evaluated 9200/22610 conformations.
+  B14=ARG: evaluated 9300/22610 conformations.
+  B14=ARG: evaluated 9400/22610 conformations.
+  B14=ARG: evaluated 9500/22610 conformations.
+  B14=ARG: evaluated 9600/22610 conformations.
+  B14=ARG: evaluated 9700/22610 conformations.
+  B14=ARG: evaluated 9800/22610 conformations.
+  B14=ARG: evaluated 9900/22610 conformations.
+  B14=ARG: evaluated 10000/22610 conformations.
+  B14=ARG: evaluated 10100/22610 conformations.
+  B14=ARG: evaluated 10200/22610 conformations.
+  B14=ARG: evaluated 10300/22610 conformations.
+  B14=ARG: evaluated 10400/22610 conformations.
+  B14=ARG: evaluated 10500/22610 conformations.
+  B14=ARG: evaluated 10600/22610 conformations.
+  B14=ARG: evaluated 10700/22610 conformations.
+  B14=ARG: evaluated 10800/22610 conformations.
+  B14=ARG: evaluated 10900/22610 conformations.
+  B14=ARG: evaluated 11000/22610 conformations.
+  B14=ARG: evaluated 11100/22610 conformations.
+  B14=ARG: evaluated 11200/22610 conformations.
+  B14=ARG: evaluated 11300/22610 conformations.
+  B14=ARG: evaluated 11400/22610 conformations.
+  B14=ARG: evaluated 11500/22610 conformations.
+  B14=ARG: evaluated 11600/22610 conformations.
+  B14=ARG: evaluated 11700/22610 conformations.
+  B14=ARG: evaluated 11800/22610 conformations.
+  B14=ARG: evaluated 11900/22610 conformations.
+  B14=ARG: evaluated 12000/22610 conformations.
+  B14=ARG: evaluated 12100/22610 conformations.
+  B14=ARG: evaluated 12200/22610 conformations.
+  B14=ARG: evaluated 12300/22610 conformations.
+  B14=ARG: evaluated 12400/22610 conformations.
+  B14=ARG: evaluated 12500/22610 conformations.
+  B14=ARG: evaluated 12600/22610 conformations.
+  B14=ARG: evaluated 12700/22610 conformations.
+  B14=ARG: evaluated 12800/22610 conformations.
+  B14=ARG: evaluated 12900/22610 conformations.
+  B14=ARG: evaluated 13000/22610 conformations.
+  B14=ARG: evaluated 13100/22610 conformations.
+  B14=ARG: evaluated 13200/22610 conformations.
+  B14=ARG: evaluated 13300/22610 conformations.
+  B14=ARG: evaluated 13400/22610 conformations.
+  B14=ARG: evaluated 13500/22610 conformations.
+  B14=ARG: evaluated 13600/22610 conformations.
+  B14=ARG: evaluated 13700/22610 conformations.
+  B14=ARG: evaluated 13800/22610 conformations.
+  B14=ARG: evaluated 13900/22610 conformations.
+  B14=ARG: evaluated 14000/22610 conformations.
+  B14=ARG: evaluated 14100/22610 conformations.
+  B14=ARG: evaluated 14200/22610 conformations.
+  B14=ARG: evaluated 14300/22610 conformations.
+  B14=ARG: evaluated 14400/22610 conformations.
+  B14=ARG: evaluated 14500/22610 conformations.
+  B14=ARG: evaluated 14600/22610 conformations.
+  B14=ARG: evaluated 14700/22610 conformations.
+  B14=ARG: evaluated 14800/22610 conformations.
+  B14=ARG: evaluated 14900/22610 conformations.
+  B14=ARG: evaluated 15000/22610 conformations.
+  B14=ARG: evaluated 15100/22610 conformations.
+  B14=ARG: evaluated 15200/22610 conformations.
+  B14=ARG: evaluated 15300/22610 conformations.
+  B14=ARG: evaluated 15400/22610 conformations.
+  B14=ARG: evaluated 15500/22610 conformations.
+  B14=ARG: evaluated 15600/22610 conformations.
+  B14=ARG: evaluated 15700/22610 conformations.
+  B14=ARG: evaluated 15800/22610 conformations.
+  B14=ARG: evaluated 15900/22610 conformations.
+  B14=ARG: evaluated 16000/22610 conformations.
+  B14=ARG: evaluated 16100/22610 conformations.
+  B14=ARG: evaluated 16200/22610 conformations.
+  B14=ARG: evaluated 16300/22610 conformations.
+  B14=ARG: evaluated 16400/22610 conformations.
+  B14=ARG: evaluated 16500/22610 conformations.
+  B14=ARG: evaluated 16600/22610 conformations.
+  B14=ARG: evaluated 16700/22610 conformations.
+  B14=ARG: evaluated 16800/22610 conformations.
+  B14=ARG: evaluated 16900/22610 conformations.
+  B14=ARG: evaluated 17000/22610 conformations.
+  B14=ARG: evaluated 17100/22610 conformations.
+  B14=ARG: evaluated 17200/22610 conformations.
+  B14=ARG: evaluated 17300/22610 conformations.
+  B14=ARG: evaluated 17400/22610 conformations.
+  B14=ARG: evaluated 17500/22610 conformations.
+  B14=ARG: evaluated 17600/22610 conformations.
+  B14=ARG: evaluated 17700/22610 conformations.
+  B14=ARG: evaluated 17800/22610 conformations.
+  B14=ARG: evaluated 17900/22610 conformations.
+  B14=ARG: evaluated 18000/22610 conformations.
+  B14=ARG: evaluated 18100/22610 conformations.
+  B14=ARG: evaluated 18200/22610 conformations.
+  B14=ARG: evaluated 18300/22610 conformations.
+  B14=ARG: evaluated 18400/22610 conformations.
+  B14=ARG: evaluated 18500/22610 conformations.
+  B14=ARG: evaluated 18600/22610 conformations.
+  B14=ARG: evaluated 18700/22610 conformations.
+  B14=ARG: evaluated 18800/22610 conformations.
+  B14=ARG: evaluated 18900/22610 conformations.
+  B14=ARG: evaluated 19000/22610 conformations.
+  B14=ARG: evaluated 19100/22610 conformations.
+  B14=ARG: evaluated 19200/22610 conformations.
+  B14=ARG: evaluated 19300/22610 conformations.
+  B14=ARG: evaluated 19400/22610 conformations.
+  B14=ARG: evaluated 19500/22610 conformations.
+  B14=ARG: evaluated 19600/22610 conformations.
+  B14=ARG: evaluated 19700/22610 conformations.
+  B14=ARG: evaluated 19800/22610 conformations.
+  B14=ARG: evaluated 19900/22610 conformations.
+  B14=ARG: evaluated 20000/22610 conformations.
+  B14=ARG: evaluated 20100/22610 conformations.
+  B14=ARG: evaluated 20200/22610 conformations.
+  B14=ARG: evaluated 20300/22610 conformations.
+  B14=ARG: evaluated 20400/22610 conformations.
+  B14=ARG: evaluated 20500/22610 conformations.
+  B14=ARG: evaluated 20600/22610 conformations.
+  B14=ARG: evaluated 20700/22610 conformations.
+  B14=ARG: evaluated 20800/22610 conformations.
+  B14=ARG: evaluated 20900/22610 conformations.
+  B14=ARG: evaluated 21000/22610 conformations.
+  B14=ARG: evaluated 21100/22610 conformations.
+  B14=ARG: evaluated 21200/22610 conformations.
+  B14=ARG: evaluated 21300/22610 conformations.
+  B14=ARG: evaluated 21400/22610 conformations.
+  B14=ARG: evaluated 21500/22610 conformations.
+  B14=ARG: evaluated 21600/22610 conformations.
+  B14=ARG: evaluated 21700/22610 conformations.
+  B14=ARG: evaluated 21800/22610 conformations.
+  B14=ARG: evaluated 21900/22610 conformations.
+  B14=ARG: evaluated 22000/22610 conformations.
+  B14=ARG: evaluated 22100/22610 conformations.
+  B14=ARG: evaluated 22200/22610 conformations.
+  B14=ARG: evaluated 22300/22610 conformations.
+  B14=ARG: evaluated 22400/22610 conformations.
+  B14=ARG: evaluated 22500/22610 conformations.
+  B14=ARG: evaluated 22600/22610 conformations.
+Wrote 10 structures for B14=ARG to ARG.pdb.
+Enumerating 4655 complex conformations for B14=ASN...
+  B14=ASN: evaluated 100/4655 conformations.
+  B14=ASN: evaluated 200/4655 conformations.
+  B14=ASN: evaluated 300/4655 conformations.
+  B14=ASN: evaluated 400/4655 conformations.
+  B14=ASN: evaluated 500/4655 conformations.
+  B14=ASN: evaluated 600/4655 conformations.
+  B14=ASN: evaluated 700/4655 conformations.
+  B14=ASN: evaluated 800/4655 conformations.
+  B14=ASN: evaluated 900/4655 conformations.
+  B14=ASN: evaluated 1000/4655 conformations.
+  B14=ASN: evaluated 1100/4655 conformations.
+  B14=ASN: evaluated 1200/4655 conformations.
+  B14=ASN: evaluated 1300/4655 conformations.
+  B14=ASN: evaluated 1400/4655 conformations.
+  B14=ASN: evaluated 1500/4655 conformations.
+  B14=ASN: evaluated 1600/4655 conformations.
+  B14=ASN: evaluated 1700/4655 conformations.
+  B14=ASN: evaluated 1800/4655 conformations.
+  B14=ASN: evaluated 1900/4655 conformations.
+  B14=ASN: evaluated 2000/4655 conformations.
+  B14=ASN: evaluated 2100/4655 conformations.
+  B14=ASN: evaluated 2200/4655 conformations.
+  B14=ASN: evaluated 2300/4655 conformations.
+  B14=ASN: evaluated 2400/4655 conformations.
+  B14=ASN: evaluated 2500/4655 conformations.
+  B14=ASN: evaluated 2600/4655 conformations.
+  B14=ASN: evaluated 2700/4655 conformations.
+  B14=ASN: evaluated 2800/4655 conformations.
+  B14=ASN: evaluated 2900/4655 conformations.
+  B14=ASN: evaluated 3000/4655 conformations.
+  B14=ASN: evaluated 3100/4655 conformations.
+  B14=ASN: evaluated 3200/4655 conformations.
+  B14=ASN: evaluated 3300/4655 conformations.
+  B14=ASN: evaluated 3400/4655 conformations.
+  B14=ASN: evaluated 3500/4655 conformations.
+  B14=ASN: evaluated 3600/4655 conformations.
+  B14=ASN: evaluated 3700/4655 conformations.
+  B14=ASN: evaluated 3800/4655 conformations.
+  B14=ASN: evaluated 3900/4655 conformations.
+  B14=ASN: evaluated 4000/4655 conformations.
+  B14=ASN: evaluated 4100/4655 conformations.
+  B14=ASN: evaluated 4200/4655 conformations.
+  B14=ASN: evaluated 4300/4655 conformations.
+  B14=ASN: evaluated 4400/4655 conformations.
+  B14=ASN: evaluated 4500/4655 conformations.
+  B14=ASN: evaluated 4600/4655 conformations.
+Wrote 10 structures for B14=ASN to ASN.pdb.
+Enumerating 3325 complex conformations for B14=ASP...
+  B14=ASP: evaluated 100/3325 conformations.
+  B14=ASP: evaluated 200/3325 conformations.
+  B14=ASP: evaluated 300/3325 conformations.
+  B14=ASP: evaluated 400/3325 conformations.
+  B14=ASP: evaluated 500/3325 conformations.
+  B14=ASP: evaluated 600/3325 conformations.
+  B14=ASP: evaluated 700/3325 conformations.
+  B14=ASP: evaluated 800/3325 conformations.
+  B14=ASP: evaluated 900/3325 conformations.
+  B14=ASP: evaluated 1000/3325 conformations.
+  B14=ASP: evaluated 1100/3325 conformations.
+  B14=ASP: evaluated 1200/3325 conformations.
+  B14=ASP: evaluated 1300/3325 conformations.
+  B14=ASP: evaluated 1400/3325 conformations.
+  B14=ASP: evaluated 1500/3325 conformations.
+  B14=ASP: evaluated 1600/3325 conformations.
+  B14=ASP: evaluated 1700/3325 conformations.
+  B14=ASP: evaluated 1800/3325 conformations.
+  B14=ASP: evaluated 1900/3325 conformations.
+  B14=ASP: evaluated 2000/3325 conformations.
+  B14=ASP: evaluated 2100/3325 conformations.
+  B14=ASP: evaluated 2200/3325 conformations.
+  B14=ASP: evaluated 2300/3325 conformations.
+  B14=ASP: evaluated 2400/3325 conformations.
+  B14=ASP: evaluated 2500/3325 conformations.
+  B14=ASP: evaluated 2600/3325 conformations.
+  B14=ASP: evaluated 2700/3325 conformations.
+  B14=ASP: evaluated 2800/3325 conformations.
+  B14=ASP: evaluated 2900/3325 conformations.
+  B14=ASP: evaluated 3000/3325 conformations.
+  B14=ASP: evaluated 3100/3325 conformations.
+  B14=ASP: evaluated 3200/3325 conformations.
+  B14=ASP: evaluated 3300/3325 conformations.
+Wrote 10 structures for B14=ASP to ASP.pdb.
+Enumerating 1995 complex conformations for B14=CYS...
+  B14=CYS: evaluated 100/1995 conformations.
+  B14=CYS: evaluated 200/1995 conformations.
+  B14=CYS: evaluated 300/1995 conformations.
+  B14=CYS: evaluated 400/1995 conformations.
+  B14=CYS: evaluated 500/1995 conformations.
+  B14=CYS: evaluated 600/1995 conformations.
+  B14=CYS: evaluated 700/1995 conformations.
+  B14=CYS: evaluated 800/1995 conformations.
+  B14=CYS: evaluated 900/1995 conformations.
+  B14=CYS: evaluated 1000/1995 conformations.
+  B14=CYS: evaluated 1100/1995 conformations.
+  B14=CYS: evaluated 1200/1995 conformations.
+  B14=CYS: evaluated 1300/1995 conformations.
+  B14=CYS: evaluated 1400/1995 conformations.
+  B14=CYS: evaluated 1500/1995 conformations.
+  B14=CYS: evaluated 1600/1995 conformations.
+  B14=CYS: evaluated 1700/1995 conformations.
+  B14=CYS: evaluated 1800/1995 conformations.
+  B14=CYS: evaluated 1900/1995 conformations.
+Wrote 10 structures for B14=CYS to CYS.pdb.
+Enumerating 5985 complex conformations for B14=GLN...
+  B14=GLN: evaluated 100/5985 conformations.
+  B14=GLN: evaluated 200/5985 conformations.
+  B14=GLN: evaluated 300/5985 conformations.
+  B14=GLN: evaluated 400/5985 conformations.
+  B14=GLN: evaluated 500/5985 conformations.
+  B14=GLN: evaluated 600/5985 conformations.
+  B14=GLN: evaluated 700/5985 conformations.
+  B14=GLN: evaluated 800/5985 conformations.
+  B14=GLN: evaluated 900/5985 conformations.
+  B14=GLN: evaluated 1000/5985 conformations.
+  B14=GLN: evaluated 1100/5985 conformations.
+  B14=GLN: evaluated 1200/5985 conformations.
+  B14=GLN: evaluated 1300/5985 conformations.
+  B14=GLN: evaluated 1400/5985 conformations.
+  B14=GLN: evaluated 1500/5985 conformations.
+  B14=GLN: evaluated 1600/5985 conformations.
+  B14=GLN: evaluated 1700/5985 conformations.
+  B14=GLN: evaluated 1800/5985 conformations.
+  B14=GLN: evaluated 1900/5985 conformations.
+  B14=GLN: evaluated 2000/5985 conformations.
+  B14=GLN: evaluated 2100/5985 conformations.
+  B14=GLN: evaluated 2200/5985 conformations.
+  B14=GLN: evaluated 2300/5985 conformations.
+  B14=GLN: evaluated 2400/5985 conformations.
+  B14=GLN: evaluated 2500/5985 conformations.
+  B14=GLN: evaluated 2600/5985 conformations.
+  B14=GLN: evaluated 2700/5985 conformations.
+  B14=GLN: evaluated 2800/5985 conformations.
+  B14=GLN: evaluated 2900/5985 conformations.
+  B14=GLN: evaluated 3000/5985 conformations.
+  B14=GLN: evaluated 3100/5985 conformations.
+  B14=GLN: evaluated 3200/5985 conformations.
+  B14=GLN: evaluated 3300/5985 conformations.
+  B14=GLN: evaluated 3400/5985 conformations.
+  B14=GLN: evaluated 3500/5985 conformations.
+  B14=GLN: evaluated 3600/5985 conformations.
+  B14=GLN: evaluated 3700/5985 conformations.
+  B14=GLN: evaluated 3800/5985 conformations.
+  B14=GLN: evaluated 3900/5985 conformations.
+  B14=GLN: evaluated 4000/5985 conformations.
+  B14=GLN: evaluated 4100/5985 conformations.
+  B14=GLN: evaluated 4200/5985 conformations.
+  B14=GLN: evaluated 4300/5985 conformations.
+  B14=GLN: evaluated 4400/5985 conformations.
+  B14=GLN: evaluated 4500/5985 conformations.
+  B14=GLN: evaluated 4600/5985 conformations.
+  B14=GLN: evaluated 4700/5985 conformations.
+  B14=GLN: evaluated 4800/5985 conformations.
+  B14=GLN: evaluated 4900/5985 conformations.
+  B14=GLN: evaluated 5000/5985 conformations.
+  B14=GLN: evaluated 5100/5985 conformations.
+  B14=GLN: evaluated 5200/5985 conformations.
+  B14=GLN: evaluated 5300/5985 conformations.
+  B14=GLN: evaluated 5400/5985 conformations.
+  B14=GLN: evaluated 5500/5985 conformations.
+  B14=GLN: evaluated 5600/5985 conformations.
+  B14=GLN: evaluated 5700/5985 conformations.
+  B14=GLN: evaluated 5800/5985 conformations.
+  B14=GLN: evaluated 5900/5985 conformations.
+Wrote 10 structures for B14=GLN to GLN.pdb.
+Enumerating 5320 complex conformations for B14=GLU...
+  B14=GLU: evaluated 100/5320 conformations.
+  B14=GLU: evaluated 200/5320 conformations.
+  B14=GLU: evaluated 300/5320 conformations.
+  B14=GLU: evaluated 400/5320 conformations.
+  B14=GLU: evaluated 500/5320 conformations.
+  B14=GLU: evaluated 600/5320 conformations.
+  B14=GLU: evaluated 700/5320 conformations.
+  B14=GLU: evaluated 800/5320 conformations.
+  B14=GLU: evaluated 900/5320 conformations.
+  B14=GLU: evaluated 1000/5320 conformations.
+  B14=GLU: evaluated 1100/5320 conformations.
+  B14=GLU: evaluated 1200/5320 conformations.
+  B14=GLU: evaluated 1300/5320 conformations.
+  B14=GLU: evaluated 1400/5320 conformations.
+  B14=GLU: evaluated 1500/5320 conformations.
+  B14=GLU: evaluated 1600/5320 conformations.
+  B14=GLU: evaluated 1700/5320 conformations.
+  B14=GLU: evaluated 1800/5320 conformations.
+  B14=GLU: evaluated 1900/5320 conformations.
+  B14=GLU: evaluated 2000/5320 conformations.
+  B14=GLU: evaluated 2100/5320 conformations.
+  B14=GLU: evaluated 2200/5320 conformations.
+  B14=GLU: evaluated 2300/5320 conformations.
+  B14=GLU: evaluated 2400/5320 conformations.
+  B14=GLU: evaluated 2500/5320 conformations.
+  B14=GLU: evaluated 2600/5320 conformations.
+  B14=GLU: evaluated 2700/5320 conformations.
+  B14=GLU: evaluated 2800/5320 conformations.
+  B14=GLU: evaluated 2900/5320 conformations.
+  B14=GLU: evaluated 3000/5320 conformations.
+  B14=GLU: evaluated 3100/5320 conformations.
+  B14=GLU: evaluated 3200/5320 conformations.
+  B14=GLU: evaluated 3300/5320 conformations.
+  B14=GLU: evaluated 3400/5320 conformations.
+  B14=GLU: evaluated 3500/5320 conformations.
+  B14=GLU: evaluated 3600/5320 conformations.
+  B14=GLU: evaluated 3700/5320 conformations.
+  B14=GLU: evaluated 3800/5320 conformations.
+  B14=GLU: evaluated 3900/5320 conformations.
+  B14=GLU: evaluated 4000/5320 conformations.
+  B14=GLU: evaluated 4100/5320 conformations.
+  B14=GLU: evaluated 4200/5320 conformations.
+  B14=GLU: evaluated 4300/5320 conformations.
+  B14=GLU: evaluated 4400/5320 conformations.
+  B14=GLU: evaluated 4500/5320 conformations.
+  B14=GLU: evaluated 4600/5320 conformations.
+  B14=GLU: evaluated 4700/5320 conformations.
+  B14=GLU: evaluated 4800/5320 conformations.
+  B14=GLU: evaluated 4900/5320 conformations.
+  B14=GLU: evaluated 5000/5320 conformations.
+  B14=GLU: evaluated 5100/5320 conformations.
+  B14=GLU: evaluated 5200/5320 conformations.
+  B14=GLU: evaluated 5300/5320 conformations.
+Wrote 10 structures for B14=GLU to GLU.pdb.
+Enumerating 665 complex conformations for B14=GLY...
+  B14=GLY: evaluated 100/665 conformations.
+  B14=GLY: evaluated 200/665 conformations.
+  B14=GLY: evaluated 300/665 conformations.
+  B14=GLY: evaluated 400/665 conformations.
+  B14=GLY: evaluated 500/665 conformations.
+  B14=GLY: evaluated 600/665 conformations.
+Wrote 10 structures for B14=GLY to GLY.pdb.
+Enumerating 5320 complex conformations for B14=HIS...
+  B14=HIS: evaluated 100/5320 conformations.
+  B14=HIS: evaluated 200/5320 conformations.
+  B14=HIS: evaluated 300/5320 conformations.
+  B14=HIS: evaluated 400/5320 conformations.
+  B14=HIS: evaluated 500/5320 conformations.
+  B14=HIS: evaluated 600/5320 conformations.
+  B14=HIS: evaluated 700/5320 conformations.
+  B14=HIS: evaluated 800/5320 conformations.
+  B14=HIS: evaluated 900/5320 conformations.
+  B14=HIS: evaluated 1000/5320 conformations.
+  B14=HIS: evaluated 1100/5320 conformations.
+  B14=HIS: evaluated 1200/5320 conformations.
+  B14=HIS: evaluated 1300/5320 conformations.
+  B14=HIS: evaluated 1400/5320 conformations.
+  B14=HIS: evaluated 1500/5320 conformations.
+  B14=HIS: evaluated 1600/5320 conformations.
+  B14=HIS: evaluated 1700/5320 conformations.
+  B14=HIS: evaluated 1800/5320 conformations.
+  B14=HIS: evaluated 1900/5320 conformations.
+  B14=HIS: evaluated 2000/5320 conformations.
+  B14=HIS: evaluated 2100/5320 conformations.
+  B14=HIS: evaluated 2200/5320 conformations.
+  B14=HIS: evaluated 2300/5320 conformations.
+  B14=HIS: evaluated 2400/5320 conformations.
+  B14=HIS: evaluated 2500/5320 conformations.
+  B14=HIS: evaluated 2600/5320 conformations.
+  B14=HIS: evaluated 2700/5320 conformations.
+  B14=HIS: evaluated 2800/5320 conformations.
+  B14=HIS: evaluated 2900/5320 conformations.
+  B14=HIS: evaluated 3000/5320 conformations.
+  B14=HIS: evaluated 3100/5320 conformations.
+  B14=HIS: evaluated 3200/5320 conformations.
+  B14=HIS: evaluated 3300/5320 conformations.
+  B14=HIS: evaluated 3400/5320 conformations.
+  B14=HIS: evaluated 3500/5320 conformations.
+  B14=HIS: evaluated 3600/5320 conformations.
+  B14=HIS: evaluated 3700/5320 conformations.
+  B14=HIS: evaluated 3800/5320 conformations.
+  B14=HIS: evaluated 3900/5320 conformations.
+  B14=HIS: evaluated 4000/5320 conformations.
+  B14=HIS: evaluated 4100/5320 conformations.
+  B14=HIS: evaluated 4200/5320 conformations.
+  B14=HIS: evaluated 4300/5320 conformations.
+  B14=HIS: evaluated 4400/5320 conformations.
+  B14=HIS: evaluated 4500/5320 conformations.
+  B14=HIS: evaluated 4600/5320 conformations.
+  B14=HIS: evaluated 4700/5320 conformations.
+  B14=HIS: evaluated 4800/5320 conformations.
+  B14=HIS: evaluated 4900/5320 conformations.
+  B14=HIS: evaluated 5000/5320 conformations.
+  B14=HIS: evaluated 5100/5320 conformations.
+  B14=HIS: evaluated 5200/5320 conformations.
+  B14=HIS: evaluated 5300/5320 conformations.
+Wrote 10 structures for B14=HIS to HIS.pdb.
+Enumerating 4655 complex conformations for B14=ILE...
+  B14=ILE: evaluated 100/4655 conformations.
+  B14=ILE: evaluated 200/4655 conformations.
+  B14=ILE: evaluated 300/4655 conformations.
+  B14=ILE: evaluated 400/4655 conformations.
+  B14=ILE: evaluated 500/4655 conformations.
+  B14=ILE: evaluated 600/4655 conformations.
+  B14=ILE: evaluated 700/4655 conformations.
+  B14=ILE: evaluated 800/4655 conformations.
+  B14=ILE: evaluated 900/4655 conformations.
+  B14=ILE: evaluated 1000/4655 conformations.
+  B14=ILE: evaluated 1100/4655 conformations.
+  B14=ILE: evaluated 1200/4655 conformations.
+  B14=ILE: evaluated 1300/4655 conformations.
+  B14=ILE: evaluated 1400/4655 conformations.
+  B14=ILE: evaluated 1500/4655 conformations.
+  B14=ILE: evaluated 1600/4655 conformations.
+  B14=ILE: evaluated 1700/4655 conformations.
+  B14=ILE: evaluated 1800/4655 conformations.
+  B14=ILE: evaluated 1900/4655 conformations.
+  B14=ILE: evaluated 2000/4655 conformations.
+  B14=ILE: evaluated 2100/4655 conformations.
+  B14=ILE: evaluated 2200/4655 conformations.
+  B14=ILE: evaluated 2300/4655 conformations.
+  B14=ILE: evaluated 2400/4655 conformations.
+  B14=ILE: evaluated 2500/4655 conformations.
+  B14=ILE: evaluated 2600/4655 conformations.
+  B14=ILE: evaluated 2700/4655 conformations.
+  B14=ILE: evaluated 2800/4655 conformations.
+  B14=ILE: evaluated 2900/4655 conformations.
+  B14=ILE: evaluated 3000/4655 conformations.
+  B14=ILE: evaluated 3100/4655 conformations.
+  B14=ILE: evaluated 3200/4655 conformations.
+  B14=ILE: evaluated 3300/4655 conformations.
+  B14=ILE: evaluated 3400/4655 conformations.
+  B14=ILE: evaluated 3500/4655 conformations.
+  B14=ILE: evaluated 3600/4655 conformations.
+  B14=ILE: evaluated 3700/4655 conformations.
+  B14=ILE: evaluated 3800/4655 conformations.
+  B14=ILE: evaluated 3900/4655 conformations.
+  B14=ILE: evaluated 4000/4655 conformations.
+  B14=ILE: evaluated 4100/4655 conformations.
+  B14=ILE: evaluated 4200/4655 conformations.
+  B14=ILE: evaluated 4300/4655 conformations.
+  B14=ILE: evaluated 4400/4655 conformations.
+  B14=ILE: evaluated 4500/4655 conformations.
+  B14=ILE: evaluated 4600/4655 conformations.
+Wrote 10 structures for B14=ILE to ILE.pdb.
+Enumerating 3325 complex conformations for B14=LEU...
+  B14=LEU: evaluated 100/3325 conformations.
+  B14=LEU: evaluated 200/3325 conformations.
+  B14=LEU: evaluated 300/3325 conformations.
+  B14=LEU: evaluated 400/3325 conformations.
+  B14=LEU: evaluated 500/3325 conformations.
+  B14=LEU: evaluated 600/3325 conformations.
+  B14=LEU: evaluated 700/3325 conformations.
+  B14=LEU: evaluated 800/3325 conformations.
+  B14=LEU: evaluated 900/3325 conformations.
+  B14=LEU: evaluated 1000/3325 conformations.
+  B14=LEU: evaluated 1100/3325 conformations.
+  B14=LEU: evaluated 1200/3325 conformations.
+  B14=LEU: evaluated 1300/3325 conformations.
+  B14=LEU: evaluated 1400/3325 conformations.
+  B14=LEU: evaluated 1500/3325 conformations.
+  B14=LEU: evaluated 1600/3325 conformations.
+  B14=LEU: evaluated 1700/3325 conformations.
+  B14=LEU: evaluated 1800/3325 conformations.
+  B14=LEU: evaluated 1900/3325 conformations.
+  B14=LEU: evaluated 2000/3325 conformations.
+  B14=LEU: evaluated 2100/3325 conformations.
+  B14=LEU: evaluated 2200/3325 conformations.
+  B14=LEU: evaluated 2300/3325 conformations.
+  B14=LEU: evaluated 2400/3325 conformations.
+  B14=LEU: evaluated 2500/3325 conformations.
+  B14=LEU: evaluated 2600/3325 conformations.
+  B14=LEU: evaluated 2700/3325 conformations.
+  B14=LEU: evaluated 2800/3325 conformations.
+  B14=LEU: evaluated 2900/3325 conformations.
+  B14=LEU: evaluated 3000/3325 conformations.
+  B14=LEU: evaluated 3100/3325 conformations.
+  B14=LEU: evaluated 3200/3325 conformations.
+  B14=LEU: evaluated 3300/3325 conformations.
+Wrote 10 structures for B14=LEU to LEU.pdb.
+Enumerating 17955 complex conformations for B14=LYS...
+  B14=LYS: evaluated 100/17955 conformations.
+  B14=LYS: evaluated 200/17955 conformations.
+  B14=LYS: evaluated 300/17955 conformations.
+  B14=LYS: evaluated 400/17955 conformations.
+  B14=LYS: evaluated 500/17955 conformations.
+  B14=LYS: evaluated 600/17955 conformations.
+  B14=LYS: evaluated 700/17955 conformations.
+  B14=LYS: evaluated 800/17955 conformations.
+  B14=LYS: evaluated 900/17955 conformations.
+  B14=LYS: evaluated 1000/17955 conformations.
+  B14=LYS: evaluated 1100/17955 conformations.
+  B14=LYS: evaluated 1200/17955 conformations.
+  B14=LYS: evaluated 1300/17955 conformations.
+  B14=LYS: evaluated 1400/17955 conformations.
+  B14=LYS: evaluated 1500/17955 conformations.
+  B14=LYS: evaluated 1600/17955 conformations.
+  B14=LYS: evaluated 1700/17955 conformations.
+  B14=LYS: evaluated 1800/17955 conformations.
+  B14=LYS: evaluated 1900/17955 conformations.
+  B14=LYS: evaluated 2000/17955 conformations.
+  B14=LYS: evaluated 2100/17955 conformations.
+  B14=LYS: evaluated 2200/17955 conformations.
+  B14=LYS: evaluated 2300/17955 conformations.
+  B14=LYS: evaluated 2400/17955 conformations.
+  B14=LYS: evaluated 2500/17955 conformations.
+  B14=LYS: evaluated 2600/17955 conformations.
+  B14=LYS: evaluated 2700/17955 conformations.
+  B14=LYS: evaluated 2800/17955 conformations.
+  B14=LYS: evaluated 2900/17955 conformations.
+  B14=LYS: evaluated 3000/17955 conformations.
+  B14=LYS: evaluated 3100/17955 conformations.
+  B14=LYS: evaluated 3200/17955 conformations.
+  B14=LYS: evaluated 3300/17955 conformations.
+  B14=LYS: evaluated 3400/17955 conformations.
+  B14=LYS: evaluated 3500/17955 conformations.
+  B14=LYS: evaluated 3600/17955 conformations.
+  B14=LYS: evaluated 3700/17955 conformations.
+  B14=LYS: evaluated 3800/17955 conformations.
+  B14=LYS: evaluated 3900/17955 conformations.
+  B14=LYS: evaluated 4000/17955 conformations.
+  B14=LYS: evaluated 4100/17955 conformations.
+  B14=LYS: evaluated 4200/17955 conformations.
+  B14=LYS: evaluated 4300/17955 conformations.
+  B14=LYS: evaluated 4400/17955 conformations.
+  B14=LYS: evaluated 4500/17955 conformations.
+  B14=LYS: evaluated 4600/17955 conformations.
+  B14=LYS: evaluated 4700/17955 conformations.
+  B14=LYS: evaluated 4800/17955 conformations.
+  B14=LYS: evaluated 4900/17955 conformations.
+  B14=LYS: evaluated 5000/17955 conformations.
+  B14=LYS: evaluated 5100/17955 conformations.
+  B14=LYS: evaluated 5200/17955 conformations.
+  B14=LYS: evaluated 5300/17955 conformations.
+  B14=LYS: evaluated 5400/17955 conformations.
+  B14=LYS: evaluated 5500/17955 conformations.
+  B14=LYS: evaluated 5600/17955 conformations.
+  B14=LYS: evaluated 5700/17955 conformations.
+  B14=LYS: evaluated 5800/17955 conformations.
+  B14=LYS: evaluated 5900/17955 conformations.
+  B14=LYS: evaluated 6000/17955 conformations.
+  B14=LYS: evaluated 6100/17955 conformations.
+  B14=LYS: evaluated 6200/17955 conformations.
+  B14=LYS: evaluated 6300/17955 conformations.
+  B14=LYS: evaluated 6400/17955 conformations.
+  B14=LYS: evaluated 6500/17955 conformations.
+  B14=LYS: evaluated 6600/17955 conformations.
+  B14=LYS: evaluated 6700/17955 conformations.
+  B14=LYS: evaluated 6800/17955 conformations.
+  B14=LYS: evaluated 6900/17955 conformations.
+  B14=LYS: evaluated 7000/17955 conformations.
+  B14=LYS: evaluated 7100/17955 conformations.
+  B14=LYS: evaluated 7200/17955 conformations.
+  B14=LYS: evaluated 7300/17955 conformations.
+  B14=LYS: evaluated 7400/17955 conformations.
+  B14=LYS: evaluated 7500/17955 conformations.
+  B14=LYS: evaluated 7600/17955 conformations.
+  B14=LYS: evaluated 7700/17955 conformations.
+  B14=LYS: evaluated 7800/17955 conformations.
+  B14=LYS: evaluated 7900/17955 conformations.
+  B14=LYS: evaluated 8000/17955 conformations.
+  B14=LYS: evaluated 8100/17955 conformations.
+  B14=LYS: evaluated 8200/17955 conformations.
+  B14=LYS: evaluated 8300/17955 conformations.
+  B14=LYS: evaluated 8400/17955 conformations.
+  B14=LYS: evaluated 8500/17955 conformations.
+  B14=LYS: evaluated 8600/17955 conformations.
+  B14=LYS: evaluated 8700/17955 conformations.
+  B14=LYS: evaluated 8800/17955 conformations.
+  B14=LYS: evaluated 8900/17955 conformations.
+  B14=LYS: evaluated 9000/17955 conformations.
+  B14=LYS: evaluated 9100/17955 conformations.
+  B14=LYS: evaluated 9200/17955 conformations.
+  B14=LYS: evaluated 9300/17955 conformations.
+  B14=LYS: evaluated 9400/17955 conformations.
+  B14=LYS: evaluated 9500/17955 conformations.
+  B14=LYS: evaluated 9600/17955 conformations.
+  B14=LYS: evaluated 9700/17955 conformations.
+  B14=LYS: evaluated 9800/17955 conformations.
+  B14=LYS: evaluated 9900/17955 conformations.
+  B14=LYS: evaluated 10000/17955 conformations.
+  B14=LYS: evaluated 10100/17955 conformations.
+  B14=LYS: evaluated 10200/17955 conformations.
+  B14=LYS: evaluated 10300/17955 conformations.
+  B14=LYS: evaluated 10400/17955 conformations.
+  B14=LYS: evaluated 10500/17955 conformations.
+  B14=LYS: evaluated 10600/17955 conformations.
+  B14=LYS: evaluated 10700/17955 conformations.
+  B14=LYS: evaluated 10800/17955 conformations.
+  B14=LYS: evaluated 10900/17955 conformations.
+  B14=LYS: evaluated 11000/17955 conformations.
+  B14=LYS: evaluated 11100/17955 conformations.
+  B14=LYS: evaluated 11200/17955 conformations.
+  B14=LYS: evaluated 11300/17955 conformations.
+  B14=LYS: evaluated 11400/17955 conformations.
+  B14=LYS: evaluated 11500/17955 conformations.
+  B14=LYS: evaluated 11600/17955 conformations.
+  B14=LYS: evaluated 11700/17955 conformations.
+  B14=LYS: evaluated 11800/17955 conformations.
+  B14=LYS: evaluated 11900/17955 conformations.
+  B14=LYS: evaluated 12000/17955 conformations.
+  B14=LYS: evaluated 12100/17955 conformations.
+  B14=LYS: evaluated 12200/17955 conformations.
+  B14=LYS: evaluated 12300/17955 conformations.
+  B14=LYS: evaluated 12400/17955 conformations.
+  B14=LYS: evaluated 12500/17955 conformations.
+  B14=LYS: evaluated 12600/17955 conformations.
+  B14=LYS: evaluated 12700/17955 conformations.
+  B14=LYS: evaluated 12800/17955 conformations.
+  B14=LYS: evaluated 12900/17955 conformations.
+  B14=LYS: evaluated 13000/17955 conformations.
+  B14=LYS: evaluated 13100/17955 conformations.
+  B14=LYS: evaluated 13200/17955 conformations.
+  B14=LYS: evaluated 13300/17955 conformations.
+  B14=LYS: evaluated 13400/17955 conformations.
+  B14=LYS: evaluated 13500/17955 conformations.
+  B14=LYS: evaluated 13600/17955 conformations.
+  B14=LYS: evaluated 13700/17955 conformations.
+  B14=LYS: evaluated 13800/17955 conformations.
+  B14=LYS: evaluated 13900/17955 conformations.
+  B14=LYS: evaluated 14000/17955 conformations.
+  B14=LYS: evaluated 14100/17955 conformations.
+  B14=LYS: evaluated 14200/17955 conformations.
+  B14=LYS: evaluated 14300/17955 conformations.
+  B14=LYS: evaluated 14400/17955 conformations.
+  B14=LYS: evaluated 14500/17955 conformations.
+  B14=LYS: evaluated 14600/17955 conformations.
+  B14=LYS: evaluated 14700/17955 conformations.
+  B14=LYS: evaluated 14800/17955 conformations.
+  B14=LYS: evaluated 14900/17955 conformations.
+  B14=LYS: evaluated 15000/17955 conformations.
+  B14=LYS: evaluated 15100/17955 conformations.
+  B14=LYS: evaluated 15200/17955 conformations.
+  B14=LYS: evaluated 15300/17955 conformations.
+  B14=LYS: evaluated 15400/17955 conformations.
+  B14=LYS: evaluated 15500/17955 conformations.
+  B14=LYS: evaluated 15600/17955 conformations.
+  B14=LYS: evaluated 15700/17955 conformations.
+  B14=LYS: evaluated 15800/17955 conformations.
+  B14=LYS: evaluated 15900/17955 conformations.
+  B14=LYS: evaluated 16000/17955 conformations.
+  B14=LYS: evaluated 16100/17955 conformations.
+  B14=LYS: evaluated 16200/17955 conformations.
+  B14=LYS: evaluated 16300/17955 conformations.
+  B14=LYS: evaluated 16400/17955 conformations.
+  B14=LYS: evaluated 16500/17955 conformations.
+  B14=LYS: evaluated 16600/17955 conformations.
+  B14=LYS: evaluated 16700/17955 conformations.
+  B14=LYS: evaluated 16800/17955 conformations.
+  B14=LYS: evaluated 16900/17955 conformations.
+  B14=LYS: evaluated 17000/17955 conformations.
+  B14=LYS: evaluated 17100/17955 conformations.
+  B14=LYS: evaluated 17200/17955 conformations.
+  B14=LYS: evaluated 17300/17955 conformations.
+  B14=LYS: evaluated 17400/17955 conformations.
+  B14=LYS: evaluated 17500/17955 conformations.
+  B14=LYS: evaluated 17600/17955 conformations.
+  B14=LYS: evaluated 17700/17955 conformations.
+  B14=LYS: evaluated 17800/17955 conformations.
+  B14=LYS: evaluated 17900/17955 conformations.
+Wrote 10 structures for B14=LYS to LYS.pdb.
+Enumerating 8645 complex conformations for B14=MET...
+  B14=MET: evaluated 100/8645 conformations.
+  B14=MET: evaluated 200/8645 conformations.
+  B14=MET: evaluated 300/8645 conformations.
+  B14=MET: evaluated 400/8645 conformations.
+  B14=MET: evaluated 500/8645 conformations.
+  B14=MET: evaluated 600/8645 conformations.
+  B14=MET: evaluated 700/8645 conformations.
+  B14=MET: evaluated 800/8645 conformations.
+  B14=MET: evaluated 900/8645 conformations.
+  B14=MET: evaluated 1000/8645 conformations.
+  B14=MET: evaluated 1100/8645 conformations.
+  B14=MET: evaluated 1200/8645 conformations.
+  B14=MET: evaluated 1300/8645 conformations.
+  B14=MET: evaluated 1400/8645 conformations.
+  B14=MET: evaluated 1500/8645 conformations.
+  B14=MET: evaluated 1600/8645 conformations.
+  B14=MET: evaluated 1700/8645 conformations.
+  B14=MET: evaluated 1800/8645 conformations.
+  B14=MET: evaluated 1900/8645 conformations.
+  B14=MET: evaluated 2000/8645 conformations.
+  B14=MET: evaluated 2100/8645 conformations.
+  B14=MET: evaluated 2200/8645 conformations.
+  B14=MET: evaluated 2300/8645 conformations.
+  B14=MET: evaluated 2400/8645 conformations.
+  B14=MET: evaluated 2500/8645 conformations.
+  B14=MET: evaluated 2600/8645 conformations.
+  B14=MET: evaluated 2700/8645 conformations.
+  B14=MET: evaluated 2800/8645 conformations.
+  B14=MET: evaluated 2900/8645 conformations.
+  B14=MET: evaluated 3000/8645 conformations.
+  B14=MET: evaluated 3100/8645 conformations.
+  B14=MET: evaluated 3200/8645 conformations.
+  B14=MET: evaluated 3300/8645 conformations.
+  B14=MET: evaluated 3400/8645 conformations.
+  B14=MET: evaluated 3500/8645 conformations.
+  B14=MET: evaluated 3600/8645 conformations.
+  B14=MET: evaluated 3700/8645 conformations.
+  B14=MET: evaluated 3800/8645 conformations.
+  B14=MET: evaluated 3900/8645 conformations.
+  B14=MET: evaluated 4000/8645 conformations.
+  B14=MET: evaluated 4100/8645 conformations.
+  B14=MET: evaluated 4200/8645 conformations.
+  B14=MET: evaluated 4300/8645 conformations.
+  B14=MET: evaluated 4400/8645 conformations.
+  B14=MET: evaluated 4500/8645 conformations.
+  B14=MET: evaluated 4600/8645 conformations.
+  B14=MET: evaluated 4700/8645 conformations.
+  B14=MET: evaluated 4800/8645 conformations.
+  B14=MET: evaluated 4900/8645 conformations.
+  B14=MET: evaluated 5000/8645 conformations.
+  B14=MET: evaluated 5100/8645 conformations.
+  B14=MET: evaluated 5200/8645 conformations.
+  B14=MET: evaluated 5300/8645 conformations.
+  B14=MET: evaluated 5400/8645 conformations.
+  B14=MET: evaluated 5500/8645 conformations.
+  B14=MET: evaluated 5600/8645 conformations.
+  B14=MET: evaluated 5700/8645 conformations.
+  B14=MET: evaluated 5800/8645 conformations.
+  B14=MET: evaluated 5900/8645 conformations.
+  B14=MET: evaluated 6000/8645 conformations.
+  B14=MET: evaluated 6100/8645 conformations.
+  B14=MET: evaluated 6200/8645 conformations.
+  B14=MET: evaluated 6300/8645 conformations.
+  B14=MET: evaluated 6400/8645 conformations.
+  B14=MET: evaluated 6500/8645 conformations.
+  B14=MET: evaluated 6600/8645 conformations.
+  B14=MET: evaluated 6700/8645 conformations.
+  B14=MET: evaluated 6800/8645 conformations.
+  B14=MET: evaluated 6900/8645 conformations.
+  B14=MET: evaluated 7000/8645 conformations.
+  B14=MET: evaluated 7100/8645 conformations.
+  B14=MET: evaluated 7200/8645 conformations.
+  B14=MET: evaluated 7300/8645 conformations.
+  B14=MET: evaluated 7400/8645 conformations.
+  B14=MET: evaluated 7500/8645 conformations.
+  B14=MET: evaluated 7600/8645 conformations.
+  B14=MET: evaluated 7700/8645 conformations.
+  B14=MET: evaluated 7800/8645 conformations.
+  B14=MET: evaluated 7900/8645 conformations.
+  B14=MET: evaluated 8000/8645 conformations.
+  B14=MET: evaluated 8100/8645 conformations.
+  B14=MET: evaluated 8200/8645 conformations.
+  B14=MET: evaluated 8300/8645 conformations.
+  B14=MET: evaluated 8400/8645 conformations.
+  B14=MET: evaluated 8500/8645 conformations.
+  B14=MET: evaluated 8600/8645 conformations.
+Wrote 10 structures for B14=MET to MET.pdb.
+Enumerating 2660 complex conformations for B14=PHE...
+  B14=PHE: evaluated 100/2660 conformations.
+  B14=PHE: evaluated 200/2660 conformations.
+  B14=PHE: evaluated 300/2660 conformations.
+  B14=PHE: evaluated 400/2660 conformations.
+  B14=PHE: evaluated 500/2660 conformations.
+  B14=PHE: evaluated 600/2660 conformations.
+  B14=PHE: evaluated 700/2660 conformations.
+  B14=PHE: evaluated 800/2660 conformations.
+  B14=PHE: evaluated 900/2660 conformations.
+  B14=PHE: evaluated 1000/2660 conformations.
+  B14=PHE: evaluated 1100/2660 conformations.
+  B14=PHE: evaluated 1200/2660 conformations.
+  B14=PHE: evaluated 1300/2660 conformations.
+  B14=PHE: evaluated 1400/2660 conformations.
+  B14=PHE: evaluated 1500/2660 conformations.
+  B14=PHE: evaluated 1600/2660 conformations.
+  B14=PHE: evaluated 1700/2660 conformations.
+  B14=PHE: evaluated 1800/2660 conformations.
+  B14=PHE: evaluated 1900/2660 conformations.
+  B14=PHE: evaluated 2000/2660 conformations.
+  B14=PHE: evaluated 2100/2660 conformations.
+  B14=PHE: evaluated 2200/2660 conformations.
+  B14=PHE: evaluated 2300/2660 conformations.
+  B14=PHE: evaluated 2400/2660 conformations.
+  B14=PHE: evaluated 2500/2660 conformations.
+  B14=PHE: evaluated 2600/2660 conformations.
+Wrote 10 structures for B14=PHE to PHE.pdb.
+Enumerating 11970 complex conformations for B14=SER...
+  B14=SER: evaluated 100/11970 conformations.
+  B14=SER: evaluated 200/11970 conformations.
+  B14=SER: evaluated 300/11970 conformations.
+  B14=SER: evaluated 400/11970 conformations.
+  B14=SER: evaluated 500/11970 conformations.
+  B14=SER: evaluated 600/11970 conformations.
+  B14=SER: evaluated 700/11970 conformations.
+  B14=SER: evaluated 800/11970 conformations.
+  B14=SER: evaluated 900/11970 conformations.
+  B14=SER: evaluated 1000/11970 conformations.
+  B14=SER: evaluated 1100/11970 conformations.
+  B14=SER: evaluated 1200/11970 conformations.
+  B14=SER: evaluated 1300/11970 conformations.
+  B14=SER: evaluated 1400/11970 conformations.
+  B14=SER: evaluated 1500/11970 conformations.
+  B14=SER: evaluated 1600/11970 conformations.
+  B14=SER: evaluated 1700/11970 conformations.
+  B14=SER: evaluated 1800/11970 conformations.
+  B14=SER: evaluated 1900/11970 conformations.
+  B14=SER: evaluated 2000/11970 conformations.
+  B14=SER: evaluated 2100/11970 conformations.
+  B14=SER: evaluated 2200/11970 conformations.
+  B14=SER: evaluated 2300/11970 conformations.
+  B14=SER: evaluated 2400/11970 conformations.
+  B14=SER: evaluated 2500/11970 conformations.
+  B14=SER: evaluated 2600/11970 conformations.
+  B14=SER: evaluated 2700/11970 conformations.
+  B14=SER: evaluated 2800/11970 conformations.
+  B14=SER: evaluated 2900/11970 conformations.
+  B14=SER: evaluated 3000/11970 conformations.
+  B14=SER: evaluated 3100/11970 conformations.
+  B14=SER: evaluated 3200/11970 conformations.
+  B14=SER: evaluated 3300/11970 conformations.
+  B14=SER: evaluated 3400/11970 conformations.
+  B14=SER: evaluated 3500/11970 conformations.
+  B14=SER: evaluated 3600/11970 conformations.
+  B14=SER: evaluated 3700/11970 conformations.
+  B14=SER: evaluated 3800/11970 conformations.
+  B14=SER: evaluated 3900/11970 conformations.
+  B14=SER: evaluated 4000/11970 conformations.
+  B14=SER: evaluated 4100/11970 conformations.
+  B14=SER: evaluated 4200/11970 conformations.
+  B14=SER: evaluated 4300/11970 conformations.
+  B14=SER: evaluated 4400/11970 conformations.
+  B14=SER: evaluated 4500/11970 conformations.
+  B14=SER: evaluated 4600/11970 conformations.
+  B14=SER: evaluated 4700/11970 conformations.
+  B14=SER: evaluated 4800/11970 conformations.
+  B14=SER: evaluated 4900/11970 conformations.
+  B14=SER: evaluated 5000/11970 conformations.
+  B14=SER: evaluated 5100/11970 conformations.
+  B14=SER: evaluated 5200/11970 conformations.
+  B14=SER: evaluated 5300/11970 conformations.
+  B14=SER: evaluated 5400/11970 conformations.
+  B14=SER: evaluated 5500/11970 conformations.
+  B14=SER: evaluated 5600/11970 conformations.
+  B14=SER: evaluated 5700/11970 conformations.
+  B14=SER: evaluated 5800/11970 conformations.
+  B14=SER: evaluated 5900/11970 conformations.
+  B14=SER: evaluated 6000/11970 conformations.
+  B14=SER: evaluated 6100/11970 conformations.
+  B14=SER: evaluated 6200/11970 conformations.
+  B14=SER: evaluated 6300/11970 conformations.
+  B14=SER: evaluated 6400/11970 conformations.
+  B14=SER: evaluated 6500/11970 conformations.
+  B14=SER: evaluated 6600/11970 conformations.
+  B14=SER: evaluated 6700/11970 conformations.
+  B14=SER: evaluated 6800/11970 conformations.
+  B14=SER: evaluated 6900/11970 conformations.
+  B14=SER: evaluated 7000/11970 conformations.
+  B14=SER: evaluated 7100/11970 conformations.
+  B14=SER: evaluated 7200/11970 conformations.
+  B14=SER: evaluated 7300/11970 conformations.
+  B14=SER: evaluated 7400/11970 conformations.
+  B14=SER: evaluated 7500/11970 conformations.
+  B14=SER: evaluated 7600/11970 conformations.
+  B14=SER: evaluated 7700/11970 conformations.
+  B14=SER: evaluated 7800/11970 conformations.
+  B14=SER: evaluated 7900/11970 conformations.
+  B14=SER: evaluated 8000/11970 conformations.
+  B14=SER: evaluated 8100/11970 conformations.
+  B14=SER: evaluated 8200/11970 conformations.
+  B14=SER: evaluated 8300/11970 conformations.
+  B14=SER: evaluated 8400/11970 conformations.
+  B14=SER: evaluated 8500/11970 conformations.
+  B14=SER: evaluated 8600/11970 conformations.
+  B14=SER: evaluated 8700/11970 conformations.
+  B14=SER: evaluated 8800/11970 conformations.
+  B14=SER: evaluated 8900/11970 conformations.
+  B14=SER: evaluated 9000/11970 conformations.
+  B14=SER: evaluated 9100/11970 conformations.
+  B14=SER: evaluated 9200/11970 conformations.
+  B14=SER: evaluated 9300/11970 conformations.
+  B14=SER: evaluated 9400/11970 conformations.
+  B14=SER: evaluated 9500/11970 conformations.
+  B14=SER: evaluated 9600/11970 conformations.
+  B14=SER: evaluated 9700/11970 conformations.
+  B14=SER: evaluated 9800/11970 conformations.
+  B14=SER: evaluated 9900/11970 conformations.
+  B14=SER: evaluated 10000/11970 conformations.
+  B14=SER: evaluated 10100/11970 conformations.
+  B14=SER: evaluated 10200/11970 conformations.
+  B14=SER: evaluated 10300/11970 conformations.
+  B14=SER: evaluated 10400/11970 conformations.
+  B14=SER: evaluated 10500/11970 conformations.
+  B14=SER: evaluated 10600/11970 conformations.
+  B14=SER: evaluated 10700/11970 conformations.
+  B14=SER: evaluated 10800/11970 conformations.
+  B14=SER: evaluated 10900/11970 conformations.
+  B14=SER: evaluated 11000/11970 conformations.
+  B14=SER: evaluated 11100/11970 conformations.
+  B14=SER: evaluated 11200/11970 conformations.
+  B14=SER: evaluated 11300/11970 conformations.
+  B14=SER: evaluated 11400/11970 conformations.
+  B14=SER: evaluated 11500/11970 conformations.
+  B14=SER: evaluated 11600/11970 conformations.
+  B14=SER: evaluated 11700/11970 conformations.
+  B14=SER: evaluated 11800/11970 conformations.
+  B14=SER: evaluated 11900/11970 conformations.
+Wrote 10 structures for B14=SER to SER.pdb.
+Enumerating 11970 complex conformations for B14=THR...
+  B14=THR: evaluated 100/11970 conformations.
+  B14=THR: evaluated 200/11970 conformations.
+  B14=THR: evaluated 300/11970 conformations.
+  B14=THR: evaluated 400/11970 conformations.
+  B14=THR: evaluated 500/11970 conformations.
+  B14=THR: evaluated 600/11970 conformations.
+  B14=THR: evaluated 700/11970 conformations.
+  B14=THR: evaluated 800/11970 conformations.
+  B14=THR: evaluated 900/11970 conformations.
+  B14=THR: evaluated 1000/11970 conformations.
+  B14=THR: evaluated 1100/11970 conformations.
+  B14=THR: evaluated 1200/11970 conformations.
+  B14=THR: evaluated 1300/11970 conformations.
+  B14=THR: evaluated 1400/11970 conformations.
+  B14=THR: evaluated 1500/11970 conformations.
+  B14=THR: evaluated 1600/11970 conformations.
+  B14=THR: evaluated 1700/11970 conformations.
+  B14=THR: evaluated 1800/11970 conformations.
+  B14=THR: evaluated 1900/11970 conformations.
+  B14=THR: evaluated 2000/11970 conformations.
+  B14=THR: evaluated 2100/11970 conformations.
+  B14=THR: evaluated 2200/11970 conformations.
+  B14=THR: evaluated 2300/11970 conformations.
+  B14=THR: evaluated 2400/11970 conformations.
+  B14=THR: evaluated 2500/11970 conformations.
+  B14=THR: evaluated 2600/11970 conformations.
+  B14=THR: evaluated 2700/11970 conformations.
+  B14=THR: evaluated 2800/11970 conformations.
+  B14=THR: evaluated 2900/11970 conformations.
+  B14=THR: evaluated 3000/11970 conformations.
+  B14=THR: evaluated 3100/11970 conformations.
+  B14=THR: evaluated 3200/11970 conformations.
+  B14=THR: evaluated 3300/11970 conformations.
+  B14=THR: evaluated 3400/11970 conformations.
+  B14=THR: evaluated 3500/11970 conformations.
+  B14=THR: evaluated 3600/11970 conformations.
+  B14=THR: evaluated 3700/11970 conformations.
+  B14=THR: evaluated 3800/11970 conformations.
+  B14=THR: evaluated 3900/11970 conformations.
+  B14=THR: evaluated 4000/11970 conformations.
+  B14=THR: evaluated 4100/11970 conformations.
+  B14=THR: evaluated 4200/11970 conformations.
+  B14=THR: evaluated 4300/11970 conformations.
+  B14=THR: evaluated 4400/11970 conformations.
+  B14=THR: evaluated 4500/11970 conformations.
+  B14=THR: evaluated 4600/11970 conformations.
+  B14=THR: evaluated 4700/11970 conformations.
+  B14=THR: evaluated 4800/11970 conformations.
+  B14=THR: evaluated 4900/11970 conformations.
+  B14=THR: evaluated 5000/11970 conformations.
+  B14=THR: evaluated 5100/11970 conformations.
+  B14=THR: evaluated 5200/11970 conformations.
+  B14=THR: evaluated 5300/11970 conformations.
+  B14=THR: evaluated 5400/11970 conformations.
+  B14=THR: evaluated 5500/11970 conformations.
+  B14=THR: evaluated 5600/11970 conformations.
+  B14=THR: evaluated 5700/11970 conformations.
+  B14=THR: evaluated 5800/11970 conformations.
+  B14=THR: evaluated 5900/11970 conformations.
+  B14=THR: evaluated 6000/11970 conformations.
+  B14=THR: evaluated 6100/11970 conformations.
+  B14=THR: evaluated 6200/11970 conformations.
+  B14=THR: evaluated 6300/11970 conformations.
+  B14=THR: evaluated 6400/11970 conformations.
+  B14=THR: evaluated 6500/11970 conformations.
+  B14=THR: evaluated 6600/11970 conformations.
+  B14=THR: evaluated 6700/11970 conformations.
+  B14=THR: evaluated 6800/11970 conformations.
+  B14=THR: evaluated 6900/11970 conformations.
+  B14=THR: evaluated 7000/11970 conformations.
+  B14=THR: evaluated 7100/11970 conformations.
+  B14=THR: evaluated 7200/11970 conformations.
+  B14=THR: evaluated 7300/11970 conformations.
+  B14=THR: evaluated 7400/11970 conformations.
+  B14=THR: evaluated 7500/11970 conformations.
+  B14=THR: evaluated 7600/11970 conformations.
+  B14=THR: evaluated 7700/11970 conformations.
+  B14=THR: evaluated 7800/11970 conformations.
+  B14=THR: evaluated 7900/11970 conformations.
+  B14=THR: evaluated 8000/11970 conformations.
+  B14=THR: evaluated 8100/11970 conformations.
+  B14=THR: evaluated 8200/11970 conformations.
+  B14=THR: evaluated 8300/11970 conformations.
+  B14=THR: evaluated 8400/11970 conformations.
+  B14=THR: evaluated 8500/11970 conformations.
+  B14=THR: evaluated 8600/11970 conformations.
+  B14=THR: evaluated 8700/11970 conformations.
+  B14=THR: evaluated 8800/11970 conformations.
+  B14=THR: evaluated 8900/11970 conformations.
+  B14=THR: evaluated 9000/11970 conformations.
+  B14=THR: evaluated 9100/11970 conformations.
+  B14=THR: evaluated 9200/11970 conformations.
+  B14=THR: evaluated 9300/11970 conformations.
+  B14=THR: evaluated 9400/11970 conformations.
+  B14=THR: evaluated 9500/11970 conformations.
+  B14=THR: evaluated 9600/11970 conformations.
+  B14=THR: evaluated 9700/11970 conformations.
+  B14=THR: evaluated 9800/11970 conformations.
+  B14=THR: evaluated 9900/11970 conformations.
+  B14=THR: evaluated 10000/11970 conformations.
+  B14=THR: evaluated 10100/11970 conformations.
+  B14=THR: evaluated 10200/11970 conformations.
+  B14=THR: evaluated 10300/11970 conformations.
+  B14=THR: evaluated 10400/11970 conformations.
+  B14=THR: evaluated 10500/11970 conformations.
+  B14=THR: evaluated 10600/11970 conformations.
+  B14=THR: evaluated 10700/11970 conformations.
+  B14=THR: evaluated 10800/11970 conformations.
+  B14=THR: evaluated 10900/11970 conformations.
+  B14=THR: evaluated 11000/11970 conformations.
+  B14=THR: evaluated 11100/11970 conformations.
+  B14=THR: evaluated 11200/11970 conformations.
+  B14=THR: evaluated 11300/11970 conformations.
+  B14=THR: evaluated 11400/11970 conformations.
+  B14=THR: evaluated 11500/11970 conformations.
+  B14=THR: evaluated 11600/11970 conformations.
+  B14=THR: evaluated 11700/11970 conformations.
+  B14=THR: evaluated 11800/11970 conformations.
+  B14=THR: evaluated 11900/11970 conformations.
+Wrote 10 structures for B14=THR to THR.pdb.
+Enumerating 4655 complex conformations for B14=TRP...
+  B14=TRP: evaluated 100/4655 conformations.
+  B14=TRP: evaluated 200/4655 conformations.
+  B14=TRP: evaluated 300/4655 conformations.
+  B14=TRP: evaluated 400/4655 conformations.
+  B14=TRP: evaluated 500/4655 conformations.
+  B14=TRP: evaluated 600/4655 conformations.
+  B14=TRP: evaluated 700/4655 conformations.
+  B14=TRP: evaluated 800/4655 conformations.
+  B14=TRP: evaluated 900/4655 conformations.
+  B14=TRP: evaluated 1000/4655 conformations.
+  B14=TRP: evaluated 1100/4655 conformations.
+  B14=TRP: evaluated 1200/4655 conformations.
+  B14=TRP: evaluated 1300/4655 conformations.
+  B14=TRP: evaluated 1400/4655 conformations.
+  B14=TRP: evaluated 1500/4655 conformations.
+  B14=TRP: evaluated 1600/4655 conformations.
+  B14=TRP: evaluated 1700/4655 conformations.
+  B14=TRP: evaluated 1800/4655 conformations.
+  B14=TRP: evaluated 1900/4655 conformations.
+  B14=TRP: evaluated 2000/4655 conformations.
+  B14=TRP: evaluated 2100/4655 conformations.
+  B14=TRP: evaluated 2200/4655 conformations.
+  B14=TRP: evaluated 2300/4655 conformations.
+  B14=TRP: evaluated 2400/4655 conformations.
+  B14=TRP: evaluated 2500/4655 conformations.
+  B14=TRP: evaluated 2600/4655 conformations.
+  B14=TRP: evaluated 2700/4655 conformations.
+  B14=TRP: evaluated 2800/4655 conformations.
+  B14=TRP: evaluated 2900/4655 conformations.
+  B14=TRP: evaluated 3000/4655 conformations.
+  B14=TRP: evaluated 3100/4655 conformations.
+  B14=TRP: evaluated 3200/4655 conformations.
+  B14=TRP: evaluated 3300/4655 conformations.
+  B14=TRP: evaluated 3400/4655 conformations.
+  B14=TRP: evaluated 3500/4655 conformations.
+  B14=TRP: evaluated 3600/4655 conformations.
+  B14=TRP: evaluated 3700/4655 conformations.
+  B14=TRP: evaluated 3800/4655 conformations.
+  B14=TRP: evaluated 3900/4655 conformations.
+  B14=TRP: evaluated 4000/4655 conformations.
+  B14=TRP: evaluated 4100/4655 conformations.
+  B14=TRP: evaluated 4200/4655 conformations.
+  B14=TRP: evaluated 4300/4655 conformations.
+  B14=TRP: evaluated 4400/4655 conformations.
+  B14=TRP: evaluated 4500/4655 conformations.
+  B14=TRP: evaluated 4600/4655 conformations.
+Wrote 10 structures for B14=TRP to TRP.pdb.
+Enumerating 5320 complex conformations for B14=TYR...
+  B14=TYR: evaluated 100/5320 conformations.
+  B14=TYR: evaluated 200/5320 conformations.
+  B14=TYR: evaluated 300/5320 conformations.
+  B14=TYR: evaluated 400/5320 conformations.
+  B14=TYR: evaluated 500/5320 conformations.
+  B14=TYR: evaluated 600/5320 conformations.
+  B14=TYR: evaluated 700/5320 conformations.
+  B14=TYR: evaluated 800/5320 conformations.
+  B14=TYR: evaluated 900/5320 conformations.
+  B14=TYR: evaluated 1000/5320 conformations.
+  B14=TYR: evaluated 1100/5320 conformations.
+  B14=TYR: evaluated 1200/5320 conformations.
+  B14=TYR: evaluated 1300/5320 conformations.
+  B14=TYR: evaluated 1400/5320 conformations.
+  B14=TYR: evaluated 1500/5320 conformations.
+  B14=TYR: evaluated 1600/5320 conformations.
+  B14=TYR: evaluated 1700/5320 conformations.
+  B14=TYR: evaluated 1800/5320 conformations.
+  B14=TYR: evaluated 1900/5320 conformations.
+  B14=TYR: evaluated 2000/5320 conformations.
+  B14=TYR: evaluated 2100/5320 conformations.
+  B14=TYR: evaluated 2200/5320 conformations.
+  B14=TYR: evaluated 2300/5320 conformations.
+  B14=TYR: evaluated 2400/5320 conformations.
+  B14=TYR: evaluated 2500/5320 conformations.
+  B14=TYR: evaluated 2600/5320 conformations.
+  B14=TYR: evaluated 2700/5320 conformations.
+  B14=TYR: evaluated 2800/5320 conformations.
+  B14=TYR: evaluated 2900/5320 conformations.
+  B14=TYR: evaluated 3000/5320 conformations.
+  B14=TYR: evaluated 3100/5320 conformations.
+  B14=TYR: evaluated 3200/5320 conformations.
+  B14=TYR: evaluated 3300/5320 conformations.
+  B14=TYR: evaluated 3400/5320 conformations.
+  B14=TYR: evaluated 3500/5320 conformations.
+  B14=TYR: evaluated 3600/5320 conformations.
+  B14=TYR: evaluated 3700/5320 conformations.
+  B14=TYR: evaluated 3800/5320 conformations.
+  B14=TYR: evaluated 3900/5320 conformations.
+  B14=TYR: evaluated 4000/5320 conformations.
+  B14=TYR: evaluated 4100/5320 conformations.
+  B14=TYR: evaluated 4200/5320 conformations.
+  B14=TYR: evaluated 4300/5320 conformations.
+  B14=TYR: evaluated 4400/5320 conformations.
+  B14=TYR: evaluated 4500/5320 conformations.
+  B14=TYR: evaluated 4600/5320 conformations.
+  B14=TYR: evaluated 4700/5320 conformations.
+  B14=TYR: evaluated 4800/5320 conformations.
+  B14=TYR: evaluated 4900/5320 conformations.
+  B14=TYR: evaluated 5000/5320 conformations.
+  B14=TYR: evaluated 5100/5320 conformations.
+  B14=TYR: evaluated 5200/5320 conformations.
+  B14=TYR: evaluated 5300/5320 conformations.
+Wrote 10 structures for B14=TYR to TYR.pdb.
+Enumerating 1995 complex conformations for B14=VAL...
+  B14=VAL: evaluated 100/1995 conformations.
+  B14=VAL: evaluated 200/1995 conformations.
+  B14=VAL: evaluated 300/1995 conformations.
+  B14=VAL: evaluated 400/1995 conformations.
+  B14=VAL: evaluated 500/1995 conformations.
+  B14=VAL: evaluated 600/1995 conformations.
+  B14=VAL: evaluated 700/1995 conformations.
+  B14=VAL: evaluated 800/1995 conformations.
+  B14=VAL: evaluated 900/1995 conformations.
+  B14=VAL: evaluated 1000/1995 conformations.
+  B14=VAL: evaluated 1100/1995 conformations.
+  B14=VAL: evaluated 1200/1995 conformations.
+  B14=VAL: evaluated 1300/1995 conformations.
+  B14=VAL: evaluated 1400/1995 conformations.
+  B14=VAL: evaluated 1500/1995 conformations.
+  B14=VAL: evaluated 1600/1995 conformations.
+  B14=VAL: evaluated 1700/1995 conformations.
+  B14=VAL: evaluated 1800/1995 conformations.
+  B14=VAL: evaluated 1900/1995 conformations.
+Wrote 10 structures for B14=VAL to VAL.pdb.
+Traceback (most recent call last):
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 537, in <module>
+    main()
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 527, in main
+    run_osprey(args, residues, target, neighbors, manifest)
+  File "/home/users/etm33/src/OSPREY3/MARKStar-work/flex6-no-translation-rotation-workflow/markstar_scan.py", line 489, in run_osprey
+    raise RuntimeError("Incomplete or insufficiently precise results:\n  " + "\n  ".join(problems))
+RuntimeError: Incomplete or insufficiently precise results:
+  B14=ALA ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ALA complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ARG: no estimated K* score
+  B14=ARG ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ARG complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASN: no estimated K* score
+  B14=ASN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASP: no estimated K* score
+  B14=ASP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=CYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=CYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN: no estimated K* score
+  B14=GLN ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLN complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLU: no estimated K* score
+  B14=GLU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLY ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=GLY complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS: no estimated K* score
+  B14=HIS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=HIS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ILE: no estimated K* score
+  B14=ILE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU: no estimated K* score
+  B14=LEU ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LEU complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LYS: no estimated K* score
+  B14=LYS ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=LYS complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET: no estimated K* score
+  B14=MET ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=MET complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=PHE: no estimated K* score
+  B14=PHE ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=SER ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=SER complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=THR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=THR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP: no estimated K* score
+  B14=TRP ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR: no estimated K* score
+  B14=TYR ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=TYR complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL: no estimated K* score
+  B14=VAL ligand: effective epsilon 1 exceeds requested 0.683 or is non-finite
+  B14=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite

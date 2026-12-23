@@ -1,0 +1,5 @@
+MARK* score validation failed:
+B11=PHE: no estimated K* score
+B11=PHE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B11=TYR: no estimated K* score
+B11=TYR complex: effective epsilon nan exceeds requested 0.683 or is non-finite

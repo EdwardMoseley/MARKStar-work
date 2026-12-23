@@ -1,0 +1,9 @@
+MARK* score validation failed:
+B1=ASP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B1=GLU complex: effective epsilon 0.994896 exceeds requested 0.683 or is non-finite
+B1=ILE complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B1=LEU: no estimated K* score
+B1=LEU complex: effective epsilon nan exceeds requested 0.683 or is non-finite
+B1=TRP: no estimated K* score
+B1=TRP complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
+B1=VAL complex: effective epsilon 1 exceeds requested 0.683 or is non-finite
